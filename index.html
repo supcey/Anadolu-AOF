@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AÖF Bilgisayar Programcılığı — Vize Sınav Çalışma Kağıdı</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Live Progress Bar -->
+  <div class="sticky-bar" role="region" aria-label="Sınav İlerleme Çubuğu">
+    <div class="sticky-bar__inner">
+      <div class="stats" aria-live="polite">
+        <span class="stat stat--correct">
+          <span class="stat__dot" aria-hidden="true"></span>
+          Doğru: <strong id="stat-correct">0</strong>
+        </span>
+        <span class="stat stat--wrong">
+          <span class="stat__dot" aria-hidden="true"></span>
+          Yanlış: <strong id="stat-wrong">0</strong>
+        </span>
+        <span class="stat stat--remaining">
+          Kalan: <strong id="stat-remaining">0</strong>
+        </span>
+        <span class="stat stat--total">
+          / <span id="stat-total">0</span>
+        </span>
+      </div>
+
+      <div class="sticky-bar__actions">
+        <button type="button" id="btn-reset" class="btn btn--ghost" title="Tüm işaretlenen cevapları sıfırla">
+          Testi Sıfırla
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Exam Paper Container -->
+  <main class="paper">
+    <header class="exam-header">
+      <div class="exam-header__top">
+        <p class="exam-header__institution">T.C. ANADOLU ÜNİVERSİTESİ &middot; AÇIKÖĞRETİM FAKÜLTESİ</p>
+        <p class="exam-header__program">BİLGİSAYAR PROGRAMCILIĞI ÖNLİSANS PROGRAMI</p>
+      </div>
+      <div class="exam-header__title-row">
+        <div>
+          <h1 class="exam-header__title" id="course-title">Programlama 2 — Vize Çalışma Kağıdı</h1>
+          <p class="exam-header__meta" id="exam-meta">Yükleniyor...</p>
+        </div>
+        <div id="course-selector-wrap" class="course-selector-wrap" hidden>
+          <label for="course-select" class="sr-only">Ders Seçin</label>
+          <select id="course-select" class="select-input"></select>
+        </div>
+      </div>
+    </header>
+
+    <!-- Controls: Modes, Search, Section Filters -->
+    <section class="controls" aria-label="Çalışma Kontrolleri">
+      <div class="controls__row">
+        <div class="mode-group" role="tablist" aria-label="Çalışma Modu">
+          <button type="button" class="mode-btn is-active" data-mode="sequential" role="tab" aria-selected="true">
+            Sırayla Çöz
+          </button>
+          <button type="button" class="mode-btn" data-mode="shuffle" role="tab" aria-selected="false">
+            Karışık Çöz
+          </button>
+          <button type="button" class="mode-btn" data-mode="wrong" role="tab" aria-selected="false">
+            Yanlış Yaptıklarımı Tekrar Çöz <span class="badge-count" id="wrong-mode-count">0</span>
+          </button>
+        </div>
+
+        <div class="search-wrap">
+          <label for="search-input" class="sr-only">Sorularda ara</label>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Soru, kod veya kavram ara..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="controls__row controls__row--filters">
+        <div class="section-filters" id="section-filters" role="group" aria-label="Bölüm ve Deneme Filtresi">
+          <!-- Dynamically populated -->
+        </div>
+        <button type="button" id="btn-reshuffle" class="btn btn--subtle" hidden>
+          Yeniden Karıştır
+        </button>
+      </div>
+    </section>
+
+    <!-- Active Filter Summary -->
+    <div class="list-meta" id="list-meta" aria-live="polite"></div>
+
+    <!-- Questions List -->
+    <section id="questions-container" class="questions-list" aria-label="Sınav Soruları">
+      <p class="empty-state">Sorular yükleniyor...</p>
+    </section>
+
+    <footer class="exam-footer">
+      <p>Klasik Yazılı Sınav Çalışma Kağıdı &middot; İlerleme tarayıcınızda yerel olarak saklanır.</p>
+    </footer>
+  </main>
+
+  <!-- Fallback data script for offline file:// usage -->
+  <script src="questions-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

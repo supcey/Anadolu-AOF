@@ -1,0 +1,1761 @@
+================================================================================
+AÖF BİLGİSAYAR PROGRAMCILIĞI - PROGRAMLAMA 2 VİZE SORU BANKASI
+(Kendimizi Sınayalım + Deneme Sınavları 1 - 6 | Cevaplı ve Çözümlü)
+================================================================================
+
+--------------------------------------------------------------------------------
+BÖLÜM 1: KENDİMİZİ SINAYALIM (26 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi doğru bir değişken tanımlaması değildir?
+A) my_var
+B) Myvar
+C) my-var
+D) myVar_
+E) _myvar
+Doğru Cevap: C
+Kısa Anlatım: Python'da değişken adları yalnızca harf, rakam ve alt çizgi (_) karakterlerinden oluşabilir. Kısa çizgi (-) çıkarma operatörü olarak algılandığı için geçersizdir.
+
+Soru 2:
+Aşağıdaki ifadelerden hangisi Python'da x değişkenine 100 değerini atar?
+A) let x = 100
+B) x = 100
+C) x := 100
+D) x << 100
+E) x <- 100
+Doğru Cevap: B
+Kısa Anlatım: Python'da değişken tanımlamak için let veya var gibi anahtar kelimeler kullanılmaz; doğrudan tek eşittir (=) atama operatörü kullanılır.
+
+Soru 3:
+Python'da "Merhaba Dünya" çıktısı almak için doğru sözdizimi aşağıdakilerden hangisinde doğru verilmiştir?
+A) print "Hello World"
+B) echo "Hello World"
+C) echo("Hello World");
+D) p("Hello World")
+E) print("Hello World")
+Doğru Cevap: E
+Kısa Anlatım: Python 3'te ekrana çıktı yazdırmak için print() fonksiyonu kullanılır ve metin parantez ile tırnak işaretleri içerisine alınır.
+
+Soru 4:
+n=5
+while(n):
+    n=n-1
+    print(n, end=' ')
+Şekildeki kod çalıştırıldığında ekran çıktısı ne olur?
+A) 5 4 3 2 1
+B) 4 3 2 1
+C) 5 4 3 2
+D) 4 3 2 1 0
+E) 5 4 3 2 1 0
+Doğru Cevap: D
+Kısa Anlatım: Döngü n=5 ile başlar; print satırından önce n=n-1 çalıştığı için ilk yazdırılan değer 4 olur. n=1 iken döngüye son kez girer, n=0 olur, ekrana 0 yazdırır ve while(0) False olduğu için döngü biter.
+
+Soru 5:
+İşletim sistemi üzerinde bir terminal penceresi açarak “python” komutunun girilmesi durumunda, konsol ekranında güncel sürümünüz ve sürümün yayınlanma tarihini takiben “>>>” karakterleri ile başlayan bir satır görülür. Açılan bu ekrana ne ad verilir?
+A) Komut istemi
+B) Cmd
+C) IDE
+D) Immediate mode
+E) Metin editörü
+Doğru Cevap: D
+Kısa Anlatım: Terminalde python komutu çalıştırıldığında açılan ve >>> istemiyle kodları satır satır anında yorumlayan etkileşimli ortama Immediate mode denir.
+
+Soru 6:
+Python da iki değeri karşılaştırmak için hangi operatör kullanılır?
+A) ==
+B) <>
+C) ><
+D) =
+E) !=
+Doğru Cevap: A
+Kısa Anlatım: Tek eşittir (=) değer atama operatörüdür; iki değerin eşit olup olmadığını karşılaştırmak için çift eşittir (==) kullanılır.
+
+Soru 7:
+Bir döngüden çıkmak istediğimizde aşağıdakilerden hangisi kullanılır?
+A) break
+B) quit
+C) hepsi
+D) continue
+E) exit
+Doğru Cevap: A
+Kısa Anlatım: break komutu içinde bulunduğu döngüyü anında sonlandırıp döngü dışına çıkar.
+
+Soru 8:
+a = 2
+def test():
+    global a
+    print("içerde test", a)
+    a = 3
+test()
+print("dışarda test", a)
+Şekildeki kodun ekran çıktısı nedir?
+A) dışarda test 2içerde test 3
+B) içeride test 3dışarda test 2
+C) içeride test adışarda test 3
+D) dışarda test 3içerde test 2
+E) içeride test 2dışarda test 3
+Doğru Cevap: E
+Kısa Anlatım: test() çağrıldığında a henüz 2 iken ekrana "içerde test 2" yazdırılır; ardından global a bildirimi sayesinde a=3 olarak güncellenir ve dışarıdaki print ekrana "dışarda test 3" basar.
+
+Soru 9:
+sayılar = range(0, 10, 2);
+Yukarıdaki range fonksiyonu ile oluşturulan sayılar isimli liste değişkeninin kaç elemanı vardır?
+A) 0
+B) 10
+C) 20
+D) 5
+E) 2
+Doğru Cevap: D
+Kısa Anlatım: range(0, 10, 2) ifadesi 0'dan başlar, 10 hariç 2'şer artarak [0, 2, 4, 6, 8] dizisini üretir; toplam 5 eleman vardır.
+
+Soru 10:
+Aşağıda görülen Python dilinde yazılmış kod satırında, “Eskişehir” değeri hangi değişkene atanmıştır?
+sayi1, sayi2, metin1, metin2 = 56, 11, "Eskişehir", “Çorlu”
+A) Tüm değişkenler
+B) sayi1
+C) metin1 ve metin2
+D) sayi2
+E) metin1
+Doğru Cevap: E
+Kısa Anlatım: Çoklu atamada soldaki değişkenler ile sağdaki değerler sırayla eşleşir: 3. sıradaki "Eskişehir" değeri 3. sıradaki metin1 değişkenine atanır.
+
+Soru 11:
+Python programlama dili ile ilgili olarak, aşağıdaki bilgilerden hangisi doğru değildir?
+A) Bazı diğer diller gibi derleme (compilation) ve çalıştırma (execution) şeklinde ayrı adımları yoktur
+B) İsmini bir yılan türünden alır.
+C) Kullanımı ücretsizdir ve kaynak kodu GNU Genel Kamu Lisansı (GPL) altında kullanılmaktadır.
+D) Platformlar arası bir programlama dilidir, tüm güncel işletim sistemlerinde çalıştırılabilir.
+E) Ticari veri tabanı uygulamalarını destekler.
+Doğru Cevap: B
+Kısa Anlatım: Python ismini piton yılanından değil, Guido van Rossum'un sevdiği "Monty Python's Flying Circus" adlı komedi gösterisinden alır.
+
+Soru 12:
+Python dosyalarının uzantısı aşağıdakilerden hangisinde doğru verilmiştir?
+A) .py
+B) .pyth
+C) .pt
+D) .pyt
+E) .pptx
+Doğru Cevap: A
+Kısa Anlatım: Python kaynak kod dosyalarının standart uzantısı .py'dir.
+
+Soru 13:
+Aşağıdakilerden hangisi Python'da yorum satırı olarak kullanılır?
+A) /* Bu bir yorumdur
+B) # Bu bir yorumdur
+C) /* Bu bir yorumdur */
+D) // Bu bir yorumdur
+E) ' Bu bir yorumdur
+Doğru Cevap: B
+Kısa Anlatım: Python'da tek satırlık yorum satırları # işareti ile başlatılır.
+
+Soru 14:
+def spam():
+    eggs = "spam local"
+    print(eggs)
+
+def bacon():
+    eggs = "bacon local"
+    print(eggs)
+    spam()
+    print(eggs)
+
+eggs = "global"
+bacon()
+print(eggs)
+Bu program için doğru çıktı hangisidir?
+A) bacon local ,spam local, global, bacon local
+B) bacon local ,spam local, bacon local, global
+C) global, bacon local, spam local, bacon local
+D) global, spam local, bacon local, bacon local
+E) spam local, bacon local, bacon local, global
+Doğru Cevap: B
+Kısa Anlatım: bacon() önce kendi yerel "bacon local" değerini yazar, spam() çağrılınca "spam local" yazar, spam() bitince bacon() içindeki yerel "bacon local" tekrar yazılır ve en son dışarıdaki "global" yazdırılır.
+
+Soru 15:
+en = 12
+boy = “10”
+yükseklik = “60”
+hacim = en*boy*yükseklik
+print("Odanın hacmi:",hacim)
+Yukarıdaki kodda, en, boy ve yükseklik isimli değişkenlerin çarpılarak sonucun hacim değişkenine atandığı görülmektedir. Ancak bu işlem gerçekleştirilemeyecek ve sonucunda bir hata mesajı alınacaktır. Bunun sebebi nedir?
+A) Python dilinde çıkış işlemleri için (print) işlevi kullanılmaz.
+B) Yükseklik değişken ismi Türkçe’ye özgü karakter olan ü harfini içerir.
+C) Python dilinde rakamsal değerlerin tümü çift tırnak (“”) işareti içinde verilmelidir. En değişkeni bu şekilde tanımlanmamıştır.
+D) Python, aritmetik işlemler yaparken string (metin dizisi) türündeki değişkenlere örtülü (Implicit) tür dönüşümü uygulamaz.
+E) Python dilinde çarpma işlemi için x karakteri kullanılmalıdır.
+Doğru Cevap: D
+Kısa Anlatım: boy ve yükseklik tırnak içinde yazıldığı için string türündedir. Python aritmetik işlemlerde string ifadeleri otomatik olarak sayıya dönüştürmez ve TypeError verir.
+
+Soru 16:
+Bir diziyi büyük harflerle döndürmek için hangi sistem fonksiyonu kullanılabilir?
+A) toUpperCase()
+B) Ucase()
+C) uppercase()
+D) upperCase()
+E) upper()
+Doğru Cevap: E
+Kısa Anlatım: Python'da bir metin dizisinin tüm karakterlerini büyük harfe çevirmek için upper() metodu kullanılır.
+
+Soru 17:
+Aşağıdaki ifadelerden hangisi Liste türünde değişken tanımlamasına uygundur?
+A) {"name": "apple", "color": "green"}
+B) ["apple", "banana", "cherry"]
+C) {"apple", "banana", "cherry"}
+D) ("apple", "banana", "cherry")
+E) "apple", "banana", "cherry"
+Doğru Cevap: B
+Kısa Anlatım: Python'da liste (list) veri yapısı köşeli parantez [ ] ile tanımlanır.
+
+Soru 18:
+Python dilinde kullanılan tanımlayıcılar ile ilgili olarak aşağıdakilerden hangisi söylenemez?
+A) Bir tanımlayıcı bir rakamla başlayamaz.
+B) Alt çizgi (_) karakteri kullanılabilir.
+C) Türkçe karakterler kesinlikle kullanılamaz.
+D) Anahtar kelimeler tanımlayıcı olarak kullanılamaz.
+E) Büyük ve küçük harfler ve rakamlar kullanılabilir.
+Doğru Cevap: C
+Kısa Anlatım: Python 3'te tanımlayıcılarda Unicode harfler (dolayısıyla Türkçe karakterler de) geçerlidir; "kesinlikle kullanılamaz" ifadesi yanlıştır.
+
+Soru 19:
+kurum = "AnaDolu"
+uzunluk = len(kurum)
+i = 0
+while i <= uzunluk-1 :
+    if kurum[i].isupper():
+        print(kurum[i],end="")
+        i+=1
+    else:
+        i+=1
+        break
+Şekilde kodun ekran çıktısı ne olur?
+A) D
+B) Ana
+C) Anadolu
+D) A
+E) Dolu
+Doğru Cevap: D
+Kısa Anlatım: i=0 iken kurum[0] 'A' büyük harf olduğu için yazdırılır. i=1 iken kurum[1] 'n' küçük harf olduğundan else bloğuna girer ve break ile döngü sonlanır; çıktı yalnızca A olur.
+
+Soru 20:
+harf = ['a','e','i','o','u']
+kurum = 'Anadolu'
+sayac = 0
+for i in kurum:
+    if i in harf:
+        sayac+=1
+    else:
+        continue
+print(sayac)
+Şekildeki kodun ekran çıktısı nedir?
+A) 7
+B) 2
+C) 5
+D) 1
+E) 3
+Doğru Cevap: E
+Kısa Anlatım: 'Anadolu' kelimesindeki küçük sesli harfler ('a', 'o', 'u') harf listesinde yer aldığı için sayac 3 olur ('A' büyük harf olduğu için eşleşmez).
+
+Soru 21:
+Python'da bir değişkenin veya nesnenin türünü yazdırmak için doğru sözdizimi nedir?
+A) print(typeof(x))
+B) print(Type(x))
+C) print(typeof x)
+D) print(typeOf(x))
+E) print(type(x))
+Doğru Cevap: E
+Kısa Anlatım: Python'da nesne türünü döndüren yerleşik fonksiyon küçük harfli type() fonksiyonudur; yazdırmak için print(type(x)) kullanılır.
+
+Soru 22:
+Python’un hazır fonksiyonlarından hangisi aracılığıyla bazı nesnelerin RAM’deki adresini alabiliriz?
+A) range()
+B) print()
+C) len()
+D) input()
+E) id()
+Doğru Cevap: E
+Kısa Anlatım: id() fonksiyonu, verilen nesnenin bellekteki (RAM) benzersiz kimlik/adres numarasını döndürür.
+
+Soru 23:
+Python dilinde aşağıdaki fonksiyon tanımlamalarından hangisi doğru verilmiştir?
+A) function myfunction():
+B) def myFunction()
+C) myFunction(){}
+D) def myFunction():
+E) create myFunction():
+Doğru Cevap: D
+Kısa Anlatım: Python'da fonksiyonlar def anahtar kelimesi ile başlar ve satır sonunda iki nokta üst üste (:) bulunur.
+
+Soru 24:
+Aşağıdakilerden hangisi python'da bir döngüdür?
+A) Foreach
+B) While
+C) Do-while
+D) If-else
+E) range
+Doğru Cevap: B
+Kısa Anlatım: Python'daki döngü yapıları while ve for döngüleridir; foreach veya do-while bulunmaz.
+
+Soru 25:
+Aşağıdaki ifadeleri göz önünde bulundurun:
+n = 300
+m = n
+Bu ifadelerin çalıştırılmasından sonra, Python kaç tane nesne ve kaç tane referans oluşturmuştur?
+A) İki nesne, iki referans
+B) sıfır nesne, iki referans
+C) Bir nesne, bir referans
+D) İki nesne, bir referans
+E) Bir nesne, iki referans
+Doğru Cevap: E
+Kısa Anlatım: n = 300 ile bellekte 1 adet 300 nesnesi ve n referansı oluşturulur. m = n yapıldığında yeni nesne açılmaz, m de aynı nesneyi gösteren 2. referans olur.
+
+Soru 26:
+Bir metin dizisinin içindeki bir bölümü başka bir metin ile değiştirmek için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) replaceString()
+B) switch()
+C) find()
+D) replace()
+E) split()
+Doğru Cevap: D
+Kısa Anlatım: Python'da metin içerisindeki bir alt diziyi başka bir metinle değiştirmek için replace() metodu kullanılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 2: DENEME SINAV SORULARI 1 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi Python programlama dilindeki anahtar kelimelerden biri değildir?
+A) continue
+B) break
+C) stop
+D) from
+E) return
+Doğru Cevap: C
+Kısa Anlatım: continue, break, from ve return Python'un ayrılmış anahtar kelimeleridir; stop ise anahtar kelime değildir.
+
+Soru 2:
+Bir sözlükte bir anahtara karşılık gelen değeri almak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) get()
+B) append()
+C) index()
+D) indexOf()
+E) find()
+Doğru Cevap: A
+Kısa Anlatım: Sözlüklerde (dict) verilen bir anahtara karşılık gelen değeri almak için get() metodu kullanılır.
+
+Soru 3:
+Python modülü, geçerli Python kodunu içeren ------- dosya uzantısına sahip bir dosyadır.
+Yukarıdaki tanımda boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) .pym
+B) .pymodule
+C) .module
+D) .m
+E) .py
+Doğru Cevap: E
+Kısa Anlatım: Python modül dosyaları .py uzantısına sahiptir.
+
+Soru 4:
+x = [1, 2, 3]
+y = x[:]
+y.append(4)
+print(x)
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) [4]
+B) [1, 2, 3]
+C) [1, 2, 3, 4]
+D) [4, 1, 2, 3]
+E) Hata verir
+Doğru Cevap: B
+Kısa Anlatım: y = x[:] ifadesi x listesinin bir kopyasını oluşturur. y.append(4) yalnızca y listesini değiştirir; x listesi [1, 2, 3] olarak kalır.
+
+Soru 5:
+name="Anadolu Ünv"
+print(id(name))
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisi olabilir?
+A) 1860301451984
+B) Anadolu Ünv
+C) name
+D) id(name)
+E) 'name'
+Doğru Cevap: A
+Kısa Anlatım: id() fonksiyonu name nesnesinin bellekteki benzersiz tam sayı kimliğini (adresini) döndürür.
+
+Soru 6:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Int
+B) Float
+C) Long
+D) Let
+E) Complex
+Doğru Cevap: D
+Kısa Anlatım: Python'da Let adında bir veri tipi desteklenmez.
+
+Soru 7:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek-fonksiyon();
+B) function ornek_fonksiyon()
+C) function ornek_fonksiyon():
+D) def ornek-fonksiyon():
+E) def ornek_fonksiyon():
+Doğru Cevap: E
+Kısa Anlatım: Python'da fonksiyon tanımları def ile başlar, isimde alt çizgi (_) kullanılır ve satır sonunda iki nokta üst üste (:) yer alır.
+
+Soru 8:
+Aşağıdakilerden hangisi özyinelemeli fonksiyonun avantajlarından biridir?
+A) Sonsuz döngüler oluşturabilir.
+B) Fonksiyonlar daha hızlı çalışır.
+C) Kodun daha temiz ve düzenli görünmesini sağlar.
+D) Bellekte daha az yer kaplar.
+E) Hata ayıklaması daha kolaydır.
+Doğru Cevap: C
+Kısa Anlatım: Özyinelemeli (recursive) fonksiyonlar tekrarlı yapıları daha kısa, temiz ve düzenli biçimde yazmayı sağlar.
+
+Soru 9:
+dm = ("Portakal", [10, 20, 30], (5, 15, 25))
+Yukarıdaki dm isimli değişkene atanan demette, 20 değerine erişmek için aşağıdakilerden hangisi kullanılır?
+A) dm[1:2](1)
+B) dm[1:][3]
+C) dm[1:2:3][1]
+D) dm[1][1]
+E) dm[1:2][1]
+Doğru Cevap: D
+Kısa Anlatım: dm demetinin 1. indeksindeki [10, 20, 30] listesinin 1. indeksindeki 20 değerine dm[1][1] ile erişilir.
+
+Soru 10:
+aTuple = (100, 200, 300, 400, 500)
+aTuple[1] = 800
+print(aTuple)
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) (800, 200, 300, 400, 500)
+B) TypeError
+C) (100, 800, 200, 300, 400, 500)
+D) (800, 100, 200, 300, 400, 500)
+E) (100, 800, 300, 400, 500)
+Doğru Cevap: B
+Kısa Anlatım: Demetler (tuple) değiştirilemez (immutable) yapılardır; elemanına doğrudan atama yapılmaya çalışıldığında TypeError hatası verir.
+
+Soru 11:
+Python programlama dilinde bir fonksiyonun içerisinde tanımlı olan ve sadece orada geçerli olan değişkenlere ne ad verilir?
+A) Sayısal değişkenler
+B) Modüler değişkenler
+C) Global değişkenler
+D) Döndürülen değişkenler
+E) Yerel değişkenler
+Doğru Cevap: E
+Kısa Anlatım: Yalnızca tanımlandığı fonksiyon içerisinde geçerli olan değişkenlere yerel (local) değişkenler denir.
+
+Soru 12:
+Python programlama dilinde kullanılan paket yükleme ortamına ne ad verilir?
+A) Package
+B) Package pip
+C) Pip
+D) Lambda
+E) Overloading
+Doğru Cevap: C
+Kısa Anlatım: Python paketlerini kurmak ve yönetmek için kullanılan paket yükleme yöneticisi Pip'tir.
+
+Soru 13:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Let
+B) Complex
+C) Int
+D) Float
+E) Long
+Doğru Cevap: A
+Kısa Anlatım: Python'da Let adında bir veri türü bulunmaz.
+
+Soru 14:
+def display():
+    c= 0
+    c = 10+20
+print(display())
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) None
+B) 0
+C) 10
+D) 20
+E) 30
+Doğru Cevap: A
+Kısa Anlatım: display() fonksiyonunda return ifadesi kullanılmadığı için fonksiyon None döndürür ve ekrana None yazdırılır.
+
+Soru 15:
+str1 = "Python"
+print(str1 * 3)
+Python programlama dili ile yazılmış olan yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) SyntaxError
+B) Python 3
+C) PytPytPyt
+D) Python * 3
+E) PythonPythonPython
+Doğru Cevap: E
+Kısa Anlatım: Bir metin (str) değerinin tam sayı ile çarpılması metni o sayı kadar yan yana tekrarlar; çıktı PythonPythonPython olur.
+
+Soru 16:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) clear()
+D) popitem()
+E) keys()
+Doğru Cevap: C
+Kısa Anlatım: Sözlükteki tüm anahtar-değer çiftlerini silip sözlüğü boşaltan metot clear() metodudur.
+
+Soru 17:
+Python programlama dili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Diğer dillere göre daha kolaydır.
+B) Dinamik bir yapıya sahiptir.
+C) Veri analizi gibi alanlarda oldukça popülerdir.
+D) Açık kaynak kodlu olarak geliştirilmiştir.
+E) Web geliştirme yapılamaz.
+Doğru Cevap: E
+Kısa Anlatım: Python ile Django, Flask gibi çatılar kullanılarak web geliştirme yapılabilir; bu ifade yanlıştır.
+
+Soru 18:
+x = 10
+while x > 1:
+    if x % 2 == 0:
+        x /= 2
+    else:
+        x = x * 3 + 1
+print(x)
+Aşağıda Python programlama dili ile yazılmış olan bir kod bloğu verilmiştir. Buna göre bu blokla ilgili olarak aşağıdakilerden hangisi doğrudur?
+A) Kod hata verir.
+B) Kod sonsuz döngüye girer.
+C) Kod çalışır ancak 1'e ulaşmaz.
+D) Sonsuz döngüye girmez, çünkü x her zaman çift kalır.
+E) Döngü sonunda 1'e ulaşır ve döngü biter.
+Doğru Cevap: E
+Kısa Anlatım: x değeri 10 -> 5.0 -> 16.0 -> 8.0 -> 4.0 -> 2.0 -> 1.0 adımlarını izleyerek 1'e ulaşır, while x > 1 koşulu False olur ve döngü biter.
+
+Soru 19:
+def display():
+    c= 0
+    c = 10+20
+print(display())
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) None
+B) 0
+C) 10
+D) 20
+E) 30
+Doğru Cevap: A
+Kısa Anlatım: Fonksiyonda return bulunmadığı için display() None döndürür ve ekrana None yazdırılır.
+
+Soru 20:
+Aşağıdakilerden hangisi fonksiyon kullanımının sağladığı avantajlardan biri değildir?
+A) Fonksiyonlar kodların tekrar kullanılabilmesini sağlar.
+B) Fonksiyonlar sayesinde kodlar daha düzenli ve yönetilebilir hale gelir.
+C) Fonksiyonlar programları daha küçük ve modüler parçalara ayırmaya yardımcı olur.
+D) Fonksiyonlar kod tekrarını önler.
+E) Fonksiyonlar hızlı program yazmayı sağlar.
+Doğru Cevap: E
+Kısa Anlatım: Kodun yeniden kullanılabilirliği, düzen/yönetilebilirlik, modülerlik ve kod tekrarının önlenmesi fonksiyonların avantajlarıdır; AÖF kalıbında E şıkkı avantaj sayılmayan seçenektir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 3: DENEME SINAV SORULARI 2 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Python programlama dili ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?
+A) Diğer dillere göre daha kolaydır.
+B) Dinamik bir yapıya sahiptir.
+C) Açık kaynak kodlu olarak geliştirilmiştir.
+D) Veri analizi gibi alanlarda oldukça popülerdir.
+E) Web geliştirme yapılamaz.
+Doğru Cevap: E
+Kısa Anlatım: Python ile web geliştirme yapılabilir; bu nedenle E şıkkı yanlıştır.
+
+Soru 2:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) clear()
+D) popitem()
+E) keys()
+Doğru Cevap: C
+Kısa Anlatım: Sözlükteki tüm öğeleri temizleyen metot clear() metodudur.
+
+Soru 3:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Int
+B) Float
+C) Long
+D) Let
+E) Complex
+Doğru Cevap: D
+Kısa Anlatım: Python'da Let adında bir değişken veri tipi bulunmaz.
+
+Soru 4:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek-fonksiyon();
+B) function ornek_fonksiyon()
+C) function ornek_fonksiyon():
+D) def ornek-fonksiyon():
+E) def ornek_fonksiyon():
+Doğru Cevap: E
+Kısa Anlatım: Geçerli Python fonksiyon tanımlama sözdizimi def ornek_fonksiyon(): şeklindedir.
+
+Soru 5:
+str1 = "Python"
+print(str1 * 3)
+Python programlama dili ile yazılmış olan yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) SyntaxError
+B) Python 3
+C) PytPytPyt
+D) Python * 3
+E) PythonPythonPython
+Doğru Cevap: E
+Kısa Anlatım: Metnin tam sayı ile çarpılması metni 3 kez yan yana tekrarlar; çıktı PythonPythonPython olur.
+
+Soru 6:
+Bir sözlükte bir anahtara karşılık gelen değeri almak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) get()
+B) append()
+C) index()
+D) indexOf()
+E) find()
+Doğru Cevap: A
+Kısa Anlatım: Sözlükte anahtara karşılık gelen değeri almak için get() metodu kullanılır.
+
+Soru 7:
+Aşağıdaki veri yapılarından hangisi "anahtar: değer" çifti kullanılarak tanımlanır?
+A) Dictionary(Sözlük)
+B) Numbers(Sayılar)
+C) Tuple(Demet)
+D) String(Karakter)
+E) List(Liste)
+Doğru Cevap: A
+Kısa Anlatım: "anahtar: değer" çiftleriyle tanımlanan veri yapısı Dictionary (Sözlük) yapısıdır.
+
+Soru 8:
+dm = ("Portakal", [10, 20, 30], (5, 15, 25))
+Yukarıdaki dm isimli değişkene atanan demette, 20 değerine erişmek için aşağıdakilerden hangisi kullanılır?
+A) dm[1:2][1]
+B) dm[1:2](1)
+C) dm[1:2:3][1]
+D) dm[1][1]
+E) dm[1:][3]
+Doğru Cevap: D
+Kısa Anlatım: dm[1] ile [10, 20, 30] listesine, ikinci [1] indeksi ile 20 değerine ulaşılır: dm[1][1].
+
+Soru 9:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek_fonksiyon():
+B) def ornek-fonksiyon():
+C) function ornek_fonksiyon()
+D) function ornek_fonksiyon():
+E) def ornek-fonksiyon();
+Doğru Cevap: A
+Kısa Anlatım: Python'da fonksiyonlar def anahtar kelimesi, geçerli tanımlayıcı adı ve iki nokta üst üste (:) ile tanımlanır.
+
+Soru 10:
+Python programlama dilinde listeye yeni bir eleman eklemek için kullanılan yöntem aşağıdakilerden hangisidir?
+A) append()
+B) insert()
+C) add()
+D) update()
+E) join()
+Doğru Cevap: A
+Kısa Anlatım: Listenin sonuna yeni bir eleman eklemek için kullanılan standart metot append() metodudur.
+
+Soru 11:
+Python modülü, geçerli Python kodunu içeren ------- dosya uzantısına sahip bir dosyadır.
+Yukarıdaki tanımda boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) .module
+B) .m
+C) .pymodule
+D) .py
+E) .pym
+Doğru Cevap: D
+Kısa Anlatım: Python modül dosyalarının uzantısı .py şeklindedir.
+
+Soru 12:
+def display():
+    c= 0
+    c = 10+20
+print(display())
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) None
+B) 0
+C) 10
+D) 20
+E) 30
+Doğru Cevap: A
+Kısa Anlatım: return deyimi kullanılmadığı için display() None döndürür ve ekrana None yazdırılır.
+
+Soru 13:
+for i in range(2, 10, 2):
+    print(i, end=" ")
+Aşağıda Python programlama dili ile yazılan bir döngü yapısı bulunmaktadır. Buna göre yukarıdaki kod bloğu çalıştırıldığında ekran çıktısı aşağıdakilerden hangisi olur?
+A) 2 10 2
+B) 2 4 6 8
+C) 2 4 6 8 10
+D) 2 3 4 5 6 7 8 9
+E) 1 2 3 4 5 6 7 8 9
+Doğru Cevap: B
+Kısa Anlatım: range(2, 10, 2) ifadesi 2'den başlayıp 10 hariç 2'şer artarak 2, 4, 6, 8 sayılarını üretir.
+
+Soru 14:
+Aşağıdakilerden hangisi Python'da x değişkenine 100 değerini atamak için kullanılır?
+A) x := 100
+B) x <- 100
+C) let x = 100
+D) x << 100
+E) x = 100
+Doğru Cevap: E
+Kısa Anlatım: Python'da atama operatörü tek eşittir (=) işaretidir: x = 100.
+
+Soru 15:
+Aşağıdaki veri yapılarından hangisi "anahtar: değer" çifti kullanılarak tanımlanır?
+A) Dictionary(Sözlük)
+B) Numbers(Sayılar)
+C) Tuple(Demet)
+D) String(Karakter)
+E) List(Liste)
+Doğru Cevap: A
+Kısa Anlatım: "anahtar: değer" çiftleri Dictionary (Sözlük) yapısına aittir.
+
+Soru 16:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) popitem()
+D) keys()
+E) clear()
+Doğru Cevap: E
+Kısa Anlatım: Sözlükteki tüm öğeleri kaldıran fonksiyon clear() metodudur.
+
+Soru 17:
+Python programlama dilinde iki değişkenin bellekte aynı bölümde bulunup bulunmadığını kontrol etmek için kullanılan ifade aşağıdakilerden hangisidir?
+A) is veya is not
+B) /= veya *=
+C) in veya not in
+D) == veya !=
+E) and veya or
+Doğru Cevap: A
+Kısa Anlatım: İki değişkenin bellekte aynı nesneyi gösterip göstermediğini kontrol eden kimlik operatörleri is ve is not ifadeleridir.
+
+Soru 18:
+x = 0
+while (x < 100):
+    x+=2
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur ?
+A) 102
+B) 101
+C) 100
+D) 99
+E) 98
+Doğru Cevap: C
+Kısa Anlatım: x=98 iken 98 < 100 sağlandığı için x+=2 ile x değeri 100 olur; sonraki adımda 100 < 100 False olunca döngü biter ve 100 yazdırılır.
+
+Soru 19:
+for l in 'Anadolu':
+    if l == 'd':
+        break
+    print(l, end=", ")
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) A,n,a,d,o,l,u
+B) A,n,a,d
+C) A,n,a,
+D) Anad
+E) Anadolu
+Doğru Cevap: C
+Kısa Anlatım: 'A', 'n' ve 'a' karakterleri yazdırıldıktan sonra 'd' karakterine gelindiğinde break ile döngü kırılır; çıktı A,n,a, olur.
+
+Soru 20:
+Aşağıdakilerden hangisi Python'da kullanıcıdan veri almak için kullanılan bir methoddur?
+A) print()
+B) input()
+C) len()
+D) abs()
+E) chr()
+Doğru Cevap: B
+Kısa Anlatım: Kullanıcıdan girdi almak için input() fonksiyonu kullanılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 4: DENEME SINAV SORULARI 3 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Int
+B) Float
+C) Long
+D) Let
+E) Complex
+Doğru Cevap: D
+Kısa Anlatım: Python'da Let adında bir değişken veri tipi bulunmaz.
+
+Soru 2:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek-fonksiyon();
+B) function ornek_fonksiyon()
+C) function ornek_fonksiyon():
+D) def ornek-fonksiyon():
+E) def ornek_fonksiyon():
+Doğru Cevap: E
+Kısa Anlatım: Geçerli Python fonksiyon tanımı def ornek_fonksiyon(): biçimindedir.
+
+Soru 3:
+if 'bar' in {'foo': 1, 'bar': 2, 'baz': 3}:
+    print(1)
+    print(2)
+    if 'a' in 'qux':
+        print(3)
+print(4)
+Buna göre bu kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) 4
+B) 1 / 2
+C) 1 / 2 / 3
+D) 1 / 2 / 4
+E) 1 / 2 / 3 / 4
+Doğru Cevap: D
+Kısa Anlatım: 'bar' sözlükte olduğu için 1 ve 2 yazdırılır; 'a' harfi 'qux' içinde olmadığı için 3 atlanır; en sondaki print(4) çalışarak 4 yazdırır (Çıktı alt alta 1, 2, 4).
+
+Soru 4:
+Python programlama dilinde listeye yeni bir eleman eklemek için kullanılan yöntem aşağıdakilerden hangisidir?
+A) append()
+B) insert()
+C) add()
+D) update()
+E) join()
+Doğru Cevap: A
+Kısa Anlatım: Listenin sonuna eleman eklemek için append() metodu kullanılır.
+
+Soru 5:
+for l in 'Anadolu':
+    if l == 'd':
+        break
+    print(l, end=", ")
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) A,n,a,d,o,l,u
+B) A,n,a,d
+C) A,n,a,
+D) Anad
+E) Anadolu
+Doğru Cevap: C
+Kısa Anlatım: 'd' harfine gelindiğinde break çalışır ve döngüden çıkılır; ekrana yalnızca A,n,a, yazdırılır.
+
+Soru 6:
+Aşağıdakilerden hangisi özyinelemeli fonksiyonun avantajlarından biridir?
+A) Sonsuz döngüler oluşturabilir.
+B) Fonksiyonlar daha hızlı çalışır.
+C) Kodun daha temiz ve düzenli görünmesini sağlar.
+D) Bellekte daha az yer kaplar.
+E) Hata ayıklaması daha kolaydır.
+Doğru Cevap: C
+Kısa Anlatım: Özyinelemeli fonksiyonlar kodun daha temiz ve düzenli görünmesini sağlar.
+
+Soru 7:
+Python programlama dilinde kullanılan paket yükleme ortamına ne ad verilir?
+A) Package
+B) Package pip
+C) Pip
+D) Lambda
+E) Overloading
+Doğru Cevap: C
+Kısa Anlatım: Python paket yükleme aracının adı Pip'tir.
+
+Soru 8:
+for i in range(2, 10, 2):
+    print(i, end=" ")
+Buna göre yukarıdaki kod bloğu çalıştırıldığında ekran çıktısı aşağıdakilerden hangisi olur?
+A) 2 10 2
+B) 2 4 6 8
+C) 2 4 6 8 10
+D) 2 3 4 5 6 7 8 9
+E) 1 2 3 4 5 6 7 8 9
+Doğru Cevap: B
+Kısa Anlatım: range(2, 10, 2) dizisi 2, 4, 6, 8 değerlerini üretir ve aralarında boşlukla yazdırır.
+
+Soru 9:
+Python'da bir döngü içindeyken kendisinden sonraki kodları çalıştırmadan, döngünün başına gelerek işleme bir sonraki eleman ile devam edilmesini sağlayan deyim aşağıdakilerden hangisidir?
+A) continue
+B) for
+C) break
+D) case
+E) pass
+Doğru Cevap: A
+Kısa Anlatım: Mevcut adımı atlayıp döngünün bir sonraki elemanına geçmeyi sağlayan deyim continue deyimidir.
+
+Soru 10:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) clear()
+D) popitem()
+E) keys()
+Doğru Cevap: C
+Kısa Anlatım: Sözlükteki tüm öğeleri silen metot clear() metodudur.
+
+Soru 11:
+Python'da tuple ve liste veri tipleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Tuple elemanları virgülle ayrılan [ ] içinde tanımlanır.
+B) Liste değiştirilebilir bir yapıya sahipken tuple değiştirilemez.
+C) Liste elemanları virgülle ayrılan ( ) içinde tanımlanır.
+D) Tuple listelerden daha yavaş bir yapıya sahiptir.
+E) Tuple elemanlarına erişilemez.
+Doğru Cevap: B
+Kısa Anlatım: Listeler değiştirilebilir (mutable), tuple (demet) yapıları ise değiştirilemez (immutable) özelliktedir.
+
+Soru 12:
+Python'un bir yapıyı paket olarak kabul etmesi için ------- adlı bir dosya içermelidir.
+Yukarıdaki boşluğu aşağıdakilerden hangisi doğru şekilde tamamlar ?
+A) __main__.py
+B) main.py
+C) __init__.py
+D) __package__.py
+E) package.py
+Doğru Cevap: C
+Kısa Anlatım: Bir dizinin Python paketi olarak tanınması için __init__.py dosyasını içermesi gerekir.
+
+Soru 13:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek_fonksiyon():
+B) def ornek-fonksiyon():
+C) function ornek_fonksiyon()
+D) function ornek_fonksiyon():
+E) def ornek-fonksiyon();
+Doğru Cevap: A
+Kısa Anlatım: Geçerli Python fonksiyon sözdizimi def ornek_fonksiyon(): şeklindedir.
+
+Soru 14:
+Bir metin dizesinin uzunluğunu(karakter sayısını) öğrenmek için kullanılan fonksiyon aşağıdakilerden hangisidir?
+A) index()
+B) size()
+C) length()
+D) len()
+E) count()
+Doğru Cevap: D
+Kısa Anlatım: Karakter veya eleman sayısını döndüren yerleşik fonksiyon len() fonksiyonudur.
+
+Soru 15:
+Python'da bir modülün tüm tanımlamalarını içe aktarmak için hangi sembol kullanılır?
+A) #
+B) *
+C) %
+D) @
+E) &
+Doğru Cevap: B
+Kısa Anlatım: from modul import * kullanımında tüm tanımlamaları içe aktarmak için * sembolü kullanılır.
+
+Soru 16:
+Aşağıdakilerden hangisi Python'da kullanıcıdan veri almak için kullanılan bir methoddur?
+A) chr()
+B) input()
+C) len()
+D) abs()
+E) print()
+Doğru Cevap: B
+Kısa Anlatım: Kullanıcıdan giriş verisi almak için input() kullanılır.
+
+Soru 17:
+Python programlama dilinde liste elemanlarını oluşturmak için kullanılan dilimleme operatörü aşağıdakilerden hangisidir?
+A) =
+B) <
+C) &&
+D) !
+E) :
+Doğru Cevap: E
+Kısa Anlatım: Dilimleme (slicing) işlemlerinde iki nokta üst üste (:) operatörü kullanılır.
+
+Soru 18:
+sayilar = [10, 40, 100, 120, 230]
+for i in sayilar:
+    if i > 100:
+        break
+print('Mevcut sayı', i)
+Yukarıdaki kod bloğu çalıştırıldığında ekranda görüntülenen mevcut sayı kaçtır?
+A) 10
+B) 40
+C) 100
+D) 120
+E) 230
+Doğru Cevap: D
+Kısa Anlatım: i=120 olduğunda i > 100 koşulu sağlanır ve break ile döngüden çıkılır; i'nin son değeri 120 olarak yazdırılır.
+
+Soru 19:
+Python programlama dilinde bir modülü içe aktarmak için kullanılan ifade aşağıdakilerden hangisidir?
+A) export
+B) import
+C) use
+D) require
+E) include
+Doğru Cevap: B
+Kısa Anlatım: Modülleri programa dahil etmek için import anahtar kelimesi kullanılır.
+
+Soru 20:
+dm = ("Portakal", [10, 20, 30], (5, 15, 25))
+Yukarıdaki dm isimli değişkene atanan demette, 20 değerine erişmek için aşağıdakilerden hangisi kullanılır?
+A) dm[1:2][1]
+B) dm[1:][3]
+C) dm[1:2][1]
+D) dm[1][1]
+E) dm[1:2](1)
+Doğru Cevap: D
+Kısa Anlatım: dm demetinin 1. indeksindeki listenin 1. elemanı olan 20 değerine dm[1][1] ile erişilir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 5: DENEME SINAV SORULARI 4 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Int
+B) Float
+C) Long
+D) Let
+E) Complex
+Doğru Cevap: D
+Kısa Anlatım: Python'da Let adında bir veri tipi bulunmaz.
+
+Soru 2:
+x = 0
+while (x < 100):
+    x+=2
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur ?
+A) 102
+B) 101
+C) 100
+D) 99
+E) 98
+Doğru Cevap: C
+Kısa Anlatım: x=98 adımında x+=2 ile 100 olur; 100 < 100 False olunca döngü biter ve 100 yazdırılır.
+
+Soru 3:
+Aşağıdakilerden hangisi fonksiyon kullanımının sağladığı avantajlardan biri değildir?
+A) Fonksiyonlar kodların tekrar kullanılabilmesini sağlar.
+B) Fonksiyonlar sayesinde kodlar daha düzenli ve yönetilebilir hale gelir.
+C) Fonksiyonlar programları daha küçük ve modüler parçalara ayırmaya yardımcı olur.
+D) Fonksiyonlar kod tekrarını önler.
+E) Fonksiyonlar hızlı program yazmayı sağlar.
+Doğru Cevap: E
+Kısa Anlatım: AÖF soru kalıbında E şıkkı fonksiyon kullanımının avantajlarından biri olarak sayılmamaktadır.
+
+Soru 4:
+for l in 'Anadolu':
+    if l == 'd':
+        break
+    print(l, end=", ")
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) A,n,a,d,o,l,u
+B) A,n,a,d
+C) A,n,a,
+D) Anad
+E) Anadolu
+Doğru Cevap: C
+Kısa Anlatım: 'A', 'n', 'a' yazdırıldıktan sonra 'd' harfinde break çalışır ve döngüden çıkılır; çıktı A,n,a, olur.
+
+Soru 5:
+Python programlama dilinde bir fonksiyonun içerisinde tanımlı olan ve sadece orada geçerli olan değişkenlere ne ad verilir?
+A) Sayısal değişkenler
+B) Modüler değişkenler
+C) Global değişkenler
+D) Döndürülen değişkenler
+E) Yerel değişkenler
+Doğru Cevap: E
+Kısa Anlatım: Yalnızca tanımlandığı fonksiyon içerisinde geçerli olan değişkenlere yerel değişkenler denir.
+
+Soru 6:
+Aşağıdaki veri yapılarından hangisi "anahtar: değer" çifti kullanılarak tanımlanır?
+A) Dictionary(Sözlük)
+B) Numbers(Sayılar)
+C) Tuple(Demet)
+D) String(Karakter)
+E) List(Liste)
+Doğru Cevap: A
+Kısa Anlatım: "anahtar: değer" çiftleri Dictionary (Sözlük) veri yapısında kullanılır.
+
+Soru 7:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: a > 0 True olduğu için iç bloğa girilir; b < 0 ve a > 5 False olduğu için içteki else çalışır ve x = 0 + 3 = 3 olur.
+
+Soru 8:
+Python programlama dilinde iki değişkenin bellekte aynı bölümde bulunup bulunmadığını kontrol etmek için kullanılan ifade aşağıdakilerden hangisidir?
+A) is veya is not
+B) /= veya *=
+C) in veya not in
+D) == veya !=
+E) and veya or
+Doğru Cevap: A
+Kısa Anlatım: Bellek adresi/kimlik kontrolü için is veya is not operatörleri kullanılır.
+
+Soru 9:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) popitem()
+D) keys()
+E) clear()
+Doğru Cevap: E
+Kısa Anlatım: Sözlükteki tüm öğeleri silen metot clear() metodudur.
+
+Soru 10:
+Python programlama dilinde listeye yeni bir eleman eklemek için kullanılan yöntem aşağıdakilerden hangisidir?
+A) append()
+B) insert()
+C) add()
+D) update()
+E) join()
+Doğru Cevap: A
+Kısa Anlatım: Listenin sonuna eleman eklemek için append() metodu kullanılır.
+
+Soru 11:
+Aşağıdakilerden hangisi Python'da x değişkenine 100 değerini atamak için kullanılır?
+A) x := 100
+B) x <- 100
+C) let x = 100
+D) x << 100
+E) x = 100
+Doğru Cevap: E
+Kısa Anlatım: Atama işlemi tek eşittir (=) operatörü ile x = 100 şeklinde yapılır.
+
+Soru 12:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: İçteki else bloğu çalışır ve x = 0 + 3 = 3 sonucunu verir.
+
+Soru 13:
+aTuple = (100, 200, 300, 400, 500)
+aTuple[1] = 800
+print(aTuple)
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) (800, 200, 300, 400, 500)
+B) TypeError
+C) (100, 800, 200, 300, 400, 500)
+D) (800, 100, 200, 300, 400, 500)
+E) (100, 800, 300, 400, 500)
+Doğru Cevap: B
+Kısa Anlatım: Demet (tuple) değiştirilemez olduğu için elemanına yeni değer atandığında TypeError hatası verir.
+
+Soru 14:
+Bir sözlükte bir anahtara karşılık gelen değeri almak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) get()
+B) append()
+C) index()
+D) indexOf()
+E) find()
+Doğru Cevap: A
+Kısa Anlatım: Sözlüklerde anahtarın değerini almak için get() metodu kullanılır.
+
+Soru 15:
+def display():
+    c= 0
+    c = 10+20
+print(display())
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) None
+B) 0
+C) 10
+D) 20
+E) 30
+Doğru Cevap: A
+Kısa Anlatım: return bulunmadığı için fonksiyon None döndürür.
+
+Soru 16:
+Python programlama dilinde bir modülü içe aktarmak için kullanılan ifade aşağıdakilerden hangisidir?
+A) export
+B) import
+C) use
+D) require
+E) include
+Doğru Cevap: B
+Kısa Anlatım: Modülleri içe aktarmak için import anahtar kelimesi kullanılır.
+
+Soru 17:
+x = 0
+while (x < 100):
+    x+=2
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur ?
+A) 102
+B) 101
+C) 100
+D) 99
+E) 98
+Doğru Cevap: C
+Kısa Anlatım: Döngü sonunda x değeri 100 olur.
+
+Soru 18:
+sayilar = [10, 40, 100, 120, 230]
+for i in sayilar:
+    if i > 100:
+        break
+print('Mevcut sayı', i)
+Yukarıdaki kod bloğu çalıştırıldığında ekranda görüntülenen mevcut sayı kaçtır?
+A) 10
+B) 40
+C) 100
+D) 120
+E) 230
+Doğru Cevap: D
+Kısa Anlatım: i=120 iken i > 100 koşulu sağlanır, break çalışır ve i'nin son değeri 120 olarak yazdırılır.
+
+Soru 19:
+Python’da tek satırlık bir yorum eklemek için kullanılan sembol aşağıdakilerden hangisidir?
+A) //
+B) /*
+C) #
+D) !
+E) %
+Doğru Cevap: C
+Kısa Anlatım: Python'da tek satırlık yorum satırları # sembolü ile başlatılır.
+
+Soru 20:
+def fonksiyon(*args):
+    return sum(args)
+
+print(fonksiyon(1, 2, 3, 4))
+Buna göre yukarıdaki kod bloğu çalıştırıldığında ekran çıktısı aşağıdakilerden hangisi olur?
+A) 1
+B) 4
+C) 10
+D) 24
+E) Hata verir
+Doğru Cevap: C
+Kısa Anlatım: *args argümanları (1, 2, 3, 4) demeti olarak toplar ve sum(args) 1+2+3+4 = 10 sonucunu döndürür.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 6: DENEME SINAV SORULARI 5 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Python'da lambda fonksiyonlarıyla ilgili aşağıdakilerden hangisi doğrudur?
+A) Lambda fonksiyonları birden fazla ifade içerebilir.
+B) Lambda fonksiyonları sadece liste üzerinde çalışır.
+C) Lambda fonksiyonları döngü içerir.
+D) Lambda fonksiyonları sınıflarla kullanılamaz.
+E) Lambda fonksiyonları anonimdir ve yalnızca bir ifade döndürür.
+Doğru Cevap: E
+Kısa Anlatım: Lambda fonksiyonları isimsiz (anonim) fonksiyonlardır ve tek bir ifade (expression) değerlendirip sonucunu döndürür.
+
+Soru 2:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek_fonksiyon():
+B) def ornek-fonksiyon():
+C) function ornek_fonksiyon()
+D) function ornek_fonksiyon():
+E) def ornek-fonksiyon();
+Doğru Cevap: A
+Kısa Anlatım: Geçerli fonksiyon tanımı def ornek_fonksiyon(): şeklindedir.
+
+Soru 3:
+Aşağıdakilerden hangisi Python'da kullanılan karşılaştırma operatörlerinden biridir?
+A) ==
+B) +
+C) -
+D) **
+E) and
+Doğru Cevap: A
+Kısa Anlatım: == eşitlik karşılaştırma operatörüdür.
+
+Soru 4:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: İçteki else bloğu çalışarak x = 0 + 3 = 3 sonucunu üretir.
+
+Soru 5:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) popitem()
+D) keys()
+E) clear()
+Doğru Cevap: E
+Kısa Anlatım: Sözlükteki tüm öğeleri kaldıran metot clear() metodudur.
+
+Soru 6:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: İçteki else bloğu çalışarak x = 3 değerini üretir.
+
+Soru 7:
+x = 50
+def fonksiyon():
+    global x
+    x = 100
+fonksiyon()
+print(x)
+Yukarıdaki Python kodu ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Kod 50 yazdırır, çünkü global anahtar kelimesi yerel x üzerinde etkili değildir.
+B) Kod hata verir çünkü x, global anahtar kelimesiyle kullanılmamalıdır.
+C) Kod 100 yazdırır, çünkü global anahtar kelimesi ile global x değiştirilmiştir.
+D) Kod 50 yazdırır, çünkü x'in değeri fonksiyonun dışında tanımlanmıştır.
+E) Kod hiçbir çıktı vermez.
+Doğru Cevap: C
+Kısa Anlatım: global x bildirimi sayesinde fonksiyon içindeki atama dışarıdaki x değişkenini 100 yapar.
+
+Soru 8:
+Python programlama dilinde kullanılan paket yükleme ortamına ne ad verilir?
+A) Package
+B) Package pip
+C) Pip
+D) Lambda
+E) Overloading
+Doğru Cevap: C
+Kısa Anlatım: Python paket yükleme aracının adı Pip'tir.
+
+Soru 9:
+dm = ("Portakal", [10, 20, 30], (5, 15, 25))
+Yukarıdaki dm isimli değişkene atanan demette, 20 değerine erişmek için aşağıdakilerden hangisi kullanılır?
+A) dm[1:2][1]
+B) dm[1:2](1)
+C) dm[1:2:3][1]
+D) dm[1][1]
+E) dm[1:][3]
+Doğru Cevap: D
+Kısa Anlatım: dm[1][1] ifadesi 1. indeksteki listenin 1. elemanı olan 20 değerini döndürür.
+
+Soru 10:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: İçteki else bloğu çalışır ve x değeri 3 olur.
+
+Soru 11:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek-fonksiyon();
+B) function ornek_fonksiyon()
+C) function ornek_fonksiyon():
+D) def ornek-fonksiyon():
+E) def ornek_fonksiyon():
+Doğru Cevap: E
+Kısa Anlatım: Geçerli Python fonksiyon sözdizimi def ornek_fonksiyon(): şeklindedir.
+
+Soru 12:
+Python'da bir modülün içindeki tanımları başka bir modüle aktarmak(dahil etmek) için kullanılan anahtar kelime aşağıdakilerden hangisidir?
+A) default
+B) return
+C) import
+D) class
+E) export
+Doğru Cevap: C
+Kısa Anlatım: Modülleri aktarmak için import anahtar kelimesi kullanılır.
+
+Soru 13:
+Aşağıdaki değişken türlerinden hangisi Python tarafından desteklenmez?
+A) Int
+B) Float
+C) Long
+D) Let
+E) Complex
+Doğru Cevap: D
+Kısa Anlatım: Python'da Let adında bir veri tipi bulunmaz.
+
+Soru 14:
+Python'da tuple ve liste veri tipleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Tuple elemanları virgülle ayrılan [ ] içinde tanımlanır.
+B) Liste değiştirilebilir bir yapıya sahipken tuple değiştirilemez.
+C) Liste elemanları virgülle ayrılan ( ) içinde tanımlanır.
+D) Tuple listelerden daha yavaş bir yapıya sahiptir.
+E) Tuple elemanlarına erişilemez.
+Doğru Cevap: B
+Kısa Anlatım: Listeler değiştirilebilir (mutable), demetler (tuple) değiştirilemez (immutable) yapıdadır.
+
+Soru 15:
+x = 10
+def fonk():
+    x = 5
+    print("Fonksiyon içi:", x)
+fonk()
+print("Fonksiyon dışı:", x)
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Fonksiyon içi: Hata / Fonksiyon dışı: 10
+B) Fonksiyon içi: 10 / Fonksiyon dışı: 10
+C) Fonksiyon içi: 10 / Fonksiyon dışı: 5
+D) Fonksiyon içi: 5 / Fonksiyon dışı: 5
+E) Fonksiyon içi: 5 / Fonksiyon dışı: 10
+Doğru Cevap: E
+Kısa Anlatım: fonk() içindeki x=5 yerel değişken olduğu için içeride 5, dışarıdaki küresel x değişmediği için dışarıda 10 yazdırılır.
+
+Soru 16:
+Aşağıdaki veri yapılarından hangisi "anahtar: değer" çifti kullanılarak tanımlanır?
+A) Dictionary(Sözlük)
+B) Numbers(Sayılar)
+C) Tuple(Demet)
+D) String(Karakter)
+E) List(Liste)
+Doğru Cevap: A
+Kısa Anlatım: "anahtar: değer" çiftleri Dictionary (Sözlük) veri yapısında kullanılır.
+
+Soru 17:
+Aşağıdaki operatörlerden hangisi Python'da üslü sayı almak için kullanılır?
+A) /
+B) **
+C) //
+D) %
+E) x
+Doğru Cevap: B
+Kısa Anlatım: Üs alma operatörü ** işaretidir (ör. 2 ** 3 = 8).
+
+Soru 18:
+Bir metin dizesinin uzunluğunu(karakter sayısını) öğrenmek için kullanılan fonksiyon aşağıdakilerden hangisidir?
+A) index()
+B) size()
+C) length()
+D) len()
+E) count()
+Doğru Cevap: D
+Kısa Anlatım: Uzunluk öğrenmek için len() fonksiyonu kullanılır.
+
+Soru 19:
+for num in range(2,-5,-1):
+    print(num, end=", ")
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) 2, 1, 0, -1, -2, -3, -4, -5
+B) 2, 0, -2, -4
+C) 2, 1, 0, -1, -2, -3, -4
+D) 2, 1, 0
+E) -5,-4,-3,-2,-1,0,1,2
+Doğru Cevap: C
+Kısa Anlatım: range(2, -5, -1) ifadesi 2'den -5 hariç -1 adımla 2, 1, 0, -1, -2, -3, -4 sayılarını üretir.
+
+Soru 20:
+x = 0
+while (x < 100):
+    x+=2
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur ?
+A) 102
+B) 101
+C) 100
+D) 99
+E) 98
+Doğru Cevap: C
+Kısa Anlatım: Döngü sonunda x değeri 100 olur.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 7: DENEME SINAV SORULARI 6 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+def display():
+    c= 0
+    c = 10+20
+print(display())
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) None
+B) 0
+C) 10
+D) 20
+E) 30
+Doğru Cevap: A
+Kısa Anlatım: return deyimi olmadığı için display() fonksiyonu None döndürür.
+
+Soru 2:
+Bir sözlükte bir anahtara karşılık gelen değeri almak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) get()
+B) append()
+C) index()
+D) indexOf()
+E) find()
+Doğru Cevap: A
+Kısa Anlatım: Sözlükte anahtarın değerini almak için get() metodu kullanılır.
+
+Soru 3:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) popitem()
+D) keys()
+E) clear()
+Doğru Cevap: E
+Kısa Anlatım: Sözlükteki tüm öğeleri silen metot clear() metodudur.
+
+Soru 4:
+Aşağıdaki Python sözlük fonksiyonlarından hangisi sözlükteki tüm öğeleri kaldırır ?
+A) values()
+B) items()
+C) clear()
+D) popitem()
+E) keys()
+Doğru Cevap: C
+Kısa Anlatım: Sözlükteki tüm öğeleri temizleyen metot clear() metodudur.
+
+Soru 5:
+x = 50
+def fonksiyon():
+    global x
+    x = 100
+fonksiyon()
+print(x)
+Yukarıdaki Python kodu ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Kod 50 yazdırır, çünkü global anahtar kelimesi yerel x üzerinde etkili değildir.
+B) Kod hata verir çünkü x, global anahtar kelimesiyle kullanılmamalıdır.
+C) Kod 100 yazdırır, çünkü global anahtar kelimesi ile global x değiştirilmiştir.
+D) Kod 50 yazdırır, çünkü x'in değeri fonksiyonun dışında tanımlanmıştır.
+E) Kod hiçbir çıktı vermez.
+Doğru Cevap: C
+Kısa Anlatım: global x anahtar kelimesi ile küresel x değeri 100 olarak değiştirilir.
+
+Soru 6:
+Python'da bir modülün içindeki tanımları başka bir modüle aktarmak(dahil etmek) için kullanılan anahtar kelime aşağıdakilerden hangisidir?
+A) default
+B) return
+C) import
+D) class
+E) export
+Doğru Cevap: C
+Kısa Anlatım: İçe aktarma işlemi için import anahtar kelimesi kullanılır.
+
+Soru 7:
+Python modülü, geçerli Python kodunu içeren ------- dosya uzantısına sahip bir dosyadır.
+Yukarıdaki tanımda boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) .pym
+B) .pymodule
+C) .module
+D) .m
+E) .py
+Doğru Cevap: E
+Kısa Anlatım: Python modül dosyalarının uzantısı .py'dir.
+
+Soru 8:
+Aşağıdakilerden hangisi Python'da kullanıcıdan veri almak için kullanılan bir methoddur?
+A) chr()
+B) input()
+C) abs()
+D) print()
+E) len()
+Doğru Cevap: B
+Kısa Anlatım: Kullanıcıdan girdi almak için input() kullanılır.
+
+Soru 9:
+x = 0
+while (x < 100):
+    x+=2
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur ?
+A) 102
+B) 101
+C) 100
+D) 99
+E) 98
+Doğru Cevap: C
+Kısa Anlatım: Döngü sonunda x değeri 100 olur.
+
+Soru 10:
+Python programlama dilinde liste elemanlarını oluşturmak için kullanılan dilimleme operatörü aşağıdakilerden hangisidir?
+A) =
+B) <
+C) &&
+D) !
+E) :
+Doğru Cevap: E
+Kısa Anlatım: Dilimleme (slicing) için iki nokta üst üste (:) operatörü kullanılır.
+
+Soru 11:
+Aşağıdakilerden hangisi Python'da x değişkenine 100 değerini atamak için kullanılır?
+A) x := 100
+B) x <- 100
+C) let x = 100
+D) x << 100
+E) x = 100
+Doğru Cevap: E
+Kısa Anlatım: Atama operatörü tek eşittir (=) işaretidir: x = 100.
+
+Soru 12:
+Python'da bir modülün içindeki tanımları başka bir modüle aktarmak(dahil etmek) için kullanılan anahtar kelime aşağıdakilerden hangisidir?
+A) return
+B) export
+C) import
+D) class
+E) default
+Doğru Cevap: C
+Kısa Anlatım: İçe aktarma işlemi import ile yapılır.
+
+Soru 13:
+Python’da tek satırlık bir yorum eklemek için kullanılan sembol aşağıdakilerden hangisidir?
+A) //
+B) /*
+C) #
+D) !
+E) %
+Doğru Cevap: C
+Kısa Anlatım: Tek satırlık yorum satırı # sembolü ile başlar.
+
+Soru 14:
+Python'un bir yapıyı paket olarak kabul etmesi için ------- adlı bir dosya içermelidir.
+Yukarıdaki boşluğu aşağıdakilerden hangisi doğru şekilde tamamlar ?
+A) __main__.py
+B) main.py
+C) __init__.py
+D) __package__.py
+E) package.py
+Doğru Cevap: C
+Kısa Anlatım: Paketin tanınması için __init__.py dosyasını içermesi gerekir.
+
+Soru 15:
+dm = ("Portakal", [10, 20, 30], (5, 15, 25))
+Yukarıdaki dm isimli değişkene atanan demette, 20 değerine erişmek için aşağıdakilerden hangisi kullanılır?
+A) dm[1:2][1]
+B) dm[1:2:3][1]
+C) dm[1:][3]
+D) dm[1:2](1)
+E) dm[1][1]
+Doğru Cevap: E
+Kısa Anlatım: dm[1][1] ile 1. indeksteki listenin 1. elemanı olan 20 değerine erişilir.
+
+Soru 16:
+kume = {1,2,3}
+kume.add(2)
+print(kume)
+Yukarıdaki kod bloğu çalıştırıldığında ortaya çıkan ekran çıktısı aşağıdakilerden hangisidir?
+A) {1,2}
+B) {2,3}
+C) {1,2,3}
+D) {1,2,3,2}
+E) {1,2,3,4}
+Doğru Cevap: C
+Kısa Anlatım: Kümeler (set) tekrarlayan eleman barındırmaz; 2 zaten kümede bulunduğu için çıktı {1,2,3} olarak kalır.
+
+Soru 17:
+Python'da bir döngü içindeyken kendisinden sonraki kodları çalıştırmadan, döngünün başına gelerek işleme bir sonraki eleman ile devam edilmesini sağlayan deyim aşağıdakilerden hangisidir?
+A) break
+B) for
+C) pass
+D) continue
+E) case
+Doğru Cevap: D
+Kısa Anlatım: Mevcut adımı atlayıp döngünün sonraki elemanına geçmeyi sağlayan deyim continue deyimidir.
+
+Soru 18:
+Aşağıdakilerden hangisi Python'da fonksiyon tanımlamak için geçerli bir söz dizimidir?
+A) def ornek-fonksiyon():
+B) function ornek_fonksiyon()
+C) def ornek-fonksiyon();
+D) function ornek_fonksiyon():
+E) def ornek_fonksiyon():
+Doğru Cevap: E
+Kısa Anlatım: Geçerli Python fonksiyon sözdizimi def ornek_fonksiyon(): şeklindedir.
+
+Soru 19:
+x = 0
+a = 3
+b = 4
+if a > 0:
+    if b < 0:
+        x = x + 1
+    elif a > 5:
+        x = x + 2
+    else:
+        x = x + 3
+else:
+    x = x + 4
+print(x)
+Yukarıdaki kod bloğu çalıştırıldığında x değeri kaç olur?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: D
+Kısa Anlatım: İçteki else bloğu çalışarak x = 0 + 3 = 3 sonucunu verir.
+
+Soru 20:
+Aşağıdakilerden hangisi Python'da kullanıcıdan veri almak için kullanılan bir methoddur?
+A) chr()
+B) input()
+C) len()
+D) abs()
+E) print()
+Doğru Cevap: B
+Kısa Anlatım: Kullanıcıdan girdi almak için input() kullanılır.

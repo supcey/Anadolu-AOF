@@ -1,0 +1,394 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
+
+/**
+ * Normalizes a section header into a concise, consistent display label.
+ */
+function normalizeSectionName(raw) {
+  const cleaned = raw
+    .replace(/^BÖLÜM\s*\d+\s*:\s*/i, '')
+    .replace(/\(\s*\d+\s*SORU\s*\)/i, '')
+    .trim();
+
+  if (/KENDİMİZİ\s+SINAYALIM/i.test(cleaned)) {
+    return 'Kendimizi Sınayalım';
+  }
+  const denemeMatch = cleaned.match(/DENEME(?:\s+SINAV(?:I|LARI)?)?(?:\s+SORULARI)?\s*(\d+)/i);
+  if (denemeMatch) {
+    return `Deneme ${denemeMatch[1]}`;
+  }
+  return cleaned;
+}
+
+/**
+ * Extracts course name from a document title line if === DERS: ... === is not used.
+ */
+function extractCourseFromBanner(text, fallbackFileName) {
+  const bannerMatch = text.match(/AÖF\s+[^-\r\n]+-\s*([^\r\n]+?)(?:\s+VİZE|\s+FİNAL|\s+SORU\s+BANKASI|$)/i);
+  if (bannerMatch) {
+    return bannerMatch[1]
+      .trim()
+      .toLocaleLowerCase('tr-TR')
+      .replace(/(^|\s)\S/g, (ch) => ch.toLocaleUpperCase('tr-TR'));
+  }
+  return path.basename(fallbackFileName, path.extname(fallbackFileName));
+}
+
+/**
+ * Heuristic to detect whether an unfenced line is Python code rather than Turkish prose.
+ */
+function isPythonCodeLine(line) {
+  const trimmed = line.trim();
+  if (!trimmed) return false;
+
+  // Indented lines are almost always code blocks in these exams
+  if (/^\s{2,}|\t/.test(line)) return true;
+
+  // Explicit Python statements / keywords
+  if (/^(def|class|for|while|if|elif|else|try|except|finally|with|import|from|return|global|nonlocal|pass|break|continue|lambda|assert|raise|del|yield)\b/.test(trimmed)) {
+    // Guard against Turkish sentences starting with "for" etc. (none in Turkish, except maybe "import"?)
+    if (/^(else|try|finally)\s*:/.test(trimmed)) return true;
+    if (/^(def|for|while|if|elif|class|with|import|from|return|global)\s+/.test(trimmed)) return true;
+    if (/^(while|if|elif)\s*\(/.test(trimmed)) return true;
+  }
+
+  // print(...) or standalone function/method calls like test(), bacon(), y.append(4), kume.add(2)
+  if (/^print\s*\(/.test(trimmed)) return true;
+  if (/^[a-zA-ZçğıöşüÇĞİÖŞÜ_][\wçğıöşüÇĞİÖŞÜ]*(\.[a-zA-Z_]\w*)?\s*\([^)]*\)\s*;?$/.test(trimmed)) return true;
+
+  // Variable assignment: x = 10, a, b = 1, 2, aTuple[1] = 800, x += 2
+  if (/^[a-zA-ZçğıöşüÇĞİÖŞÜ_][\wçğıöşüÇĞİÖŞÜ]*(\s*,\s*[a-zA-ZçğıöşüÇĞİÖŞÜ_][\wçğıöşüÇĞİÖŞÜ]*)*(\[[^\]]+\])?\s*(\+=|-=|\*=|\/=|%=|=)\s*.+/.test(trimmed)) {
+    return true;
+  }
+
+  return false;
+}
+
+/**
+ * Splits a question stem into prose (questionText) and optional codeBlock.
+ * Supports both fenced ```python ... ``` blocks and unfenced inline Python blocks.
+ */
+function splitStemAndCode(stemLines) {
+  const joined = stemLines.join('\n').trim();
+
+  // Case 1: Explicit fenced code block ```python ... ``` or ``` ... ```
+  const fenceRegex = /```([a-zA-Z0-9_-]*)\r?\n([\s\S]*?)```/;
+  const fenceMatch = joined.match(fenceRegex);
+  if (fenceMatch) {
+    const codeLanguage = (fenceMatch[1] || 'python').toLowerCase();
+    const codeBlock = fenceMatch[2].replace(/\s+$/, '');
+    const questionText = joined
+      .replace(fenceRegex, '')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean)
+      .join('\n');
+    return { questionText, codeBlock, codeLanguage };
+  }
+
+  // Case 2: Unfenced Python code lines mixed with question prose
+  const codeLines = [];
+  const textLines = [];
+
+  for (const rawLine of stemLines) {
+    if (!rawLine.trim()) continue;
+    if (isPythonCodeLine(rawLine)) {
+      codeLines.push(rawLine.replace(/\s+$/, ''));
+    } else {
+      textLines.push(rawLine.trim());
+    }
+  }
+
+  if (codeLines.length > 0) {
+    // Normalize minimal common indentation
+    const minIndent = Math.min(
+      ...codeLines.filter((l) => l.trim()).map((l) => l.match(/^\s*/)[0].length)
+    );
+    const normalizedCode = codeLines.map((l) => l.slice(minIndent)).join('\n');
+    return {
+      questionText: textLines.join('\n'),
+      codeBlock: normalizedCode,
+      codeLanguage: 'python',
+    };
+  }
+
+  return {
+    questionText: textLines.join('\n'),
+    codeBlock: null,
+    codeLanguage: null,
+  };
+}
+
+/**
+ * Builds a canonical deduplication key from questionText + codeBlock.
+ */
+function buildDedupKey(course, questionText, codeBlock) {
+  const norm = (str) =>
+    (str || '')
+      .replace(/[“”]/g, '"')
+      .replace(/[‘’]/g, "'")
+      .replace(/\s+/g, ' ')
+      .replace(/\s+([?!.,;:])/g, '$1')
+      .trim()
+      .toLocaleLowerCase('tr-TR');
+
+  return `${norm(course)}||${norm(questionText)}||${norm(codeBlock)}`;
+}
+
+/**
+ * Parses a single .txt question bank file into raw question objects.
+ */
+function parseTxtFile(filePath) {
+  const raw = fs.readFileSync(filePath, 'utf8');
+  const lines = raw.split(/\r?\n/);
+
+  let currentCourse = extractCourseFromBanner(raw, filePath);
+  let currentSection = 'Genel';
+
+  const rawQuestions = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const trimmed = lines[i].trim();
+
+    // Format A: === DERS: ... | BÖLÜM: ... ===
+    const dersBolumMatch = trimmed.match(/^=+\s*DERS:\s*(.+?)\s*\|\s*BÖLÜM:\s*(.+?)\s*=+$/i);
+    if (dersBolumMatch) {
+      currentCourse = dersBolumMatch[1].trim();
+      currentSection = normalizeSectionName(dersBolumMatch[2].trim());
+      i++;
+      continue;
+    }
+
+    // Format B: BÖLÜM X: ...
+    if (/^BÖLÜM\s*\d+\s*:/i.test(trimmed)) {
+      currentSection = normalizeSectionName(trimmed);
+      i++;
+      continue;
+    }
+
+    // Question start: Soru X:
+    const qStartMatch = trimmed.match(/^Soru\s+(\d+)\s*:\s*(.*)$/i);
+    if (qStartMatch) {
+      const questionNumber = Number(qStartMatch[1]);
+      const stemLines = [];
+      if (qStartMatch[2].trim()) {
+        stemLines.push(qStartMatch[2]);
+      }
+
+      i++;
+      const options = {};
+      let correctAnswer = '';
+      let explanation = '';
+      let inOptions = false;
+      let lastOptionKey = null;
+
+      while (i < lines.length) {
+        const line = lines[i];
+        const t = line.trim();
+
+        // Stop if next question or next section header starts
+        if (
+          /^Soru\s+\d+\s*:/i.test(t) ||
+          /^BÖLÜM\s*\d+\s*:/i.test(t) ||
+          /^=+\s*DERS:/i.test(t) ||
+          /^-{10,}$/.test(t) ||
+          /^={10,}$/.test(t)
+        ) {
+          break;
+        }
+
+        const optMatch = t.match(/^([A-E])\)\s*(.*)$/);
+        const ansMatch = t.match(/^Doğru\s+Cevap\s*:\s*([A-E])/i);
+        const expMatch = t.match(/^(?:Kısa\s+Anlatım|Açıklama)\s*:\s*(.*)$/i);
+
+        if (ansMatch) {
+          correctAnswer = ansMatch[1].toUpperCase();
+          inOptions = false;
+          lastOptionKey = null;
+        } else if (expMatch) {
+          explanation = expMatch[1].trim();
+          inOptions = false;
+          lastOptionKey = null;
+        } else if (optMatch) {
+          inOptions = true;
+          lastOptionKey = optMatch[1].toUpperCase();
+          options[lastOptionKey] = optMatch[2].trim();
+        } else if (explanation) {
+          // Multi-line explanation continuation
+          if (t) explanation += ' ' + t;
+        } else if (inOptions && lastOptionKey && t) {
+          // Multi-line option continuation
+          options[lastOptionKey] += '\n' + t;
+        } else if (!inOptions) {
+          stemLines.push(line);
+        }
+
+        i++;
+      }
+
+      const { questionText, codeBlock, codeLanguage } = splitStemAndCode(stemLines);
+      rawQuestions.push({
+        course: currentCourse,
+        section: currentSection,
+        questionNumber,
+        questionText,
+        codeBlock,
+        codeLanguage,
+        options,
+        correctAnswer,
+        explanation,
+        sourceFile: path.relative(ROOT_DIR, filePath).replace(/\\/g, '/'),
+      });
+      continue;
+    }
+
+    i++;
+  }
+
+  return rawQuestions;
+}
+
+/**
+ * Finds all question bank .txt files in the workspace (or uses CLI args).
+ */
+function findInputFiles() {
+  const args = process.argv.slice(2);
+  if (args.length > 0) {
+    return args.map((p) => path.resolve(ROOT_DIR, p));
+  }
+
+  const found = [];
+  function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.name.startsWith('.') || entry.name === 'node_modules') continue;
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+      } else if (entry.isFile() && /\.txt$/i.test(entry.name)) {
+        found.push(full);
+      }
+    }
+  }
+  walk(ROOT_DIR);
+  return found;
+}
+
+function main() {
+  const inputFiles = findInputFiles();
+  if (inputFiles.length === 0) {
+    console.error('Hiç .txt soru dosyası bulunamadı.');
+    process.exit(1);
+  }
+
+  const allRaw = [];
+  for (const file of inputFiles) {
+    const parsed = parseTxtFile(file);
+    console.log(`[OK] ${path.relative(ROOT_DIR, file)} -> ${parsed.length} ham soru okundu.`);
+    allRaw.push(...parsed);
+  }
+
+  // Deduplicate while preserving section tags
+  const uniqueMap = new Map();
+  const duplicateLog = [];
+
+  for (const q of allRaw) {
+    const key = buildDedupKey(q.course, q.questionText, q.codeBlock);
+    if (!uniqueMap.has(key)) {
+      uniqueMap.set(key, {
+        ...q,
+        sections: [q.section],
+        occurrences: 1,
+      });
+    } else {
+      const existing = uniqueMap.get(key);
+      existing.occurrences += 1;
+      if (!existing.sections.includes(q.section)) {
+        existing.sections.push(q.section);
+      }
+      // Prefer longer/more informative explanation if existing was empty
+      if (!existing.explanation && q.explanation) {
+        existing.explanation = q.explanation;
+      }
+      duplicateLog.push({
+        section: q.section,
+        questionNumber: q.questionNumber,
+        firstSection: existing.section,
+        firstNumber: existing.questionNumber,
+        preview: q.questionText.slice(0, 70),
+      });
+    }
+  }
+
+  const questions = Array.from(uniqueMap.values()).map((q, idx) => ({
+    id: `q-${String(idx + 1).padStart(3, '0')}`,
+    course: q.course,
+    section: q.section,
+    sections: q.sections,
+    occurrences: q.occurrences,
+    questionText: q.questionText,
+    codeBlock: q.codeBlock,
+    codeLanguage: q.codeLanguage,
+    options: q.options,
+    correctAnswer: q.correctAnswer,
+    explanation: q.explanation,
+  }));
+
+  // Collect metadata (courses & sections in appearance order)
+  const courses = [...new Set(questions.map((q) => q.course))];
+  const sections = [];
+  for (const q of allRaw) {
+    if (!sections.includes(q.section)) sections.push(q.section);
+  }
+
+  const output = {
+    meta: {
+      generatedAt: new Date().toISOString(),
+      totalRawQuestions: allRaw.length,
+      uniqueQuestions: questions.length,
+      duplicatesRemoved: allRaw.length - questions.length,
+      courses,
+      sections,
+    },
+    questions,
+  };
+
+  const jsonPath = path.join(ROOT_DIR, 'questions.json');
+  fs.writeFileSync(jsonPath, JSON.stringify(output, null, 2), 'utf8');
+
+  // Also emit a client-side JS bundle fallback so index.html works seamlessly even via file://
+  const jsFallbackPath = path.join(ROOT_DIR, 'questions-data.js');
+  fs.writeFileSync(
+    jsFallbackPath,
+    `window.__QUESTIONS_DATA__ = ${JSON.stringify(output)};\n`,
+    'utf8'
+  );
+
+  // Validation checks
+  const invalid = questions.filter(
+    (q) =>
+      !q.questionText ||
+      Object.keys(q.options).length < 4 ||
+      !q.correctAnswer ||
+      !q.options[q.correctAnswer]
+  );
+
+  console.log('\n=== AYRIŞTIRMA ÖZETİ ===');
+  console.log(`Toplam ham soru     : ${allRaw.length}`);
+  console.log(`Tekilleştirilen     : ${allRaw.length - questions.length}`);
+  console.log(`Benzersiz soru      : ${questions.length}`);
+  console.log(`Kod bloklu soru     : ${questions.filter((q) => q.codeBlock).length}`);
+  console.log(`Bölümler            : ${sections.join(', ')}`);
+  console.log(`Eksik/hatalı soru   : ${invalid.length}`);
+  if (invalid.length > 0) {
+    console.warn('Hatalı sorular:', invalid);
+  }
+  console.log(`Çıktı yazıldı       : ${jsonPath}`);
+}
+
+main();
