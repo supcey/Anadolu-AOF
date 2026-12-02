@@ -22,6 +22,10 @@ function normalizeSectionName(raw) {
   if (denemeMatch) {
     return `Deneme ${denemeMatch[1]}`;
   }
+  const bolumTopicMatch = cleaned.match(/^BÖLÜM\s*(\d+)\s*[-–:]\s*(.+)$/i);
+  if (bolumTopicMatch) {
+    return `Bölüm ${bolumTopicMatch[1]} - ${bolumTopicMatch[2].trim()}`;
+  }
   return cleaned;
 }
 
@@ -70,8 +74,35 @@ function isPythonCodeLine(line) {
 }
 
 /**
+ * Detects HTML or CSS code lines (excluding Roman numeral list items like "I. <form>").
+ */
+function detectWebCodeKind(line) {
+  const trimmed = line.trim();
+  if (!trimmed) return null;
+  if (/^(?:I|II|III|IV|V)\.\s+/.test(trimmed)) return null;
+
+  // HTML tag line: <ol>, <li>A</li>, </ol>, <div class="..."> (must end with '>', never a prose sentence)
+  if (/^<\/?[a-zA-Z][a-zA-Z0-9-]*(\s[^>]*)?\/?>(?:[^?]*<\/[a-zA-Z][a-zA-Z0-9-]*>)?\s*$/.test(trimmed)) {
+    return 'html';
+  }
+
+  // CSS block delimiters & rules: "p {", "}", "color: red;"
+  if (/^[a-zA-Z0-9_.*#:\-\s,>+~\[\]="']+\{\s*$/.test(trimmed)) {
+    return 'css';
+  }
+  if (trimmed === '}') {
+    return 'css';
+  }
+  if (/^[a-z-]+\s*:\s*[^;]+;\s*$/i.test(trimmed)) {
+    return 'css';
+  }
+
+  return null;
+}
+
+/**
  * Splits a question stem into prose (questionText) and optional codeBlock.
- * Supports both fenced ```python ... ``` blocks and unfenced inline Python blocks.
+ * Supports fenced ```lang ... ``` blocks as well as unfenced Python, HTML, and CSS blocks.
  */
 function splitStemAndCode(stemLines) {
   const joined = stemLines.join('\n').trim();
@@ -91,14 +122,20 @@ function splitStemAndCode(stemLines) {
     return { questionText, codeBlock, codeLanguage };
   }
 
-  // Case 2: Unfenced Python code lines mixed with question prose
+  // Case 2: Unfenced HTML / CSS / Python code lines mixed with question prose
   const codeLines = [];
   const textLines = [];
+  const detectedLangs = new Set();
 
   for (const rawLine of stemLines) {
     if (!rawLine.trim()) continue;
-    if (isPythonCodeLine(rawLine)) {
+    const webKind = detectWebCodeKind(rawLine);
+    if (webKind) {
       codeLines.push(rawLine.replace(/\s+$/, ''));
+      detectedLangs.add(webKind);
+    } else if (isPythonCodeLine(rawLine)) {
+      codeLines.push(rawLine.replace(/\s+$/, ''));
+      detectedLangs.add('python');
     } else {
       textLines.push(rawLine.trim());
     }
@@ -110,10 +147,15 @@ function splitStemAndCode(stemLines) {
       ...codeLines.filter((l) => l.trim()).map((l) => l.match(/^\s*/)[0].length)
     );
     const normalizedCode = codeLines.map((l) => l.slice(minIndent)).join('\n');
+    const codeLanguage = detectedLangs.has('css')
+      ? 'css'
+      : detectedLangs.has('html')
+        ? 'html'
+        : 'python';
     return {
       questionText: textLines.join('\n'),
       codeBlock: normalizedCode,
-      codeLanguage: 'python',
+      codeLanguage,
     };
   }
 
@@ -223,8 +265,8 @@ function parseTxtFile(filePath) {
           // Multi-line explanation continuation
           if (t) explanation += ' ' + t;
         } else if (inOptions && lastOptionKey && t) {
-          // Multi-line option continuation
-          options[lastOptionKey] += '\n' + t;
+          // Multi-line option continuation (preserve leading indentation for HTML/CSS blocks)
+          options[lastOptionKey] += '\n' + line.replace(/\s+$/, '');
         } else if (!inOptions) {
           stemLines.push(line);
         }
@@ -276,6 +318,7 @@ function findInputFiles() {
     }
   }
   walk(ROOT_DIR);
+  found.sort((a, b) => a.localeCompare(b, 'tr-TR'));
   return found;
 }
 
@@ -339,11 +382,29 @@ function main() {
     explanation: q.explanation,
   }));
 
-  // Collect metadata (courses & sections in appearance order)
+  // Collect metadata (courses, per-course stats & sections in appearance order)
   const courses = [...new Set(questions.map((q) => q.course))];
   const sections = [];
   for (const q of allRaw) {
     if (!sections.includes(q.section)) sections.push(q.section);
+  }
+
+  const courseStats = {};
+  for (const course of courses) {
+    const rawCount = allRaw.filter((q) => q.course === course).length;
+    const uniqueCount = questions.filter((q) => q.course === course).length;
+    const courseSections = [];
+    for (const q of allRaw) {
+      if (q.course === course && !courseSections.includes(q.section)) {
+        courseSections.push(q.section);
+      }
+    }
+    courseStats[course] = {
+      totalRawQuestions: rawCount,
+      uniqueQuestions: uniqueCount,
+      duplicatesRemoved: rawCount - uniqueCount,
+      sections: courseSections,
+    };
   }
 
   const output = {
@@ -354,6 +415,7 @@ function main() {
       duplicatesRemoved: allRaw.length - questions.length,
       courses,
       sections,
+      courseStats,
     },
     questions,
   };

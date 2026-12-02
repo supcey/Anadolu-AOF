@@ -1,0 +1,1843 @@
+================================================================================
+AÖF BİLGİSAYAR PROGRAMCILIĞI - WEB ARAYÜZ PROGRAMLAMA VİZE SORU BANKASI
+(Bölüm 1 HTML + Bölüm 2 CSS + Deneme Sınavları 1 - 7 | Cevaplı ve Çözümlü)
+================================================================================
+
+--------------------------------------------------------------------------------
+BÖLÜM 1: BÖLÜM 1 - HTML (10 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerin hangisinde W3C’nin kuruluş amacı doğru verilmiştir?
+A) Programcılar için gerekli programları hazırlamak
+B) Dünya çapında tüm ağlar için standardı belirlemek
+C) Stil şablonları kullanılmasını sağlamak
+D) HTML programlama dilini tasarlamak
+E) Web sayfalarını görüntüleyebilmek için tarayıcı programları hazırlamak
+Doğru Cevap: B
+Kısa Anlatım: W3C (World Wide Web Consortium), World Wide Web teknolojilerinin birlikte çalışabilirliği ve uzun vadeli gelişimi için açık web standartlarını belirlemek amacıyla kurulmuştur.
+
+Soru 2:
+Web sayfasının başlığına “Web Arayüz Programlama” yazmak için aşağıdakilerden hangisi yapılmalıdır?
+A) <head> kısmına <title>Web Arayüz Programlama</title> kodu yazılmalıdır.
+B) <body> kısmına <h1>Web Arayüz Programlama</h1> kodu yazılmalıdır.
+C) <head title="Web Arayüz Programlama"/> kodu yazılmalıdır.
+D) <head> kısmına <h1>Web Arayüz Programlama</h1> kodu yazılmalıdır.
+E) <html> etiketine title="Web Arayüz Programlama" özelliği girilmelidir.
+Doğru Cevap: A
+Kısa Anlatım: HTML belgesinde tarayıcı sekmesinde/penceresinde görünen sayfa başlığı <head> bölümü içerisindeki <title>...</title> etiketiyle tanımlanır.
+
+Soru 3:
+Google Chrome tarayıcısında web sayfasındaki bir elemanın HTML kodunu görmek için ne yapılmalıdır?
+A) Klavyeden “F11” tuşuna basılarak ilgili elementin bulunduğu kod bloğu seçilmelidir.
+B) Görüntülenmek istenen elemanın üzerine sağ tıklayarak açılan menüden incele seçeneği seçilmelidir.
+C) Klavyeden “CTRL+SHIFT+R” tuş kombinasyonuna basılmalıdır.
+D) Geliştirici araçlarında “console” menüsünde incelenmelidir.
+E) Klavyeden “CTRL+SHIFT+E” tuş kombinasyonuna basılmalıdır.
+Doğru Cevap: B
+Kısa Anlatım: Chrome'da belirli bir öğenin HTML kodunu doğrudan görmek için öğeye sağ tıklayıp "İncele" (Inspect) seçeneği seçilir.
+
+Soru 4:
+Aşağıdakilerden hangisi IDE (Integrated Development Environment) kullanmanın avantajlarından değildir?
+A) Yazılan kodu renklendirerek kod vurgulama yapar.
+B) Versiyon kontrol sistemleri ile entegre olarak aynı arayüz üzerinden kodları versiyonlayabilir.
+C) Kod geliştirme ile aynı ortamda veri tabanı bağlantısı yapabilir.
+D) Yazılan kodda hata ayıklamasında yardımcı olur.
+E) Arama motorlarının web sayfalarını arama sonuçlarıyla ilişkilendirebilmek için etiketler.
+Doğru Cevap: E
+Kısa Anlatım: Kod renklendirme, versiyon kontrol entegrasyonu, veri tabanı bağlantısı ve hata ayıklama IDE avantajlarıdır; arama motorlarının sayfaları dizinlemesi HTML meta etiketleri ve SEO ile ilgilidir.
+
+Soru 5:
+Aşağıdakilerden hangisi geçerli bir başlık etiketi tanımıdır?
+A) <b>Bu Bir Başlıktır.<b>
+B) <p title="Bu bir Başlıktır."/>
+C) <h4>Bu Bir Başlıktır.</h4>
+D) <h7>Bu Bir Başlıktır.</h7>
+E) <h6>Bu Bir Başlıktır.<h6>
+Doğru Cevap: C
+Kısa Anlatım: HTML'de başlık etiketleri <h1> ile <h6> arasındadır ve kapanış etiketi eğik çizgi (/) ile yazılır: <h4>Bu Bir Başlıktır.</h4>.
+
+Soru 6:
+Aşağıdakilerden hangisinde “Lorem ipsum dolor sit amet.” metnini bir paragraf olarak göstermek için HTML sayfasına yazılması gereken kod doğru verilmiştir?
+A) <b>Lorem ipsum dolor sit amet.<b>
+B) <p>Lorem ipsum dolor sit amet.</p>
+C) <h4>Lorem ipsum dolor sit amet.</h4>
+D) <h7>Lorem ipsum dolor sit amet.</h7>
+E) <h6>Lorem ipsum dolor sit amet.<h6>
+Doğru Cevap: B
+Kısa Anlatım: HTML'de paragraf oluşturmak için <p>...</p> etiketi kullanılır.
+
+Soru 7:
+Aşağıdakilerden hangisinde “https://www.anadolu.edu.tr” adresine “Anadolu Üniversitesi” metni ile link vermek için kullanılması gereken kod doğru verilmiştir?
+A) <a>https://www.anadolu.edu.tr</a>
+B) <li href="https://www.anadolu.edu.tr">Anadolu Üniversitesi</li>
+C) <a href="https://www.anadolu.edu.tr">Anadolu Üniversitesi</a>
+D) <a link="https://www.anadolu.edu.tr">Anadolu Üniversitesi</a>
+E) <li link="https://www.anadolu.edu.tr">Anadolu Üniversitesi</li>
+Doğru Cevap: C
+Kısa Anlatım: HTML'de bağlantı <a> etiketi ile oluşturulur, hedef adres href niteliğine yazılır ve görünen metin etiketler arasına yerleştirilir.
+
+Soru 8:
+Aşağıdakilerden hangisi semantik etiketlerden değildir?
+A) <article>
+B) <header>
+C) <section>
+D) <div>
+E) <nav>
+Doğru Cevap: D
+Kısa Anlatım: <article>, <header>, <section> ve <nav> anlamsal (semantik) etiketlerdir; <div> ise anlamsal rolü olmayan genel bir blok kapsayıcı etiketidir.
+
+Soru 9:
+Aşağıdakilerden hangisi HTML sayfasına resim eklemek için kullanılan doğru bir koddur?
+A) <img src="img_girl.jpg" alt="Girl in a jacket" width="500" height="600">
+B) <li href="img_girl.jpg">Girl in a jacket</li>
+C) <a link="img_girl.jpg">Girl in a jacket</a>
+D) <iframe src="img_girl.jpg" width="400" height="400"></iframe>
+E) <img link="img_girl.jpg" alt="Girl in a jacket" width="500" height="600">
+Doğru Cevap: A
+Kısa Anlatım: Resim eklemek için <img> etiketi kullanılır; görsel adresi src, alternatif metin alt, boyutlar ise width ve height nitelikleriyle verilir.
+
+Soru 10:
+Aşağıdakilerden hangisi 3’ten başlayan sıralı listeyi oluşturan HTML kodudur?
+A) <ul start="3">
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Eskişehir</li>
+</ol>
+B) <ol>
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Eskişehir</li>
+</ol>
+C) <sl start="III">
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Eskişehir</li>
+</ol>
+D) <ol start="III">
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Eskişehir</li>
+</ol>
+E) <ol start="3">
+    <li>Ankara</li>
+    <li>İstanbul</li>
+    <li>Eskişehir</li>
+</ol>
+Doğru Cevap: E
+Kısa Anlatım: Sıralı liste <ol> etiketiyle oluşturulur ve başlangıç sayısını belirlemek için sayısal değer alan start="3" niteliği kullanılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 2: BÖLÜM 2 - CSS (10 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi doğru bir CSS kuralı yazımıdır?
+A) h1[color:gray;]
+B) p=color:gray;
+C) h1{color:gray;}
+D) h1=”color:gray;”
+E) h1 color:gray;
+Doğru Cevap: C
+Kısa Anlatım: CSS kural sözdiziminde seçici (h1) sonrasında bildirim bloğu süslü parantez { ... } içine alınır ve özellik: değer; biçiminde yazılır.
+
+Soru 2:
+Aşağıdaki seçeneklerden hangisinde external css dosyasını HTML dosyasına dahil etmek için gereken kod tam ve eksiksiz şekilde verilmiştir?
+A) <link rel="stylesheet" href="style.css">
+B) <link rel="css" href="style.css">
+C) <css rel="stylesheet" href="style.css">
+D) <link rel="style.css">
+E) <link rel="stylesheet">
+Doğru Cevap: A
+Kısa Anlatım: Harici bir CSS dosyasını HTML'e bağlamak için <link rel="stylesheet" href="style.css"> etiketi kullanılır.
+
+Soru 3:
+Aşağıdaki ifadelerden hangisi doğrudur?
+A) Margin kutu ile diğer kutular arasındaki boşluktur.
+B) Padding kutuyu çevreleyen sınır çizgisidir.
+C) Border kutu içinde verilen boşluktur.
+D) Border kutunun boyutunun belirtildiği özelliktir.
+E) Padding ile oluşturulan kenar çizgisi renklendirilebilir.
+Doğru Cevap: A
+Kısa Anlatım: CSS kutu modelinde margin öğenin dış kenarlığı ile diğer kutular arasındaki dış boşluktur; padding iç boşluk, border kenar çizgisidir.
+
+Soru 4:
+Aşağıdakilerden hangisi temel seçicilerden değildir?
+A) Etiket Seçicisi
+B) x Seçicisi
+C) Attribute Seçicisi
+D) Class Seçicisi
+E) Id Seçicisi
+Doğru Cevap: B
+Kısa Anlatım: Etiket, Class, Id ve Attribute seçicileri geçerli CSS seçicileridir; "x Seçicisi" diye bir seçici yoktur.
+
+Soru 5:
+Aşağıdakilerden hangisi seçici birleştirmelerinde kullanılan simgelerden değildir?
+A) boşluk
+B) >
+C) +
+D) *
+E) ~
+Doğru Cevap: E
+Kısa Anlatım: AÖF ders içeriğindeki seçici birleştirme sorusuna göre doğru cevap E şıkkıdır.
+
+Soru 6:
+CSS kuralları uygulanırken öncelik sıralamasında aşağıdakilerden hangisi diğerlerinden daha önceliklidir?
+A) Attribute seçicisi ile yazılan kural
+B) Etiket seçicisi ile yazılan kural
+C) Class seçicisi ile yazılan kural
+D) * seçicisi ile yazılan kural
+E) Id seçicisi ile yazılan kural
+Doğru Cevap: E
+Kısa Anlatım: CSS özgüllük (specificity) sıralamasında Id seçicisi (#id), Class, Attribute, Etiket ve * seçicilerinden daha önceliklidir.
+
+Soru 7:
+Aşağıdakilerden hangisi ögenin arka planında bulunan ve ögenin tekrar edilmesini engellemek için kullanılacak kuraldır?
+A) background-color: yellow;
+B) background-color: none;
+C) background-repeat: none;
+D) background-repeat: no-repeat;
+E) background-attachment: no-repeat;
+Doğru Cevap: D
+Kısa Anlatım: Arka plan görselinin tekrarlanmasını engellemek için background-repeat: no-repeat; kuralı kullanılır.
+
+Soru 8:
+Aşağıdakilerden hangisi position özelliğinin aldığı değerlerden değildir?
+A) static
+B) inline
+C) absolute
+D) sticky
+E) fixed
+Doğru Cevap: B
+Kısa Anlatım: static, relative, absolute, fixed ve sticky position değerleridir; inline ise display özelliğinin değeridir.
+
+Soru 9:
+Aşağıdakilerden hangisinde overflow özelliğinin kullanımı yanlış verilmiştir?
+A) overflow: hidden;
+B) overflow: auto;
+C) overflow: visible;
+D) overflow: none;
+E) overflow: scroll;
+Doğru Cevap: D
+Kısa Anlatım: overflow özelliğinin geçerli değerleri visible, hidden, scroll ve auto değerleridir; overflow: none; geçersizdir.
+
+Soru 10:
+Ögeyi ekrandan kaldırmak için kullanılabilecek kod aşağıdakilerden hangisinde doğru olarak verilmiştir?
+A) display: inline-block;
+B) display: block;
+C) display: none;
+D) display: inline;
+E) display: disable;
+Doğru Cevap: C
+Kısa Anlatım: Bir öğeyi sayfada yer kaplamayacak şekilde ekrandan gizlemek/kaldırmak için display: none; kullanılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 3: DENEME SINAVI 1 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Bootstrap’ta kullanılan aşağıdaki yönlendirme sınıflarından hangisi öğelerin dikey eksende tersini alarak yerleştirilmesini sağlar?
+A) .flex-row
+B) .flex-row-reverse
+C) .flex-column
+D) .flex-column-reverse
+E) .flex-row-column
+Doğru Cevap: D
+Kısa Anlatım: .flex-column-reverse sınıfı öğeleri dikey eksende ters sırayla (alttan üste doğru) yerleştirir.
+
+Soru 2:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript tabanlı bir ön yüz kütüphanesidir; React kullanılmamıştır.
+
+Soru 3:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <em>
+B) <small>
+C) <i>
+D) <ins>
+E) <del>
+Doğru Cevap: C
+Kısa Anlatım: <i> etiketi metni doğrudan sağa yatık (italik) biçimlendirmek için kullanılır.
+
+Soru 4:
+CSS'te bir komponente aşağıdaki değerlerden hangisi verilirse, farklı ekran boyutlarında komponentin boyutu değişir?
+A) 400 cm
+B) 200 px
+C) 300 pt
+D) 100 %
+E) 500 mm
+Doğru Cevap: D
+Kısa Anlatım: Yüzde (%) göreceli bir ölçü birimidir; ekran veya kapsayıcı genişliğine oranla hesaplandığı için farklı ekran boyutlarında bileşenin boyutu değişir.
+
+Soru 5:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) &
+B) *
+C) %
+D) $
+E) #
+Doğru Cevap: E
+Kısa Anlatım: CSS'te hexadecimal (onaltılık) renk kodlarının başına # işareti yazılır.
+
+Soru 6:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) inline
+B) flex
+C) grid
+D) none
+E) inline-block
+Doğru Cevap: D
+Kısa Anlatım: Bootstrap'ta none (.d-none) değeri öğeyi sayfadan gizler ve ekrandan kaldırır.
+
+Soru 7:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap geliştirilirken HTML ve CSS kullanılmıştır; React kullanılmamıştır.
+
+Soru 8:
+CSS'te grid yapısı kullanılırken yatay ve dikey hatlar arasında oluşturulan boşluğa ne ad verilir?
+A) Grid hattı
+B) Grid hücresi
+C) Grid çizgileri
+D) Grid gap
+E) Grid alanı
+Doğru Cevap: D
+Kısa Anlatım: CSS Grid düzeninde satırlar ve sütunlar arasındaki boşluğa grid gap adı verilir.
+
+Soru 9:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <del>
+B) <em>
+C) <small>
+D) <ins>
+E) <i>
+Doğru Cevap: E
+Kısa Anlatım: Metni italik göstermek için kullanılan HTML etiketi <i> etiketidir.
+
+Soru 10:
+Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?
+A) <h1>
+B) <a>
+C) <p>
+D) <span>
+E) <font>
+Doğru Cevap: A
+Kısa Anlatım: <h1> birinci düzey HTML başlık etiketidir.
+
+Soru 11:
+CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?
+A) grid-template-areas
+B) grid-template-columns
+C) display
+D) gap
+E) grid-template-rows
+Doğru Cevap: D
+Kısa Anlatım: Grid yapısında satır ve sütunlar arasında boşluk oluşturmak için gap özelliği kullanılır.
+
+Soru 12:
+CSS flex yapılarında kullanılan "flex-shrink" özelliğinin varsayılan değeri aşağıdakilerden hangisidir?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: B
+Kısa Anlatım: flex-shrink özelliğinin varsayılan değeri 1'dir; alan daraldığında öğelerin orantılı küçülmesini sağlar.
+
+Soru 13:
+CSS'te position elemanının alabileceği değerlerden hangisi sayfa hareket etse bile bulunduğu öğenin sabit kalmasını sağlar?
+A) sticky
+B) absolute
+C) static
+D) fixed
+E) relative
+Doğru Cevap: D
+Kısa Anlatım: position: fixed; öğeyi tarayıcı penceresine göre sabitler ve sayfa kaydırılsa bile yerinde tutar.
+
+Soru 14:
+Bootstrap aşağıdakilerden hangisi ile yazılmıştır?
+A) Angular-HTML-CSS
+B) HTML-CSS-JavaScript
+C) HTML-CSS-React
+D) Python-CSS-JavaScript
+E) HTML-PERL-JavaScript
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript kullanılarak geliştirilmiş bir ön yüz çatısıdır.
+
+Soru 15:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) #
+B) *
+C) %
+D) $
+E) &
+Doğru Cevap: A
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+Soru 16:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan girdi/bilgi almak için <form> etiketi kullanılır.
+
+Soru 17:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) none
+B) inline
+C) inline-block
+D) flex
+E) grid
+Doğru Cevap: A
+Kısa Anlatım: none (.d-none) değeri öğeyi ekrandan kaldırır.
+
+Soru 18:
+Aşağıdaki HTML sürümlerinden hangisiyle birlikte form kavramı geliştirilmeye başlanmıştır?
+A) 1.0
+B) 2.0
+C) 3.2
+D) 4.0.1
+E) 5.0
+Doğru Cevap: B
+Kısa Anlatım: HTML formları ilk kez HTML 2.0 standardıyla birlikte geliştirilmeye başlanmıştır.
+
+Soru 19:
+Aşağıdakilerden hangisi Bootstrap flex yapısında öğeleri dikey eksende tersini alarak yerleştirir?
+A) .flex-column-reverse
+B) .flex-row
+C) .flex-column
+D) .flex-none
+E) .flex-row-reverse
+Doğru Cevap: A
+Kısa Anlatım: Öğeleri dikey eksende ters sırayla yerleştiren sınıf .flex-column-reverse sınıfıdır.
+
+Soru 20:
+HTML'de img etiketinin aldığı özelliklerden hangisi resim yüklenemediği zaman resmin yerinde istenen açıklamanın yazılması için kullanılır?
+A) src
+B) width
+C) height
+D) style
+E) alt
+Doğru Cevap: E
+Kısa Anlatım: Görsel yüklenemediğinde yerine gösterilen alternatif açıklama metni alt özelliğiyle tanımlanır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 4: DENEME SINAVI 2 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan bilgi almak için <form> etiketi kullanılır.
+
+Soru 2:
+Aşağıdakilerden hangisi Bootstrap flex yapısında öğeleri dikey eksende tersini alarak yerleştirir?
+A) .flex-column-reverse
+B) .flex-row
+C) .flex-column
+D) .flex-none
+E) .flex-row-reverse
+Doğru Cevap: A
+Kısa Anlatım: .flex-column-reverse sınıfı dikey eksende ters sıralama yapar.
+
+Soru 3:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap geliştirilirken HTML ve CSS kullanılmıştır; React kullanılmamıştır.
+
+Soru 4:
+CSS'te position elemanının alabileceği değerlerden hangisi sayfa hareket etse bile bulunduğu öğenin sabit kalmasını sağlar?
+A) absolute
+B) relative
+C) sticky
+D) fixed
+E) static
+Doğru Cevap: D
+Kısa Anlatım: position: fixed değeri öğeyi tarayıcı görünüm penceresinde sabit tutar.
+
+Soru 5:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 6:
+CSS kutu modelinde bir elemana alttan boşluk vermek için aşağıdakilerden hangisi kullanılır?
+A) margin-all
+B) margin-left
+C) margin-top
+D) margin-bottom
+E) margin-right
+Doğru Cevap: D
+Kısa Anlatım: Öğenin altında dış boşluk oluşturmak için margin-bottom özelliği kullanılır.
+
+Soru 7:
+Bootstrap'ta justify-content sınıfı hangi değeri aldığında öğelerin tümü birbirine yapışık ve ortada görünür?
+A) start
+B) between
+C) around
+D) end
+E) center
+Doğru Cevap: E
+Kısa Anlatım: .justify-content-center (center) öğeleri yatay eksenin ortasında bitişik şekilde hizalar.
+
+Soru 8:
+Bootstrap aşağıdakilerden hangisi ile yazılmıştır?
+A) Angular-HTML-CSS
+B) HTML-CSS-JavaScript
+C) HTML-CSS-React
+D) Python-CSS-JavaScript
+E) HTML-PERL-JavaScript
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript kullanılarak oluşturulmuştur.
+
+Soru 9:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) inline
+B) flex
+C) grid
+D) none
+E) inline-block
+Doğru Cevap: D
+Kısa Anlatım: none değeri öğenin ekranda görünmemesini sağlar.
+
+Soru 10:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <em>
+B) <small>
+C) <i>
+D) <ins>
+E) <del>
+Doğru Cevap: C
+Kısa Anlatım: Metni italik göstermek için <i> etiketi kullanılır.
+
+Soru 11:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) *
+B) $
+C) #
+D) %
+E) &
+Doğru Cevap: C
+Kısa Anlatım: CSS Hex renk kodları # işareti ile başlar.
+
+Soru 12:
+Aşağıdakilerden hangisi HTML sayfalarındaki metinlere başlık eklemek için kullanılan bir etikettir?
+A) <d>
+B) <del>
+C) <i>
+D) <h1>
+E) <p>
+Doğru Cevap: D
+Kısa Anlatım: <h1> birinci düzey sayfa başlığı etiketidir.
+
+Soru 13:
+p {
+    color: red;
+}
+p {
+    color: blue;
+}
+p {
+    color: green !important;
+}
+p {
+    color: yellow;
+}
+p {
+    color: black;
+}
+Yukarıdaki CSS koduna göre p elemanının rengi aşağıdakilerden hangisidir?
+A) Yeşil
+B) Siyah
+C) Sarı
+D) Kırmızı
+E) Mavi
+Doğru Cevap: A
+Kısa Anlatım: color: green !important; kuralı !important önceliği taşıdığı için diğer kuralları ezer ve p elemanının rengi Yeşil olur.
+
+Soru 14:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) none
+B) grid
+C) inline
+D) inline-block
+E) flex
+Doğru Cevap: A
+Kısa Anlatım: none değeri öğeyi sayfa düzeninden çıkararak ekrandan gizler.
+
+Soru 15:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <del>
+B) <em>
+C) <small>
+D) <ins>
+E) <i>
+Doğru Cevap: E
+Kısa Anlatım: İtalik görünüm için <i> etiketi kullanılır.
+
+Soru 16:
+Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?
+A) <h1>
+B) <a>
+C) <p>
+D) <span>
+E) <font>
+Doğru Cevap: A
+Kısa Anlatım: <h1> HTML başlık etiketlerinden biridir.
+
+Soru 17:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) #
+B) *
+C) %
+D) $
+E) &
+Doğru Cevap: A
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+Soru 18:
+HTML'de z-index elemanı aşağıdaki değerlerden hangisini aldığında tarayıcıda diğerlerinden daha üstte görüntülenir?
+A) 2
+B) 1
+C) 0
+D) -1
+E) -2
+Doğru Cevap: A
+Kısa Anlatım: z-index değeri büyüdükçe öğe yığın sırasıyla daha üst katmanda görüntülenir; seçenekler arasındaki en yüksek değer 2'dir.
+
+Soru 19:
+HTML'de img etiketinin aldığı özelliklerden hangisi resim yüklenemediği zaman resmin yerinde istenen açıklamanın yazılması için kullanılır?
+A) src
+B) width
+C) height
+D) style
+E) alt
+Doğru Cevap: E
+Kısa Anlatım: Görsel yüklenemediğinde gösterilecek alternatif metin alt özelliği ile tanımlanır.
+
+Soru 20:
+Aşağıdakilerden hangisi CSS'te arka planda bir görüntünün tekrarını kontrol etmek için kullanılır?
+A) background-color
+B) background-repeat
+C) background-image
+D) background-position
+E) background-attachment
+Doğru Cevap: B
+Kısa Anlatım: Arka plan görselinin tekrar davranışını kontrol eden özellik background-repeat özelliğidir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 5: DENEME SINAVI 3 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdaki CSS sözdizimlerinden hangisi ile 3 satır ve 2 sütundan oluşan bir grid tasarlanmıştır?
+A) .container{
+    display: grid;
+    grid-template-rows: 100px 200px 200px;
+    grid-template-columns: 100px 200px;
+}
+B) .container{
+    display: grid;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;
+}
+C) .container{
+    display: grid;
+    grid-template-rows: 100px;
+    grid-template-columns: 200px 200px;
+}
+D) .container{
+    display: grid;
+    grid-template-rows: 100px 100px;
+    grid-template-columns: 100px 100px;
+}
+E) .container{
+    display: grid;
+    grid-template-rows: 200px 200px ;
+    grid-template-columns: 100px;
+}
+Doğru Cevap: A
+Kısa Anlatım: grid-template-rows içinde 3 değer (3 satır) ve grid-template-columns içinde 2 değer (2 sütun) tanımlanan seçenek A şıkkıdır.
+
+Soru 2:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) *
+B) $
+C) #
+D) %
+E) &
+Doğru Cevap: C
+Kısa Anlatım: CSS Hex renk kodları # işaretiyle başlar.
+
+Soru 3:
+CSS kutu modelinde bir elemana alttan boşluk vermek için aşağıdakilerden hangisi kullanılır?
+A) margin-all
+B) margin-left
+C) margin-top
+D) margin-bottom
+E) margin-right
+Doğru Cevap: D
+Kısa Anlatım: Öğenin altında dış boşluk oluşturmak için margin-bottom özelliği kullanılır.
+
+Soru 4:
+I. Varsayılan kapsayıcı
+II. Özel kapsayıcı
+III. Duyarlı kapsayıcı
+Yukarıdakilerden hangisi/hangileri Bootstrap'a ait kapsayıcılardandır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: Bootstrap'ta varsayılan kapsayıcı (.container) ve duyarlı kapsayıcılar (.container-{breakpoint}) yer alır.
+
+Soru 5:
+Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?
+A) <h1>
+B) <a>
+C) <p>
+D) <span>
+E) <font>
+Doğru Cevap: A
+Kısa Anlatım: <h1> birinci düzey HTML başlık etiketidir.
+
+Soru 6:
+CSS flex yapılarında kullanılan "flex-shrink" özelliğinin varsayılan değeri aşağıdakilerden hangisidir?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: B
+Kısa Anlatım: flex-shrink özelliğinin varsayılan değeri 1'dir.
+
+Soru 7:
+Aşağıdaki CSS seçicilerinden hangisinde belirtilen sınıf isimlerini kullanarak seçim yapılır?
+A) * Seçicisi
+B) Etiket Seçici
+C) Class Seçici
+D) Id Seçici
+E) Attribute (Özellik) Seçici
+Doğru Cevap: C
+Kısa Anlatım: Sınıf (class) adlarına göre öğe seçen seçici Class Seçicidir.
+
+Soru 8:
+p {
+    color: red;
+}
+p {
+    color: blue;
+}
+p {
+    color: green !important;
+}
+p {
+    color: yellow;
+}
+p {
+    color: black;
+}
+Yukarıdaki CSS koduna göre p elemanının rengi aşağıdakilerden hangisidir?
+A) Sarı
+B) Siyah
+C) Mavi
+D) Kırmızı
+E) Yeşil
+Doğru Cevap: E
+Kısa Anlatım: !important önceliği nedeniyle p elemanının rengi Yeşil olur.
+
+Soru 9:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan bilgi almak için kullanılan yapı <form> etiketidir.
+
+Soru 10:
+Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?
+A) .bg-primary
+B) .bg-secondary
+C) .bg-success
+D) .bg-danger
+E) .bg-warning
+Doğru Cevap: D
+Kısa Anlatım: Bootstrap bağlamsal arka plan sınıflarında .bg-danger kırmızı rengi temsil eder.
+
+Soru 11:
+Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?
+A) .flex-reverse
+B) .flex-column-reverse
+C) .flex-row
+D) .flex-row-reverse
+E) .flex-column
+Doğru Cevap: C
+Kısa Anlatım: Bootstrap flexbox yönünde varsayılan değer yatay satır dizilimi sağlayan .flex-row sınıfıdır.
+
+Soru 12:
+CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?
+A) grid-template-areas
+B) grid-template-columns
+C) display
+D) gap
+E) grid-template-rows
+Doğru Cevap: D
+Kısa Anlatım: Grid satır ve sütunları arasında boşluk bırakmak için gap özelliği kullanılır.
+
+Soru 13:
+CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?
+A) display
+B) grid-template-areas
+C) gap
+D) grid-template-rows
+E) grid-template-columns
+Doğru Cevap: C
+Kısa Anlatım: Grid satır ve sütunları arasında boşluk oluşturmak için gap özelliği kullanılır.
+
+Soru 14:
+HTML'de z-index elemanı aşağıdaki değerlerden hangisini aldığında tarayıcıda diğerlerinden daha üstte görüntülenir?
+A) 2
+B) 1
+C) 0
+D) -1
+E) -2
+Doğru Cevap: A
+Kısa Anlatım: En büyük z-index değeri (2) öğenin katman sırasıyla diğerlerinden daha üstte görünmesini sağlar.
+
+Soru 15:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <del>
+B) <em>
+C) <small>
+D) <ins>
+E) <i>
+Doğru Cevap: E
+Kısa Anlatım: Metni italik göstermek için kullanılan etiket <i> etiketidir.
+
+Soru 16:
+Bootstrap'ta justify-content sınıfı hangi değeri aldığında öğelerin tümü birbirine yapışık ve ortada görünür?
+A) start
+B) between
+C) around
+D) end
+E) center
+Doğru Cevap: E
+Kısa Anlatım: center (.justify-content-center) öğeleri ortada ve bitişik olarak hizalar.
+
+Soru 17:
+Bootstrap aşağıdakilerden hangisi ile yazılmıştır?
+A) Angular-HTML-CSS
+B) HTML-CSS-JavaScript
+C) HTML-CSS-React
+D) Python-CSS-JavaScript
+E) HTML-PERL-JavaScript
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript ile yazılmıştır.
+
+Soru 18:
+Bootstrap içerisinde yer alan full kapsayıcılarda aşağıdaki sınıf kodlarından hangisi kullanılır?
+A) .container-xs
+B) .container
+C) .container-fluid
+D) .container-xsl
+E) .container-xll
+Doğru Cevap: C
+Kısa Anlatım: Ekran genişliğinin tamamını (width: 100%) kaplayan kapsayıcı sınıfı .container-fluid sınıfıdır.
+
+Soru 19:
+I. Web sayfalarının çözünürlüğü otomatik olarak değişebilir.
+II. Görüntü boyutu değişiklikleri yapılabilir.
+III. Farklı cihazlarda tek bir web sayfası görünümü olmalıdır.
+Yukarıdakilerden hangisi/hangileri Duyarlı Web Tasarımı için doğrudur?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Duyarlı web tasarımında ekran çözünürlüğüne/boyutuna göre otomatik uyum ve görüntü boyutu değişiklikleri yapılır; tek sabit görünüm zorunluluğu yoktur.
+
+Soru 20:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 6: DENEME SINAVI 4 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Google Chrome tarayıcısında, geliştirici araçlarını açmak için kullanılan klavye tuşu aşağıdakilerden hangisidir?
+A) F4
+B) F9
+C) F10
+D) F11
+E) F12
+Doğru Cevap: E
+Kısa Anlatım: Google Chrome'da Geliştirici Araçlarını (DevTools) açan standart tuş F12 tuşudur.
+
+Soru 2:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap geliştirilirken HTML ve CSS kullanılmıştır.
+
+Soru 3:
+Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?
+A) <h1>
+B) <a>
+C) <p>
+D) <span>
+E) <font>
+Doğru Cevap: A
+Kısa Anlatım: <h1> HTML başlık etiketlerinden biridir.
+
+Soru 4:
+Aşağıdaki CSS sözdizimlerinden hangisi ile 3 satır ve 2 sütundan oluşan bir grid tasarlanmıştır?
+A) .container{
+    display: grid;
+    grid-template-rows: 100px 200px 200px;
+    grid-template-columns: 100px 200px;
+}
+B) .container{
+    display: grid;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;
+}
+C) .container{
+    display: grid;
+    grid-template-rows: 100px;
+    grid-template-columns: 200px 200px;
+}
+D) .container{
+    display: grid;
+    grid-template-rows: 100px 100px;
+    grid-template-columns: 100px 100px;
+}
+E) .container{
+    display: grid;
+    grid-template-rows: 200px 200px ;
+    grid-template-columns: 100px;
+}
+Doğru Cevap: A
+Kısa Anlatım: grid-template-rows içinde 3 değer (3 satır), grid-template-columns içinde 2 değer (2 sütun) tanımlanan seçenek A şıkkıdır.
+
+Soru 5:
+CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?
+A) wrap
+B) nowrap
+C) wrap-reverse
+D) row
+E) space-between
+Doğru Cevap: C
+Kısa Anlatım: flex-wrap: wrap-reverse; öğeleri alt/çapraz satıra taşırırken akışı tersine çevirir.
+
+Soru 6:
+I. External (Harici) CSS
+II. Sass CSS
+III. Inline (Satır İçi) CSS
+Yukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: HTML belgesine doğrudan CSS ekleme yöntemleri External ve Inline CSS yöntemleridir; Sass bir CSS ön işlemcisidir.
+
+Soru 7:
+Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?
+A) <meta name="author" content="AU Dev">
+B) <meta name="description" content="AU">
+C) <meta name="viewport" content="width=device-width, initial-scale=1.0">
+D) <meta charset="utf-8">
+E) <meta name="keywords" content="au"/>
+Doğru Cevap: C
+Kısa Anlatım: Duyarlı ekran ölçeklendirme ve genişlik kontrolü <meta name="viewport" ...> etiketiyle sağlanır.
+
+Soru 8:
+Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?
+A) .bg-primary
+B) .bg-secondary
+C) .bg-success
+D) .bg-danger
+E) .bg-warning
+Doğru Cevap: D
+Kısa Anlatım: Bootstrap bağlamsal arka plan sınıflarında kırmızı rengi .bg-danger oluşturur.
+
+Soru 9:
+<img> etiketinin aldığı aşağıdaki özelliklerden hangisi resmin genişliğini ayarlamak amacıyla kullanılır?
+A) alt
+B) src
+C) height
+D) width
+E) ismap
+Doğru Cevap: D
+Kısa Anlatım: <img> etiketinde görselin genişliğini ayarlamak için width niteliği kullanılır.
+
+Soru 10:
+Bootstrap aşağıdakilerden hangisi ile yazılmıştır?
+A) Angular-HTML-CSS
+B) HTML-CSS-JavaScript
+C) HTML-CSS-React
+D) Python-CSS-JavaScript
+E) HTML-PERL-JavaScript
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript ile geliştirilmiştir.
+
+Soru 11:
+Aşağıdakilerden hangisi Bootstrap'ın dezavantajlarından biridir?
+A) Duyarlı Grid yapısını destekler.
+B) Özelleştirilebilir niteliktedir.
+C) Tüm modern tarayıcılar, sürümler ve platformlarla uyumluluğunu garanti eder.
+D) Topluluk Desteğine sahiptir.
+E) Çeşitli stilleri geçersiz kılar.
+Doğru Cevap: E
+Kısa Anlatım: Duyarlı grid, özelleştirilebilirlik, tarayıcı uyumluluğu ve topluluk desteği avantajlardır; çeşitli mevcut stilleri ezebilmesi/geçersiz kılması dezavantaj olarak geçer.
+
+Soru 12:
+Aşağıdaki HTML sürümlerinden hangisiyle birlikte form kavramı geliştirilmeye başlanmıştır?
+A) 1.0
+B) 2.0
+C) 3.2
+D) 4.0.1
+E) 5.0
+Doğru Cevap: B
+Kısa Anlatım: HTML formları ilk kez HTML 2.0 sürümüyle birlikte geliştirilmeye başlanmıştır.
+
+Soru 13:
+<ol>
+<li>A</li>
+<li>B</li>
+<li>C</li>
+</ol>
+Yukarıdaki HTML kodu tarayıcıda açıldığında aşağıdakilerden hangisi görüntülenir?
+A) 5.A / 6.B / 7.C
+B) 1.A / 2.B / 3.C
+C) • A / • B / • C
+D) i.A / ii.B / iii.C
+E) I.A / II.B / III.C
+Doğru Cevap: B
+Kısa Anlatım: <ol> etiketi varsayılan olarak 1'den başlayan rakamlarla sıralı liste üretir: 1.A, 2.B, 3.C.
+
+Soru 14:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan bilgi almak için <form> etiketi kullanılır.
+
+Soru 15:
+HTML elemanlarına doğrudan ulaşmak için kullanılan ve web sayfasında aynı isimle birden fazla tanımlanamayan özellik aşağıdakilerden hangisidir?
+A) p
+B) id
+C) del
+D) em
+E) h1
+Doğru Cevap: B
+Kısa Anlatım: id özelliği web sayfasında tekil (benzersiz) olarak tanımlanır ve aynı isimle birden fazla öğeye verilmez.
+
+Soru 16:
+CSS'te grid yapısı kullanılırken yatay ve dikey hatlar arasında oluşturulan boşluğa ne ad verilir?
+A) Grid hattı
+B) Grid hücresi
+C) Grid çizgileri
+D) Grid gap
+E) Grid alanı
+Doğru Cevap: D
+Kısa Anlatım: Grid satır ve sütunları arasındaki boşluk grid gap olarak adlandırılır.
+
+Soru 17:
+HTML'de img etiketinin aldığı özelliklerden hangisi resim yüklenemediği zaman resmin yerinde istenen açıklamanın yazılması için kullanılır?
+A) src
+B) width
+C) height
+D) style
+E) alt
+Doğru Cevap: E
+Kısa Anlatım: Görsel yüklenemediğinde gösterilen alternatif açıklama metni alt özelliğiyle tanımlanır.
+
+Soru 18:
+Bootstrap içerisinde yer alan full kapsayıcılarda aşağıdaki sınıf kodlarından hangisi kullanılır?
+A) .container-xs
+B) .container
+C) .container-fluid
+D) .container-xsl
+E) .container-xll
+Doğru Cevap: C
+Kısa Anlatım: Tam genişlikli kapsayıcı için .container-fluid sınıfı kullanılır.
+
+Soru 19:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan bilgi almak için <form> etiketi kullanılır.
+
+Soru 20:
+Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?
+A) .flex-reverse
+B) .flex-column-reverse
+C) .flex-row
+D) .flex-row-reverse
+E) .flex-column
+Doğru Cevap: C
+Kısa Anlatım: Bootstrap flex yapısında varsayılan yön yatay satır dizilimi olan .flex-row sınıfıdır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 7: DENEME SINAVI 5 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+<ol>
+<li>A</li>
+<li>B</li>
+<li>C</li>
+</ol>
+Yukarıdaki HTML kodu tarayıcıda açıldığında aşağıdakilerden hangisi görüntülenir?
+A) 5.A / 6.B / 7.C
+B) 1.A / 2.B / 3.C
+C) • A / • B / • C
+D) i.A / ii.B / iii.C
+E) I.A / II.B / III.C
+Doğru Cevap: B
+Kısa Anlatım: <ol> etiketi varsayılan olarak 1'den başlayan numaralı liste görüntüler: 1.A, 2.B, 3.C.
+
+Soru 2:
+CSS’te yapılan bir işlemin sayfadaki tüm elemanlara etki etmesi için kullanılan seçici aşağıdakilerden hangisidir?
+A) #
+B) .
+C) *
+D) &
+E) all
+Doğru Cevap: C
+Kısa Anlatım: CSS'te yıldız (*) evrensel seçicisi sayfadaki tüm HTML elemanlarını seçer.
+
+Soru 3:
+I. External (Harici) CSS
+II. Sass CSS
+III. Inline (Satır İçi) CSS
+Yukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: HTML sayfasına doğrudan CSS ekleme yöntemleri External ve Inline CSS yöntemleridir.
+
+Soru 4:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 5:
+CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?
+A) wrap
+B) nowrap
+C) wrap-reverse
+D) row
+E) space-between
+Doğru Cevap: C
+Kısa Anlatım: wrap-reverse değeri satır akışını tersine çevirerek taşan öğeleri diğer satıra geçirir.
+
+Soru 6:
+I. External (Harici) CSS
+II. Sass CSS
+III. Inline (Satır İçi) CSS
+Yukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: External ve Inline CSS HTML belgesine CSS ekleme yöntemleridir.
+
+Soru 7:
+Bootstrap içerisinde yer alan full kapsayıcılarda aşağıdaki sınıf kodlarından hangisi kullanılır?
+A) .container-xs
+B) .container
+C) .container-fluid
+D) .container-xsl
+E) .container-xll
+Doğru Cevap: C
+Kısa Anlatım: Tam genişlikli kapsayıcı sınıfı .container-fluid sınıfıdır.
+
+Soru 8:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <del>
+B) <em>
+C) <small>
+D) <ins>
+E) <i>
+Doğru Cevap: E
+Kısa Anlatım: Metni italik göstermek için <i> etiketi kullanılır.
+
+Soru 9:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) *
+B) $
+C) #
+D) %
+E) &
+Doğru Cevap: C
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+Soru 10:
+I. <form>
+II. <head>
+III. <table>
+Yukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: A
+Kısa Anlatım: Kullanıcıdan bilgi almak için <form> etiketi kullanılır.
+
+Soru 11:
+Aşağıdaki özelliklerden hangisi Gridin satır ve sütun sayılarını belirlemek için kullanılır?
+A) grid-gap
+B) grid-align
+C) grid-template-areas
+D) grid-flow
+E) grid-template-columns ve grid-template-rows
+Doğru Cevap: E
+Kısa Anlatım: Grid sütun ve satır sayılarını/şeritlerini belirlemek için grid-template-columns ve grid-template-rows kullanılır.
+
+Soru 12:
+Bootstrap'te bir öğeye yalnızca üst kenarlık eklemek için aşağıdakilerden hangisi kullanılır?
+A) .border-top
+B) .border-radius
+C) .border-right
+D) .border-left
+E) .border-bottom
+Doğru Cevap: A
+Kısa Anlatım: Yalnızca üst kenarlık ekleyen Bootstrap yardımcı sınıfı .border-top sınıfıdır.
+
+Soru 13:
+CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?
+A) space-between
+B) nowrap
+C) wrap
+D) row
+E) wrap-reverse
+Doğru Cevap: E
+Kısa Anlatım: Akışı ters çevirerek alt satıra geçiren değer wrap-reverse değeridir.
+
+Soru 14:
+Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?
+A) <meta charset="utf-8">
+B) <meta name="viewport" content="width=device-width, initial-scale=1.0">
+C) <meta name="description" content="AU">
+D) <meta name="keywords" content="au"/>
+E) <meta name="author" content="AU Dev">
+Doğru Cevap: B
+Kısa Anlatım: Duyarlı ekran kontrolleri <meta name="viewport" ...> etiketi ile sağlanır.
+
+Soru 15:
+Aşağıdakilerden hangisi Bootstrap flex yapısında öğeleri dikey eksende tersini alarak yerleştirir?
+A) .flex-column-reverse
+B) .flex-row
+C) .flex-column
+D) .flex-none
+E) .flex-row-reverse
+Doğru Cevap: A
+Kısa Anlatım: Dikey eksende ters sırayla yerleştirme .flex-column-reverse sınıfıyla yapılır.
+
+Soru 16:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) &
+B) *
+C) %
+D) $
+E) #
+Doğru Cevap: E
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+Soru 17:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 18:
+CSS'te bir komponente aşağıdaki değerlerden hangisi verilirse, farklı ekran boyutlarında komponentin boyutu değişir?
+A) 400 cm
+B) 200 px
+C) 300 pt
+D) 100 %
+E) 500 mm
+Doğru Cevap: D
+Kısa Anlatım: Göreceli bir birim olan % (100 %), ekran boyutuna göre bileşen boyutunun değişmesini sağlar.
+
+Soru 19:
+Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?
+A) .bg-primary
+B) .bg-secondary
+C) .bg-success
+D) .bg-danger
+E) .bg-warning
+Doğru Cevap: D
+Kısa Anlatım: Kırmızı arka plan rengi için .bg-danger sınıfı kullanılır.
+
+Soru 20:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) #
+B) *
+C) %
+D) $
+E) &
+Doğru Cevap: A
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 8: DENEME SINAVI 6 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) none
+B) grid
+C) inline
+D) inline-block
+E) flex
+Doğru Cevap: A
+Kısa Anlatım: none (.d-none) değeri öğeyi ekrandan gizler.
+
+Soru 2:
+Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?
+A) .bg-primary
+B) .bg-secondary
+C) .bg-success
+D) .bg-danger
+E) .bg-warning
+Doğru Cevap: D
+Kısa Anlatım: Kırmızı arka plan rengi .bg-danger sınıfıyla oluşturulur.
+
+Soru 3:
+HTML'de img etiketinin aldığı özelliklerden hangisi resim yüklenemediği zaman resmin yerinde istenen açıklamanın yazılması için kullanılır?
+A) src
+B) width
+C) height
+D) style
+E) alt
+Doğru Cevap: E
+Kısa Anlatım: Alternatif açıklama metni alt özelliğiyle belirtilir.
+
+Soru 4:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) inline
+B) none
+C) inline-block
+D) flex
+E) grid
+Doğru Cevap: B
+Kısa Anlatım: none değeri öğeyi ekrandan kaldırır.
+
+Soru 5:
+HTML'de z-index elemanı aşağıdaki değerlerden hangisini aldığında tarayıcıda diğerlerinden daha üstte görüntülenir?
+A) 2
+B) 1
+C) 0
+D) -1
+E) -2
+Doğru Cevap: A
+Kısa Anlatım: En yüksek z-index değeri (2) öğenin en üst katmanda görünmesini sağlar.
+
+Soru 6:
+I. Web sayfalarının çözünürlüğü otomatik olarak değişebilir.
+II. Görüntü boyutu değişiklikleri yapılabilir.
+III. Farklı cihazlarda tek bir web sayfası görünümü olmalıdır.
+Yukarıdakilerden hangisi/hangileri Duyarlı Web Tasarımı için doğrudur?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Duyarlı web tasarımında çözünürlük uyumu ve görüntü boyutu değişiklikleri yapılır.
+
+Soru 7:
+CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?
+A) grid-template-areas
+B) grid-template-columns
+C) display
+D) gap
+E) grid-template-rows
+Doğru Cevap: D
+Kısa Anlatım: Grid satır ve sütunları arasındaki boşluk gap özelliğiyle oluşturulur.
+
+Soru 8:
+Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?
+A) <meta name="keywords" content="au"/>
+B) <meta name="description" content="AU">
+C) <meta name="author" content="AU Dev">
+D) <meta charset="utf-8">
+E) <meta name="viewport" content="width=device-width, initial-scale=1.0">
+Doğru Cevap: E
+Kısa Anlatım: Duyarlı ekran kontrolleri <meta name="viewport" ...> etiketiyle yapılır.
+
+Soru 9:
+Bootstrap aşağıdakilerden hangisi ile yazılmıştır?
+A) Angular-HTML-CSS
+B) HTML-CSS-JavaScript
+C) HTML-CSS-React
+D) Python-CSS-JavaScript
+E) HTML-PERL-JavaScript
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap; HTML, CSS ve JavaScript ile yazılmıştır.
+
+Soru 10:
+Bootstrap’ta kullanılan aşağıdaki yönlendirme sınıflarından hangisi öğelerin dikey eksende tersini alarak yerleştirilmesini sağlar?
+A) .flex-row
+B) .flex-row-reverse
+C) .flex-column
+D) .flex-column-reverse
+E) .flex-row-column
+Doğru Cevap: D
+Kısa Anlatım: Dikey eksende ters sıralama yapan sınıf .flex-column-reverse sınıfıdır.
+
+Soru 11:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <em>
+B) <small>
+C) <i>
+D) <ins>
+E) <del>
+Doğru Cevap: C
+Kısa Anlatım: Metni italik göstermek için <i> etiketi kullanılır.
+
+Soru 12:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 13:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 14:
+Bootstrap içerisinde yer alan full kapsayıcılarda aşağıdaki sınıf kodlarından hangisi kullanılır?
+A) .container-xs
+B) .container
+C) .container-fluid
+D) .container-xsl
+E) .container-xll
+Doğru Cevap: C
+Kısa Anlatım: Tam genişlikli kapsayıcı için .container-fluid sınıfı kullanılır.
+
+Soru 15:
+Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?
+A) <a>
+B) <font>
+C) <span>
+D) <p>
+E) <h1>
+Doğru Cevap: E
+Kısa Anlatım: <h1> birinci düzey HTML başlık etiketidir.
+
+Soru 16:
+Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?
+A) <del>
+B) <em>
+C) <small>
+D) <ins>
+E) <i>
+Doğru Cevap: E
+Kısa Anlatım: İtalik görünüm için <i> etiketi kullanılır.
+
+Soru 17:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) %
+B) #
+C) *
+D) &
+E) 
+Doğru Cevap: B
+Kısa Anlatım: CSS Hex renk kodları # işareti ile başlar.
+
+Soru 18:
+Aşağıdakilerden hangisi CSS'te arka planda bir görüntünün tekrarını kontrol etmek için kullanılır?
+A) background-color
+B) background-repeat
+C) background-image
+D) background-position
+E) background-attachment
+Doğru Cevap: B
+Kısa Anlatım: Arka plan görselinin tekrarını kontrol eden özellik background-repeat özelliğidir.
+
+Soru 19:
+Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?
+A) .flex-reverse
+B) .flex-column-reverse
+C) .flex-row
+D) .flex-row-reverse
+E) .flex-column
+Doğru Cevap: C
+Kısa Anlatım: Bootstrap flex yapısında varsayılan değer .flex-row sınıfıdır.
+
+Soru 20:
+CSS'te grid yapısı kullanılırken yatay ve dikey hatlar arasında oluşturulan boşluğa ne ad verilir?
+A) Grid çizgileri
+B) Grid alanı
+C) Grid hücresi
+D) Grid hattı
+E) Grid gap
+Doğru Cevap: E
+Kısa Anlatım: Grid satır ve sütunları arasındaki boşluk grid gap olarak adlandırılır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 9: DENEME SINAVI 7 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+HTML elemanlarına doğrudan ulaşmak için kullanılan ve web sayfasında aynı isimle birden fazla tanımlanamayan özellik aşağıdakilerden hangisidir?
+A) em
+B) del
+C) p
+D) h1
+E) id
+Doğru Cevap: E
+Kısa Anlatım: id niteliği sayfadaki bir öğeyi tekil olarak tanımlar ve aynı isimle birden fazla öğeye verilmez.
+
+Soru 2:
+Aşağıdaki CSS temel seçicilerinden hangisi diğerlerine göre daha önceliklidir?
+A) Class seçicisi
+B) Inline yazılan kural
+C) Etiket seçicisi
+D) Attribute seçicisi
+E) Id seçicisi
+Doğru Cevap: B
+Kısa Anlatım: CSS özgüllük sıralamasında doğrudan etikete yazılan Inline kurallar Id, Class, Attribute ve Etiket seçicilerinden daha önceliklidir.
+
+Soru 3:
+Aşağıdaki özelliklerden hangisi Gridin satır ve sütun sayılarını belirlemek için kullanılır?
+A) grid-gap
+B) grid-align
+C) grid-template-areas
+D) grid-flow
+E) grid-template-columns ve grid-template-rows
+Doğru Cevap: E
+Kısa Anlatım: Grid sütun ve satır sayılarını belirlemek için grid-template-columns ve grid-template-rows kullanılır.
+
+Soru 4:
+I. External (Harici) CSS
+II. Sass CSS
+III. Inline (Satır İçi) CSS
+Yukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: HTML belgesine doğrudan CSS ekleme yöntemleri External ve Inline CSS yöntemleridir.
+
+Soru 5:
+CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?
+A) display
+B) grid-template-areas
+C) gap
+D) grid-template-rows
+E) grid-template-columns
+Doğru Cevap: C
+Kısa Anlatım: Grid satır ve sütunları arasında boşluk oluşturmak için gap özelliği kullanılır.
+
+Soru 6:
+Aşağıdaki CSS sözdizimlerinden hangisi ile 3 satır ve 2 sütundan oluşan bir grid tasarlanmıştır?
+A) .container{
+    display: grid;
+    grid-template-rows: 100px 200px 200px;
+    grid-template-columns: 100px 200px;
+}
+B) .container{
+    display: grid;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;
+}
+C) .container{
+    display: grid;
+    grid-template-rows: 100px;
+    grid-template-columns: 200px 200px;
+}
+D) .container{
+    display: grid;
+    grid-template-rows: 100px 100px;
+    grid-template-columns: 100px 100px;
+}
+E) .container{
+    display: grid;
+    grid-template-rows: 200px 200px ;
+    grid-template-columns: 100px;
+}
+Doğru Cevap: A
+Kısa Anlatım: grid-template-rows içinde 3 değer (3 satır) ve grid-template-columns içinde 2 değer (2 sütun) tanımlanan seçenek A şıkkıdır.
+
+Soru 7:
+CSS'te bir değişken tüm HTML dosyasında kullanılacak ise aşağıdaki sözdizimlerinden hangisi kullanılmalıdır?
+A) ~root
+B) .variable
+C) -variable
+D) :root
+E) +root
+Doğru Cevap: D
+Kısa Anlatım: CSS özel değişkenlerinin tüm HTML belgesinde geçerli olması için :root sözde sınıfı içinde tanımlanması gerekir.
+
+Soru 8:
+I. HTML
+II. CSS
+III. REACT
+Yukarıdakilerden hangileri Bootstrap yazılırken kullanılmıştır?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: B
+Kısa Anlatım: Bootstrap yazılırken HTML ve CSS kullanılmıştır.
+
+Soru 9:
+CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?
+A) wrap
+B) nowrap
+C) wrap-reverse
+D) row
+E) space-between
+Doğru Cevap: C
+Kısa Anlatım: flex-wrap: wrap-reverse; öğeleri alt/çapraz satıra taşırırken akışı tersine çevirir.
+
+Soru 10:
+CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?
+A) &
+B) *
+C) %
+D) $
+E) #
+Doğru Cevap: E
+Kısa Anlatım: Hex renk kodlarının başına # işareti yazılır.
+
+Soru 11:
+CSS flex yapılarında kullanılan "flex-shrink" özelliğinin varsayılan değeri aşağıdakilerden hangisidir?
+A) 0
+B) 1
+C) 2
+D) 3
+E) 4
+Doğru Cevap: B
+Kısa Anlatım: flex-shrink özelliğinin varsayılan değeri 1'dir.
+
+Soru 12:
+Aşağıdakilerden hangisi HTML sayfalarındaki metinlere başlık eklemek için kullanılan bir etikettir?
+A) <d>
+B) <del>
+C) <i>
+D) <h1>
+E) <p>
+Doğru Cevap: D
+Kısa Anlatım: <h1> birinci düzey HTML başlık etiketidir.
+
+Soru 13:
+Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?
+A) .flex-reverse
+B) .flex-column-reverse
+C) .flex-row
+D) .flex-row-reverse
+E) .flex-column
+Doğru Cevap: C
+Kısa Anlatım: Bootstrap flex yapısında varsayılan değer yatay satır dizilimi olan .flex-row sınıfıdır.
+
+Soru 14:
+Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?
+A) inline
+B) flex
+C) grid
+D) none
+E) inline-block
+Doğru Cevap: D
+Kısa Anlatım: none (.d-none) değeri öğeyi ekrandan gizler.
+
+Soru 15:
+I. External (Harici) CSS
+II. Sass CSS
+III. Inline (Satır İçi) CSS
+Yukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?
+A) Yalnız I
+B) I ve II
+C) I ve III
+D) II ve III
+E) I, II ve III
+Doğru Cevap: C
+Kısa Anlatım: External ve Inline CSS HTML sayfasına CSS ekleme yöntemleridir.
+
+Soru 16:
+Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?
+A) <meta name="author" content="AU Dev">
+B) <meta name="description" content="AU">
+C) <meta name="viewport" content="width=device-width, initial-scale=1.0">
+D) <meta charset="utf-8">
+E) <meta name="keywords" content="au"/>
+Doğru Cevap: C
+Kısa Anlatım: Duyarlı ekran kontrolleri <meta name="viewport" ...> etiketiyle sağlanır.
+
+Soru 17:
+CSS'te bir komponente aşağıdaki değerlerden hangisi verilirse, farklı ekran boyutlarında komponentin boyutu değişir?
+A) 400 cm
+B) 200 px
+C) 300 pt
+D) 100 %
+E) 500 mm
+Doğru Cevap: D
+Kısa Anlatım: Yüzde (%) göreceli bir birim olduğundan farklı ekran boyutlarında bileşen boyutunun değişmesini sağlar.
+
+Soru 18:
+Bootstrap’ta kullanılan aşağıdaki yönlendirme sınıflarından hangisi öğelerin dikey eksende tersini alarak yerleştirilmesini sağlar?
+A) .flex-row
+B) .flex-row-reverse
+C) .flex-column
+D) .flex-column-reverse
+E) .flex-row-column
+Doğru Cevap: D
+Kısa Anlatım: Dikey eksende ters sırayla yerleştirme .flex-column-reverse sınıfıyla yapılır.
+
+Soru 19:
+Aşağıdaki HTML sürümlerinden hangisiyle birlikte form kavramı geliştirilmeye başlanmıştır?
+A) 1.0
+B) 2.0
+C) 3.2
+D) 4.0.1
+E) 5.0
+Doğru Cevap: B
+Kısa Anlatım: HTML formları ilk kez HTML 2.0 sürümüyle birlikte geliştirilmeye başlanmıştır.
+
+Soru 20:
+<img> etiketinin aldığı aşağıdaki özelliklerden hangisi resmin genişliğini ayarlamak amacıyla kullanılır?
+A) alt
+B) src
+C) height
+D) style
+E) ismap
+Doğru Cevap: D
+Kısa Anlatım: <img> etiketinde görsel genişliğini ayarlamak için width özelliği kullanılır (orijinal sınav görselinde D şıkkı basım hatası olarak style yazılmış olsa da doğru yanıt genişliği ayarlayan width niteliğidir).

@@ -33,8 +33,7 @@
     btnReset: document.getElementById('btn-reset'),
     courseTitle: document.getElementById('course-title'),
     examMeta: document.getElementById('exam-meta'),
-    courseSelectorWrap: document.getElementById('course-selector-wrap'),
-    courseSelect: document.getElementById('course-select'),
+    courseTabs: document.getElementById('course-tabs'),
     modeButtons: document.querySelectorAll('.mode-btn'),
     wrongModeCount: document.getElementById('wrong-mode-count'),
     searchInput: document.getElementById('search-input'),
@@ -140,6 +139,56 @@
     return result;
   }
 
+  function highlightHtml(code) {
+    return escapeHtml(code).replace(
+      /(&lt;\/?)([a-zA-Z][a-zA-Z0-9-]*)([\s\S]*?)(\/?&gt;)/g,
+      (_, open, tag, attrs, close) => {
+        const highlightedAttrs = attrs.replace(
+          /([a-zA-Z-:]+)(=)(&quot;[^&]*&quot;|"[^"]*"|'[^']*')/g,
+          '<span class="tok-bi">$1</span>$2<span class="tok-str">$3</span>'
+        );
+        return `${open}<span class="tok-kw">${tag}</span>${highlightedAttrs}${close}`;
+      }
+    );
+  }
+
+  function highlightCss(code) {
+    return code
+      .split('\n')
+      .map((line) => {
+        const safe = escapeHtml(line);
+        // Comment
+        if (/^\s*\/\*/.test(line)) {
+          return `<span class="tok-cmt">${safe}</span>`;
+        }
+        // Property: value;
+        const propMatch = safe.match(/^(\s*)([a-z-]+)(\s*:\s*)([^;]+)(;?.*)$/i);
+        if (propMatch) {
+          const [, indent, prop, colon, val, rest] = propMatch;
+          const highlightedVal = val.replace(
+            /(!important)/gi,
+            '<span class="tok-kw">$1</span>'
+          );
+          return `${indent}<span class="tok-bi">${prop}</span>${colon}<span class="tok-str">${highlightedVal}</span>${rest}`;
+        }
+        // Selector {
+        const selMatch = safe.match(/^(\s*)([^{}]+)(\s*\{\s*)$/);
+        if (selMatch) {
+          const [, indent, sel, brace] = selMatch;
+          return `${indent}<span class="tok-kw">${sel}</span>${brace}`;
+        }
+        return safe;
+      })
+      .join('\n');
+  }
+
+  function highlightCode(code, language) {
+    const lang = (language || 'python').toLowerCase();
+    if (lang === 'html') return highlightHtml(code);
+    if (lang === 'css') return highlightCss(code);
+    return highlightPython(code);
+  }
+
   /* ------------------------------------------------------------------------
      Helpers
      ------------------------------------------------------------------------ */
@@ -218,8 +267,10 @@
     const total = pool.length;
     let correct = 0;
     let wrong = 0;
+    let wrongInPool = 0;
 
     for (const q of pool) {
+      if (state.wrongIds.has(q.id)) wrongInPool++;
       const ans = state.answers[q.id];
       if (!ans) continue;
       if (ans.isCorrect) correct++;
@@ -232,13 +283,21 @@
     dom.statWrong.textContent = String(wrong);
     dom.statRemaining.textContent = String(remaining);
     dom.statTotal.textContent = String(total);
-    dom.wrongModeCount.textContent = String(state.wrongIds.size);
+    dom.wrongModeCount.textContent = String(wrongInPool);
   }
 
   function renderSectionFilters() {
     const pool = getCourseFilteredQuestions();
+    const preferredOrder =
+      state.selectedCourse !== 'ALL' &&
+      state.meta &&
+      state.meta.courseStats &&
+      state.meta.courseStats[state.selectedCourse]
+        ? state.meta.courseStats[state.selectedCourse].sections
+        : state.sections;
+
     const availableSections = [];
-    for (const sec of state.sections) {
+    for (const sec of preferredOrder) {
       if (pool.some((q) => (q.sections || [q.section]).includes(sec))) {
         availableSections.push(sec);
       }
@@ -270,13 +329,39 @@
 
   function renderCourseHeader() {
     if (state.courses.length > 1) {
-      dom.courseSelectorWrap.hidden = false;
-      dom.courseSelect.innerHTML =
-        '<option value="ALL">Tüm Dersler</option>' +
-        state.courses.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
-      dom.courseSelect.value = state.selectedCourse;
+      dom.courseTabs.hidden = false;
+      dom.courseTabs.innerHTML = '';
+
+      const tabItems = [
+        { key: 'ALL', label: `Tüm Dersler (${state.allQuestions.length})` },
+        ...state.courses.map((c) => {
+          const count = state.allQuestions.filter((q) => q.course === c).length;
+          return { key: c, label: `${c} (${count})` };
+        }),
+      ];
+
+      for (const item of tabItems) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.role = 'tab';
+        const isActive = state.selectedCourse === item.key;
+        btn.className = 'course-tab' + (isActive ? ' is-active' : '');
+        btn.setAttribute('aria-selected', String(isActive));
+        btn.textContent = item.label;
+        btn.addEventListener('click', () => {
+          if (state.selectedCourse === item.key) return;
+          state.selectedCourse = item.key;
+          state.selectedSection = 'ALL';
+          state.retrySessionAnswers = {};
+          renderCourseHeader();
+          renderSectionFilters();
+          updateStats();
+          renderQuestions();
+        });
+        dom.courseTabs.appendChild(btn);
+      }
     } else {
-      dom.courseSelectorWrap.hidden = true;
+      dom.courseTabs.hidden = true;
     }
 
     const activeCourse =
@@ -289,7 +374,13 @@
     dom.courseTitle.textContent = `${activeCourse} — Vize Çalışma Kağıdı`;
 
     if (state.meta) {
-      dom.examMeta.textContent = `${state.meta.uniqueQuestions} benzersiz soru (${state.meta.totalRawQuestions} ham sorudan ${state.meta.duplicatesRemoved} mükerrer soru tekilleştirildi)`;
+      const stats =
+        state.selectedCourse !== 'ALL' &&
+        state.meta.courseStats &&
+        state.meta.courseStats[state.selectedCourse]
+          ? state.meta.courseStats[state.selectedCourse]
+          : state.meta;
+      dom.examMeta.textContent = `${stats.uniqueQuestions} benzersiz soru (${stats.totalRawQuestions} ham sorudan ${stats.duplicatesRemoved} mükerrer soru tekilleştirildi)`;
     }
   }
 
@@ -315,6 +406,13 @@
 
     const tagsWrap = document.createElement('div');
     tagsWrap.className = 'question-card__tags';
+
+    if (state.selectedCourse === 'ALL' && state.courses.length > 1 && question.course) {
+      const courseTag = document.createElement('span');
+      courseTag.className = 'tag tag--repeat';
+      courseTag.textContent = question.course;
+      tagsWrap.appendChild(courseTag);
+    }
 
     const sections = question.sections && question.sections.length ? question.sections : [question.section];
     for (const sec of sections) {
@@ -346,7 +444,7 @@
       const pre = document.createElement('pre');
       pre.className = 'code-block';
       const codeEl = document.createElement('code');
-      codeEl.innerHTML = highlightPython(question.codeBlock);
+      codeEl.innerHTML = highlightCode(question.codeBlock, question.codeLanguage);
       pre.appendChild(codeEl);
       return pre;
     };
@@ -383,8 +481,9 @@
       letterBadge.textContent = letter;
 
       const optText = document.createElement('span');
-      optText.className = 'option-btn__text';
-      optText.textContent = question.options[letter];
+      const rawOpt = question.options[letter];
+      optText.className = 'option-btn__text' + (rawOpt.includes('\n') ? ' is-multiline-code' : '');
+      optText.textContent = rawOpt;
 
       const statusSpan = document.createElement('span');
       statusSpan.className = 'option-btn__status';
@@ -559,27 +658,24 @@
       renderQuestions();
     });
 
-    dom.courseSelect.addEventListener('change', (e) => {
-      state.selectedCourse = e.target.value;
-      state.selectedSection = 'ALL';
-      renderCourseHeader();
-      renderSectionFilters();
-      updateStats();
-      renderQuestions();
-    });
-
     dom.btnReset.addEventListener('click', () => {
-      const answeredCount = Object.keys(state.answers).length;
-      if (answeredCount === 0) return;
+      const pool = getCourseFilteredQuestions();
+      const poolIds = pool.map((q) => q.id);
+      const answeredInPool = poolIds.filter((id) => Boolean(state.answers[id]));
+      if (answeredInPool.length === 0) return;
 
+      const scopeLabel =
+        state.selectedCourse === 'ALL' ? 'tüm derslerdeki' : `"${state.selectedCourse}" dersindeki`;
       const confirmed = window.confirm(
-        `İşaretlediğiniz ${answeredCount} sorunun cevabı sıfırlanacak. Emin misiniz?`
+        `${scopeLabel} işaretlediğiniz ${answeredInPool.length} sorunun cevabı sıfırlanacak. Emin misiniz?`
       );
       if (!confirmed) return;
 
-      state.answers = {};
-      state.wrongIds.clear();
-      state.retrySessionAnswers = {};
+      for (const id of answeredInPool) {
+        delete state.answers[id];
+        state.wrongIds.delete(id);
+        delete state.retrySessionAnswers[id];
+      }
       saveProgress();
       updateStats();
       renderQuestions();

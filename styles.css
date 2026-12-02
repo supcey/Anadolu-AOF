@@ -193,6 +193,45 @@ body {
   color: var(--text-muted);
 }
 
+.course-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+}
+
+.course-tab {
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 7px 14px;
+  border: 1px solid var(--border-normal);
+  border-radius: var(--radius-sm);
+  background: var(--bg-paper);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+
+.course-tab:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+.course-tab.is-active {
+  background: var(--text-primary);
+  color: #FFFFFF;
+  border-color: var(--text-primary);
+  font-weight: 600;
+}
+
+.course-tab:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
 /* --------------------------------------------------------------------------
    Buttons & Inputs
    -------------------------------------------------------------------------- */
@@ -555,6 +594,13 @@ body {
   flex: 1;
   word-break: break-word;
   white-space: pre-line;
+}
+
+.option-btn__text.is-multiline-code {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
 }
 
 .option-btn__status {

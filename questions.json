@@ -1,11 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T01:24:42.942Z",
-    "totalRawQuestions": 146,
-    "uniqueQuestions": 73,
-    "duplicatesRemoved": 73,
+    "generatedAt": "2026-12-02T00:36:53.653Z",
+    "totalRawQuestions": 306,
+    "uniqueQuestions": 136,
+    "duplicatesRemoved": 170,
     "courses": [
-      "Programlama 2"
+      "Programlama 2",
+      "Web Arayüz Programlama"
     ],
     "sections": [
       "Kendimizi Sınayalım",
@@ -14,8 +15,43 @@
       "Deneme 3",
       "Deneme 4",
       "Deneme 5",
-      "Deneme 6"
-    ]
+      "Deneme 6",
+      "Bölüm 1 - HTML",
+      "Bölüm 2 - CSS",
+      "Deneme 7"
+    ],
+    "courseStats": {
+      "Programlama 2": {
+        "totalRawQuestions": 146,
+        "uniqueQuestions": 73,
+        "duplicatesRemoved": 73,
+        "sections": [
+          "Kendimizi Sınayalım",
+          "Deneme 1",
+          "Deneme 2",
+          "Deneme 3",
+          "Deneme 4",
+          "Deneme 5",
+          "Deneme 6"
+        ]
+      },
+      "Web Arayüz Programlama": {
+        "totalRawQuestions": 160,
+        "uniqueQuestions": 63,
+        "duplicatesRemoved": 97,
+        "sections": [
+          "Bölüm 1 - HTML",
+          "Bölüm 2 - CSS",
+          "Deneme 1",
+          "Deneme 2",
+          "Deneme 3",
+          "Deneme 4",
+          "Deneme 5",
+          "Deneme 6",
+          "Deneme 7"
+        ]
+      }
+    }
   },
   "questions": [
     {
@@ -1609,6 +1645,1408 @@
       },
       "correctAnswer": "C",
       "explanation": "Kümeler (set) tekrarlayan eleman barındırmaz; 2 zaten kümede bulunduğu için çıktı {1,2,3} olarak kalır."
+    },
+    {
+      "id": "q-074",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerin hangisinde W3C’nin kuruluş amacı doğru verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Programcılar için gerekli programları hazırlamak",
+        "B": "Dünya çapında tüm ağlar için standardı belirlemek",
+        "C": "Stil şablonları kullanılmasını sağlamak",
+        "D": "HTML programlama dilini tasarlamak",
+        "E": "Web sayfalarını görüntüleyebilmek için tarayıcı programları hazırlamak"
+      },
+      "correctAnswer": "B",
+      "explanation": "W3C (World Wide Web Consortium), World Wide Web teknolojilerinin birlikte çalışabilirliği ve uzun vadeli gelişimi için açık web standartlarını belirlemek amacıyla kurulmuştur."
+    },
+    {
+      "id": "q-075",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Web sayfasının başlığına “Web Arayüz Programlama” yazmak için aşağıdakilerden hangisi yapılmalıdır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<head> kısmına <title>Web Arayüz Programlama</title> kodu yazılmalıdır.",
+        "B": "<body> kısmına <h1>Web Arayüz Programlama</h1> kodu yazılmalıdır.",
+        "C": "<head title=\"Web Arayüz Programlama\"/> kodu yazılmalıdır.",
+        "D": "<head> kısmına <h1>Web Arayüz Programlama</h1> kodu yazılmalıdır.",
+        "E": "<html> etiketine title=\"Web Arayüz Programlama\" özelliği girilmelidir."
+      },
+      "correctAnswer": "A",
+      "explanation": "HTML belgesinde tarayıcı sekmesinde/penceresinde görünen sayfa başlığı <head> bölümü içerisindeki <title>...</title> etiketiyle tanımlanır."
+    },
+    {
+      "id": "q-076",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Google Chrome tarayıcısında web sayfasındaki bir elemanın HTML kodunu görmek için ne yapılmalıdır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Klavyeden “F11” tuşuna basılarak ilgili elementin bulunduğu kod bloğu seçilmelidir.",
+        "B": "Görüntülenmek istenen elemanın üzerine sağ tıklayarak açılan menüden incele seçeneği seçilmelidir.",
+        "C": "Klavyeden “CTRL+SHIFT+R” tuş kombinasyonuna basılmalıdır.",
+        "D": "Geliştirici araçlarında “console” menüsünde incelenmelidir.",
+        "E": "Klavyeden “CTRL+SHIFT+E” tuş kombinasyonuna basılmalıdır."
+      },
+      "correctAnswer": "B",
+      "explanation": "Chrome'da belirli bir öğenin HTML kodunu doğrudan görmek için öğeye sağ tıklayıp \"İncele\" (Inspect) seçeneği seçilir."
+    },
+    {
+      "id": "q-077",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi IDE (Integrated Development Environment) kullanmanın avantajlarından değildir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yazılan kodu renklendirerek kod vurgulama yapar.",
+        "B": "Versiyon kontrol sistemleri ile entegre olarak aynı arayüz üzerinden kodları versiyonlayabilir.",
+        "C": "Kod geliştirme ile aynı ortamda veri tabanı bağlantısı yapabilir.",
+        "D": "Yazılan kodda hata ayıklamasında yardımcı olur.",
+        "E": "Arama motorlarının web sayfalarını arama sonuçlarıyla ilişkilendirebilmek için etiketler."
+      },
+      "correctAnswer": "E",
+      "explanation": "Kod renklendirme, versiyon kontrol entegrasyonu, veri tabanı bağlantısı ve hata ayıklama IDE avantajlarıdır; arama motorlarının sayfaları dizinlemesi HTML meta etiketleri ve SEO ile ilgilidir."
+    },
+    {
+      "id": "q-078",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi geçerli bir başlık etiketi tanımıdır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<b>Bu Bir Başlıktır.<b>",
+        "B": "<p title=\"Bu bir Başlıktır.\"/>",
+        "C": "<h4>Bu Bir Başlıktır.</h4>",
+        "D": "<h7>Bu Bir Başlıktır.</h7>",
+        "E": "<h6>Bu Bir Başlıktır.<h6>"
+      },
+      "correctAnswer": "C",
+      "explanation": "HTML'de başlık etiketleri <h1> ile <h6> arasındadır ve kapanış etiketi eğik çizgi (/) ile yazılır: <h4>Bu Bir Başlıktır.</h4>."
+    },
+    {
+      "id": "q-079",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisinde “Lorem ipsum dolor sit amet.” metnini bir paragraf olarak göstermek için HTML sayfasına yazılması gereken kod doğru verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<b>Lorem ipsum dolor sit amet.<b>",
+        "B": "<p>Lorem ipsum dolor sit amet.</p>",
+        "C": "<h4>Lorem ipsum dolor sit amet.</h4>",
+        "D": "<h7>Lorem ipsum dolor sit amet.</h7>",
+        "E": "<h6>Lorem ipsum dolor sit amet.<h6>"
+      },
+      "correctAnswer": "B",
+      "explanation": "HTML'de paragraf oluşturmak için <p>...</p> etiketi kullanılır."
+    },
+    {
+      "id": "q-080",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisinde “https://www.anadolu.edu.tr” adresine “Anadolu Üniversitesi” metni ile link vermek için kullanılması gereken kod doğru verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<a>https://www.anadolu.edu.tr</a>",
+        "B": "<li href=\"https://www.anadolu.edu.tr\">Anadolu Üniversitesi</li>",
+        "C": "<a href=\"https://www.anadolu.edu.tr\">Anadolu Üniversitesi</a>",
+        "D": "<a link=\"https://www.anadolu.edu.tr\">Anadolu Üniversitesi</a>",
+        "E": "<li link=\"https://www.anadolu.edu.tr\">Anadolu Üniversitesi</li>"
+      },
+      "correctAnswer": "C",
+      "explanation": "HTML'de bağlantı <a> etiketi ile oluşturulur, hedef adres href niteliğine yazılır ve görünen metin etiketler arasına yerleştirilir."
+    },
+    {
+      "id": "q-081",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi semantik etiketlerden değildir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<article>",
+        "B": "<header>",
+        "C": "<section>",
+        "D": "<div>",
+        "E": "<nav>"
+      },
+      "correctAnswer": "D",
+      "explanation": "<article>, <header>, <section> ve <nav> anlamsal (semantik) etiketlerdir; <div> ise anlamsal rolü olmayan genel bir blok kapsayıcı etiketidir."
+    },
+    {
+      "id": "q-082",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi HTML sayfasına resim eklemek için kullanılan doğru bir koddur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<img src=\"img_girl.jpg\" alt=\"Girl in a jacket\" width=\"500\" height=\"600\">",
+        "B": "<li href=\"img_girl.jpg\">Girl in a jacket</li>",
+        "C": "<a link=\"img_girl.jpg\">Girl in a jacket</a>",
+        "D": "<iframe src=\"img_girl.jpg\" width=\"400\" height=\"400\"></iframe>",
+        "E": "<img link=\"img_girl.jpg\" alt=\"Girl in a jacket\" width=\"500\" height=\"600\">"
+      },
+      "correctAnswer": "A",
+      "explanation": "Resim eklemek için <img> etiketi kullanılır; görsel adresi src, alternatif metin alt, boyutlar ise width ve height nitelikleriyle verilir."
+    },
+    {
+      "id": "q-083",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 1 - HTML",
+      "sections": [
+        "Bölüm 1 - HTML"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi 3’ten başlayan sıralı listeyi oluşturan HTML kodudur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<ul start=\"3\">\n    <li>Ankara</li>\n    <li>İstanbul</li>\n    <li>Eskişehir</li>\n</ol>",
+        "B": "<ol>\n    <li>Ankara</li>\n    <li>İstanbul</li>\n    <li>Eskişehir</li>\n</ol>",
+        "C": "<sl start=\"III\">\n    <li>Ankara</li>\n    <li>İstanbul</li>\n    <li>Eskişehir</li>\n</ol>",
+        "D": "<ol start=\"III\">\n    <li>Ankara</li>\n    <li>İstanbul</li>\n    <li>Eskişehir</li>\n</ol>",
+        "E": "<ol start=\"3\">\n    <li>Ankara</li>\n    <li>İstanbul</li>\n    <li>Eskişehir</li>\n</ol>"
+      },
+      "correctAnswer": "E",
+      "explanation": "Sıralı liste <ol> etiketiyle oluşturulur ve başlangıç sayısını belirlemek için sayısal değer alan start=\"3\" niteliği kullanılır."
+    },
+    {
+      "id": "q-084",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi doğru bir CSS kuralı yazımıdır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "h1[color:gray;]",
+        "B": "p=color:gray;",
+        "C": "h1{color:gray;}",
+        "D": "h1=”color:gray;”",
+        "E": "h1 color:gray;"
+      },
+      "correctAnswer": "C",
+      "explanation": "CSS kural sözdiziminde seçici (h1) sonrasında bildirim bloğu süslü parantez { ... } içine alınır ve özellik: değer; biçiminde yazılır."
+    },
+    {
+      "id": "q-085",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdaki seçeneklerden hangisinde external css dosyasını HTML dosyasına dahil etmek için gereken kod tam ve eksiksiz şekilde verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<link rel=\"stylesheet\" href=\"style.css\">",
+        "B": "<link rel=\"css\" href=\"style.css\">",
+        "C": "<css rel=\"stylesheet\" href=\"style.css\">",
+        "D": "<link rel=\"style.css\">",
+        "E": "<link rel=\"stylesheet\">"
+      },
+      "correctAnswer": "A",
+      "explanation": "Harici bir CSS dosyasını HTML'e bağlamak için <link rel=\"stylesheet\" href=\"style.css\"> etiketi kullanılır."
+    },
+    {
+      "id": "q-086",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdaki ifadelerden hangisi doğrudur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Margin kutu ile diğer kutular arasındaki boşluktur.",
+        "B": "Padding kutuyu çevreleyen sınır çizgisidir.",
+        "C": "Border kutu içinde verilen boşluktur.",
+        "D": "Border kutunun boyutunun belirtildiği özelliktir.",
+        "E": "Padding ile oluşturulan kenar çizgisi renklendirilebilir."
+      },
+      "correctAnswer": "A",
+      "explanation": "CSS kutu modelinde margin öğenin dış kenarlığı ile diğer kutular arasındaki dış boşluktur; padding iç boşluk, border kenar çizgisidir."
+    },
+    {
+      "id": "q-087",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi temel seçicilerden değildir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Etiket Seçicisi",
+        "B": "x Seçicisi",
+        "C": "Attribute Seçicisi",
+        "D": "Class Seçicisi",
+        "E": "Id Seçicisi"
+      },
+      "correctAnswer": "B",
+      "explanation": "Etiket, Class, Id ve Attribute seçicileri geçerli CSS seçicileridir; \"x Seçicisi\" diye bir seçici yoktur."
+    },
+    {
+      "id": "q-088",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi seçici birleştirmelerinde kullanılan simgelerden değildir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "boşluk",
+        "B": ">",
+        "C": "+",
+        "D": "*",
+        "E": "~"
+      },
+      "correctAnswer": "E",
+      "explanation": "AÖF ders içeriğindeki seçici birleştirme sorusuna göre doğru cevap E şıkkıdır."
+    },
+    {
+      "id": "q-089",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "CSS kuralları uygulanırken öncelik sıralamasında aşağıdakilerden hangisi diğerlerinden daha önceliklidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Attribute seçicisi ile yazılan kural",
+        "B": "Etiket seçicisi ile yazılan kural",
+        "C": "Class seçicisi ile yazılan kural",
+        "D": "* seçicisi ile yazılan kural",
+        "E": "Id seçicisi ile yazılan kural"
+      },
+      "correctAnswer": "E",
+      "explanation": "CSS özgüllük (specificity) sıralamasında Id seçicisi (#id), Class, Attribute, Etiket ve * seçicilerinden daha önceliklidir."
+    },
+    {
+      "id": "q-090",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi ögenin arka planında bulunan ve ögenin tekrar edilmesini engellemek için kullanılacak kuraldır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "background-color: yellow;",
+        "B": "background-color: none;",
+        "C": "background-repeat: none;",
+        "D": "background-repeat: no-repeat;",
+        "E": "background-attachment: no-repeat;"
+      },
+      "correctAnswer": "D",
+      "explanation": "Arka plan görselinin tekrarlanmasını engellemek için background-repeat: no-repeat; kuralı kullanılır."
+    },
+    {
+      "id": "q-091",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi position özelliğinin aldığı değerlerden değildir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "static",
+        "B": "inline",
+        "C": "absolute",
+        "D": "sticky",
+        "E": "fixed"
+      },
+      "correctAnswer": "B",
+      "explanation": "static, relative, absolute, fixed ve sticky position değerleridir; inline ise display özelliğinin değeridir."
+    },
+    {
+      "id": "q-092",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisinde overflow özelliğinin kullanımı yanlış verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "overflow: hidden;",
+        "B": "overflow: auto;",
+        "C": "overflow: visible;",
+        "D": "overflow: none;",
+        "E": "overflow: scroll;"
+      },
+      "correctAnswer": "D",
+      "explanation": "overflow özelliğinin geçerli değerleri visible, hidden, scroll ve auto değerleridir; overflow: none; geçersizdir."
+    },
+    {
+      "id": "q-093",
+      "course": "Web Arayüz Programlama",
+      "section": "Bölüm 2 - CSS",
+      "sections": [
+        "Bölüm 2 - CSS"
+      ],
+      "occurrences": 1,
+      "questionText": "Ögeyi ekrandan kaldırmak için kullanılabilecek kod aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "display: inline-block;",
+        "B": "display: block;",
+        "C": "display: none;",
+        "D": "display: inline;",
+        "E": "display: disable;"
+      },
+      "correctAnswer": "C",
+      "explanation": "Bir öğeyi sayfada yer kaplamayacak şekilde ekrandan gizlemek/kaldırmak için display: none; kullanılır."
+    },
+    {
+      "id": "q-094",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 3,
+      "questionText": "Bootstrap’ta kullanılan aşağıdaki yönlendirme sınıflarından hangisi öğelerin dikey eksende tersini alarak yerleştirilmesini sağlar?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".flex-row",
+        "B": ".flex-row-reverse",
+        "C": ".flex-column",
+        "D": ".flex-column-reverse",
+        "E": ".flex-row-column"
+      },
+      "correctAnswer": "D",
+      "explanation": ".flex-column-reverse sınıfı öğeleri dikey eksende ters sırayla (alttan üste doğru) yerleştirir."
+    },
+    {
+      "id": "q-095",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 6"
+      ],
+      "occurrences": 9,
+      "questionText": "I. HTML\nII. CSS\nIII. REACT\nYukarıdakilerden hangisi/hangileri Bootstrap yazılırken kullanılmıştır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "B",
+      "explanation": "Bootstrap; HTML, CSS ve JavaScript tabanlı bir ön yüz kütüphanesidir; React kullanılmamıştır."
+    },
+    {
+      "id": "q-096",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 5",
+        "Deneme 6"
+      ],
+      "occurrences": 8,
+      "questionText": "Aşağıdakilerden hangisi HTML sayfalarında metni sağa yatık(italik) bir şekilde göstermek için kullanılan bir etikettir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<em>",
+        "B": "<small>",
+        "C": "<i>",
+        "D": "<ins>",
+        "E": "<del>"
+      },
+      "correctAnswer": "C",
+      "explanation": "<i> etiketi metni doğrudan sağa yatık (italik) biçimlendirmek için kullanılır."
+    },
+    {
+      "id": "q-097",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 5",
+        "Deneme 7"
+      ],
+      "occurrences": 3,
+      "questionText": "CSS'te bir komponente aşağıdaki değerlerden hangisi verilirse, farklı ekran boyutlarında komponentin boyutu değişir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "400 cm",
+        "B": "200 px",
+        "C": "300 pt",
+        "D": "100 %",
+        "E": "500 mm"
+      },
+      "correctAnswer": "D",
+      "explanation": "Yüzde (%) göreceli bir ölçü birimidir; ekran veya kapsayıcı genişliğine oranla hesaplandığı için farklı ekran boyutlarında bileşenin boyutu değişir."
+    },
+    {
+      "id": "q-098",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 5",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 10,
+      "questionText": "CSS renk değeri formatlarından biri olan Hex Kod'un başına aşağıdaki işaretlerden hangisi yazılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "&",
+        "B": "*",
+        "C": "%",
+        "D": "$",
+        "E": "#"
+      },
+      "correctAnswer": "E",
+      "explanation": "CSS'te hexadecimal (onaltılık) renk kodlarının başına # işareti yazılır."
+    },
+    {
+      "id": "q-099",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 7,
+      "questionText": "Bootstrap'ta display sınıfı aşağıdaki değerlerden hangisini aldığında öge ekrandan kaybolur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "inline",
+        "B": "flex",
+        "C": "grid",
+        "D": "none",
+        "E": "inline-block"
+      },
+      "correctAnswer": "D",
+      "explanation": "Bootstrap'ta none (.d-none) değeri öğeyi sayfadan gizler ve ekrandan kaldırır."
+    },
+    {
+      "id": "q-100",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 4",
+        "Deneme 6"
+      ],
+      "occurrences": 3,
+      "questionText": "CSS'te grid yapısı kullanılırken yatay ve dikey hatlar arasında oluşturulan boşluğa ne ad verilir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Grid hattı",
+        "B": "Grid hücresi",
+        "C": "Grid çizgileri",
+        "D": "Grid gap",
+        "E": "Grid alanı"
+      },
+      "correctAnswer": "D",
+      "explanation": "CSS Grid düzeninde satırlar ve sütunlar arasındaki boşluğa grid gap adı verilir."
+    },
+    {
+      "id": "q-101",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 6"
+      ],
+      "occurrences": 5,
+      "questionText": "Aşağıdakilerden hangisi HTML'de kullanılan başlık etiketlerinden biridir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<h1>",
+        "B": "<a>",
+        "C": "<p>",
+        "D": "<span>",
+        "E": "<font>"
+      },
+      "correctAnswer": "A",
+      "explanation": "<h1> birinci düzey HTML başlık etiketidir."
+    },
+    {
+      "id": "q-102",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 3",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 5,
+      "questionText": "CSS grid yapısında satır ve sütunlar arasında boşluk oluşturmak için hangi özellik kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "grid-template-areas",
+        "B": "grid-template-columns",
+        "C": "display",
+        "D": "gap",
+        "E": "grid-template-rows"
+      },
+      "correctAnswer": "D",
+      "explanation": "Grid yapısında satır ve sütunlar arasında boşluk oluşturmak için gap özelliği kullanılır."
+    },
+    {
+      "id": "q-103",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 3",
+        "Deneme 7"
+      ],
+      "occurrences": 3,
+      "questionText": "CSS flex yapılarında kullanılan \"flex-shrink\" özelliğinin varsayılan değeri aşağıdakilerden hangisidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "correctAnswer": "B",
+      "explanation": "flex-shrink özelliğinin varsayılan değeri 1'dir; alan daraldığında öğelerin orantılı küçülmesini sağlar."
+    },
+    {
+      "id": "q-104",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2"
+      ],
+      "occurrences": 2,
+      "questionText": "CSS'te position elemanının alabileceği değerlerden hangisi sayfa hareket etse bile bulunduğu öğenin sabit kalmasını sağlar?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "sticky",
+        "B": "absolute",
+        "C": "static",
+        "D": "fixed",
+        "E": "relative"
+      },
+      "correctAnswer": "D",
+      "explanation": "position: fixed; öğeyi tarayıcı penceresine göre sabitler ve sayfa kaydırılsa bile yerinde tutar."
+    },
+    {
+      "id": "q-105",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 6"
+      ],
+      "occurrences": 5,
+      "questionText": "Bootstrap aşağıdakilerden hangisi ile yazılmıştır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Angular-HTML-CSS",
+        "B": "HTML-CSS-JavaScript",
+        "C": "HTML-CSS-React",
+        "D": "Python-CSS-JavaScript",
+        "E": "HTML-PERL-JavaScript"
+      },
+      "correctAnswer": "B",
+      "explanation": "Bootstrap; HTML, CSS ve JavaScript kullanılarak geliştirilmiş bir ön yüz çatısıdır."
+    },
+    {
+      "id": "q-106",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 5"
+      ],
+      "occurrences": 6,
+      "questionText": "I. <form>\nII. <head>\nIII. <table>\nYukarıdakilerden hangisi/hangileri HTML sayfalarında kullanıcıdan bilgi almak için kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "A",
+      "explanation": "Kullanıcıdan girdi/bilgi almak için <form> etiketi kullanılır."
+    },
+    {
+      "id": "q-107",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 4",
+        "Deneme 7"
+      ],
+      "occurrences": 3,
+      "questionText": "Aşağıdaki HTML sürümlerinden hangisiyle birlikte form kavramı geliştirilmeye başlanmıştır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "1.0",
+        "B": "2.0",
+        "C": "3.2",
+        "D": "4.0.1",
+        "E": "5.0"
+      },
+      "correctAnswer": "B",
+      "explanation": "HTML formları ilk kez HTML 2.0 standardıyla birlikte geliştirilmeye başlanmıştır."
+    },
+    {
+      "id": "q-108",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 5"
+      ],
+      "occurrences": 3,
+      "questionText": "Aşağıdakilerden hangisi Bootstrap flex yapısında öğeleri dikey eksende tersini alarak yerleştirir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".flex-column-reverse",
+        "B": ".flex-row",
+        "C": ".flex-column",
+        "D": ".flex-none",
+        "E": ".flex-row-reverse"
+      },
+      "correctAnswer": "A",
+      "explanation": "Öğeleri dikey eksende ters sırayla yerleştiren sınıf .flex-column-reverse sınıfıdır."
+    },
+    {
+      "id": "q-109",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
+        "Deneme 2",
+        "Deneme 4",
+        "Deneme 6"
+      ],
+      "occurrences": 4,
+      "questionText": "HTML'de img etiketinin aldığı özelliklerden hangisi resim yüklenemediği zaman resmin yerinde istenen açıklamanın yazılması için kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "src",
+        "B": "width",
+        "C": "height",
+        "D": "style",
+        "E": "alt"
+      },
+      "correctAnswer": "E",
+      "explanation": "Görsel yüklenemediğinde yerine gösterilen alternatif açıklama metni alt özelliğiyle tanımlanır."
+    },
+    {
+      "id": "q-110",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 3"
+      ],
+      "occurrences": 2,
+      "questionText": "CSS kutu modelinde bir elemana alttan boşluk vermek için aşağıdakilerden hangisi kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "margin-all",
+        "B": "margin-left",
+        "C": "margin-top",
+        "D": "margin-bottom",
+        "E": "margin-right"
+      },
+      "correctAnswer": "D",
+      "explanation": "Öğenin altında dış boşluk oluşturmak için margin-bottom özelliği kullanılır."
+    },
+    {
+      "id": "q-111",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 3"
+      ],
+      "occurrences": 2,
+      "questionText": "Bootstrap'ta justify-content sınıfı hangi değeri aldığında öğelerin tümü birbirine yapışık ve ortada görünür?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "start",
+        "B": "between",
+        "C": "around",
+        "D": "end",
+        "E": "center"
+      },
+      "correctAnswer": "E",
+      "explanation": ".justify-content-center (center) öğeleri yatay eksenin ortasında bitişik şekilde hizalar."
+    },
+    {
+      "id": "q-112",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 7"
+      ],
+      "occurrences": 2,
+      "questionText": "Aşağıdakilerden hangisi HTML sayfalarındaki metinlere başlık eklemek için kullanılan bir etikettir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<d>",
+        "B": "<del>",
+        "C": "<i>",
+        "D": "<h1>",
+        "E": "<p>"
+      },
+      "correctAnswer": "D",
+      "explanation": "<h1> birinci düzey sayfa başlığı etiketidir."
+    },
+    {
+      "id": "q-113",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 3"
+      ],
+      "occurrences": 2,
+      "questionText": "Yukarıdaki CSS koduna göre p elemanının rengi aşağıdakilerden hangisidir?",
+      "codeBlock": "p {\n    color: red;\n}\np {\n    color: blue;\n}\np {\n    color: green !important;\n}\np {\n    color: yellow;\n}\np {\n    color: black;\n}",
+      "codeLanguage": "css",
+      "options": {
+        "A": "Yeşil",
+        "B": "Siyah",
+        "C": "Sarı",
+        "D": "Kırmızı",
+        "E": "Mavi"
+      },
+      "correctAnswer": "A",
+      "explanation": "color: green !important; kuralı !important önceliği taşıdığı için diğer kuralları ezer ve p elemanının rengi Yeşil olur."
+    },
+    {
+      "id": "q-114",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 3",
+        "Deneme 6"
+      ],
+      "occurrences": 3,
+      "questionText": "HTML'de z-index elemanı aşağıdaki değerlerden hangisini aldığında tarayıcıda diğerlerinden daha üstte görüntülenir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "0",
+        "D": "-1",
+        "E": "-2"
+      },
+      "correctAnswer": "A",
+      "explanation": "z-index değeri büyüdükçe öğe yığın sırasıyla daha üst katmanda görüntülenir; seçenekler arasındaki en yüksek değer 2'dir."
+    },
+    {
+      "id": "q-115",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2",
+        "Deneme 6"
+      ],
+      "occurrences": 2,
+      "questionText": "Aşağıdakilerden hangisi CSS'te arka planda bir görüntünün tekrarını kontrol etmek için kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "background-color",
+        "B": "background-repeat",
+        "C": "background-image",
+        "D": "background-position",
+        "E": "background-attachment"
+      },
+      "correctAnswer": "B",
+      "explanation": "Arka plan görselinin tekrar davranışını kontrol eden özellik background-repeat özelliğidir."
+    },
+    {
+      "id": "q-116",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 7"
+      ],
+      "occurrences": 3,
+      "questionText": "Aşağıdaki CSS sözdizimlerinden hangisi ile 3 satır ve 2 sütundan oluşan bir grid tasarlanmıştır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".container{\n    display: grid;\n    grid-template-rows: 100px 200px 200px;\n    grid-template-columns: 100px 200px;\n}",
+        "B": ".container{\n    display: grid;\n    grid-template-rows: 200px 200px;\n    grid-template-columns: 200px 200px;\n}",
+        "C": ".container{\n    display: grid;\n    grid-template-rows: 100px;\n    grid-template-columns: 200px 200px;\n}",
+        "D": ".container{\n    display: grid;\n    grid-template-rows: 100px 100px;\n    grid-template-columns: 100px 100px;\n}",
+        "E": ".container{\n    display: grid;\n    grid-template-rows: 200px 200px ;\n    grid-template-columns: 100px;\n}"
+      },
+      "correctAnswer": "A",
+      "explanation": "grid-template-rows içinde 3 değer (3 satır) ve grid-template-columns içinde 2 değer (2 sütun) tanımlanan seçenek A şıkkıdır."
+    },
+    {
+      "id": "q-117",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3"
+      ],
+      "occurrences": 1,
+      "questionText": "I. Varsayılan kapsayıcı\nII. Özel kapsayıcı\nIII. Duyarlı kapsayıcı\nYukarıdakilerden hangisi/hangileri Bootstrap'a ait kapsayıcılardandır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "C",
+      "explanation": "Bootstrap'ta varsayılan kapsayıcı (.container) ve duyarlı kapsayıcılar (.container-{breakpoint}) yer alır."
+    },
+    {
+      "id": "q-118",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdaki CSS seçicilerinden hangisinde belirtilen sınıf isimlerini kullanarak seçim yapılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "* Seçicisi",
+        "B": "Etiket Seçici",
+        "C": "Class Seçici",
+        "D": "Id Seçici",
+        "E": "Attribute (Özellik) Seçici"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sınıf (class) adlarına göre öğe seçen seçici Class Seçicidir."
+    },
+    {
+      "id": "q-119",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 6"
+      ],
+      "occurrences": 4,
+      "questionText": "Aşağıdakilerden hangisi Bootstrap'ta kırmızı renk oluşturur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".bg-primary",
+        "B": ".bg-secondary",
+        "C": ".bg-success",
+        "D": ".bg-danger",
+        "E": ".bg-warning"
+      },
+      "correctAnswer": "D",
+      "explanation": "Bootstrap bağlamsal arka plan sınıflarında .bg-danger kırmızı rengi temsil eder."
+    },
+    {
+      "id": "q-120",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 4,
+      "questionText": "Aşağıdakilerden hangisi Bootstrap flex yapısında varsayılan değerdir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".flex-reverse",
+        "B": ".flex-column-reverse",
+        "C": ".flex-row",
+        "D": ".flex-row-reverse",
+        "E": ".flex-column"
+      },
+      "correctAnswer": "C",
+      "explanation": "Bootstrap flexbox yönünde varsayılan değer yatay satır dizilimi sağlayan .flex-row sınıfıdır."
+    },
+    {
+      "id": "q-121",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3",
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 6"
+      ],
+      "occurrences": 4,
+      "questionText": "Bootstrap içerisinde yer alan full kapsayıcılarda aşağıdaki sınıf kodlarından hangisi kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".container-xs",
+        "B": ".container",
+        "C": ".container-fluid",
+        "D": ".container-xsl",
+        "E": ".container-xll"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ekran genişliğinin tamamını (width: 100%) kaplayan kapsayıcı sınıfı .container-fluid sınıfıdır."
+    },
+    {
+      "id": "q-122",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 3",
+      "sections": [
+        "Deneme 3",
+        "Deneme 6"
+      ],
+      "occurrences": 2,
+      "questionText": "I. Web sayfalarının çözünürlüğü otomatik olarak değişebilir.\nII. Görüntü boyutu değişiklikleri yapılabilir.\nIII. Farklı cihazlarda tek bir web sayfası görünümü olmalıdır.\nYukarıdakilerden hangisi/hangileri Duyarlı Web Tasarımı için doğrudur?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "B",
+      "explanation": "Duyarlı web tasarımında ekran çözünürlüğüne/boyutuna göre otomatik uyum ve görüntü boyutu değişiklikleri yapılır; tek sabit görünüm zorunluluğu yoktur."
+    },
+    {
+      "id": "q-123",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4"
+      ],
+      "occurrences": 1,
+      "questionText": "Google Chrome tarayıcısında, geliştirici araçlarını açmak için kullanılan klavye tuşu aşağıdakilerden hangisidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "F4",
+        "B": "F9",
+        "C": "F10",
+        "D": "F11",
+        "E": "F12"
+      },
+      "correctAnswer": "E",
+      "explanation": "Google Chrome'da Geliştirici Araçlarını (DevTools) açan standart tuş F12 tuşudur."
+    },
+    {
+      "id": "q-124",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 7"
+      ],
+      "occurrences": 4,
+      "questionText": "CSS flexbox yapısında flex-wrap özelliğinin alacağı hangi değer elemanları alt satıra geçirirken akışı ters çevirir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "wrap",
+        "B": "nowrap",
+        "C": "wrap-reverse",
+        "D": "row",
+        "E": "space-between"
+      },
+      "correctAnswer": "C",
+      "explanation": "flex-wrap: wrap-reverse; öğeleri alt/çapraz satıra taşırırken akışı tersine çevirir."
+    },
+    {
+      "id": "q-125",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 7"
+      ],
+      "occurrences": 5,
+      "questionText": "I. External (Harici) CSS\nII. Sass CSS\nIII. Inline (Satır İçi) CSS\nYukarıdakilerden hangisi/hangileri HTML sayfasına CSS eklemek için kullanılan yöntemlerdendir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "C",
+      "explanation": "HTML belgesine doğrudan CSS ekleme yöntemleri External ve Inline CSS yöntemleridir; Sass bir CSS ön işlemcisidir."
+    },
+    {
+      "id": "q-126",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 5",
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 4,
+      "questionText": "Aşağıdakilerden hangisi kullanıcının ekran tasarımına duyarlı ekran kontrolleri yapabilmesine olanak veren etikettir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "<meta name=\"author\" content=\"AU Dev\">",
+        "B": "<meta name=\"description\" content=\"AU\">",
+        "C": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+        "D": "<meta charset=\"utf-8\">",
+        "E": "<meta name=\"keywords\" content=\"au\"/>"
+      },
+      "correctAnswer": "C",
+      "explanation": "Duyarlı ekran ölçeklendirme ve genişlik kontrolü <meta name=\"viewport\" ...> etiketiyle sağlanır."
+    },
+    {
+      "id": "q-127",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 7"
+      ],
+      "occurrences": 2,
+      "questionText": "<img> etiketinin aldığı aşağıdaki özelliklerden hangisi resmin genişliğini ayarlamak amacıyla kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "alt",
+        "B": "src",
+        "C": "height",
+        "D": "width",
+        "E": "ismap"
+      },
+      "correctAnswer": "D",
+      "explanation": "<img> etiketinde görselin genişliğini ayarlamak için width niteliği kullanılır."
+    },
+    {
+      "id": "q-128",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi Bootstrap'ın dezavantajlarından biridir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Duyarlı Grid yapısını destekler.",
+        "B": "Özelleştirilebilir niteliktedir.",
+        "C": "Tüm modern tarayıcılar, sürümler ve platformlarla uyumluluğunu garanti eder.",
+        "D": "Topluluk Desteğine sahiptir.",
+        "E": "Çeşitli stilleri geçersiz kılar."
+      },
+      "correctAnswer": "E",
+      "explanation": "Duyarlı grid, özelleştirilebilirlik, tarayıcı uyumluluğu ve topluluk desteği avantajlardır; çeşitli mevcut stilleri ezebilmesi/geçersiz kılması dezavantaj olarak geçer."
+    },
+    {
+      "id": "q-129",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 5"
+      ],
+      "occurrences": 2,
+      "questionText": "Yukarıdaki HTML kodu tarayıcıda açıldığında aşağıdakilerden hangisi görüntülenir?",
+      "codeBlock": "<ol>\n<li>A</li>\n<li>B</li>\n<li>C</li>\n</ol>",
+      "codeLanguage": "html",
+      "options": {
+        "A": "5.A / 6.B / 7.C",
+        "B": "1.A / 2.B / 3.C",
+        "C": "• A / • B / • C",
+        "D": "i.A / ii.B / iii.C",
+        "E": "I.A / II.B / III.C"
+      },
+      "correctAnswer": "B",
+      "explanation": "<ol> etiketi varsayılan olarak 1'den başlayan rakamlarla sıralı liste üretir: 1.A, 2.B, 3.C."
+    },
+    {
+      "id": "q-130",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 4",
+      "sections": [
+        "Deneme 4",
+        "Deneme 7"
+      ],
+      "occurrences": 2,
+      "questionText": "HTML elemanlarına doğrudan ulaşmak için kullanılan ve web sayfasında aynı isimle birden fazla tanımlanamayan özellik aşağıdakilerden hangisidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "p",
+        "B": "id",
+        "C": "del",
+        "D": "em",
+        "E": "h1"
+      },
+      "correctAnswer": "B",
+      "explanation": "id özelliği web sayfasında tekil (benzersiz) olarak tanımlanır ve aynı isimle birden fazla öğeye verilmez."
+    },
+    {
+      "id": "q-131",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 5",
+      "sections": [
+        "Deneme 5"
+      ],
+      "occurrences": 1,
+      "questionText": "CSS’te yapılan bir işlemin sayfadaki tüm elemanlara etki etmesi için kullanılan seçici aşağıdakilerden hangisidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "#",
+        "B": ".",
+        "C": "*",
+        "D": "&",
+        "E": "all"
+      },
+      "correctAnswer": "C",
+      "explanation": "CSS'te yıldız (*) evrensel seçicisi sayfadaki tüm HTML elemanlarını seçer."
+    },
+    {
+      "id": "q-132",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 5",
+      "sections": [
+        "Deneme 5",
+        "Deneme 7"
+      ],
+      "occurrences": 2,
+      "questionText": "Aşağıdaki özelliklerden hangisi Gridin satır ve sütun sayılarını belirlemek için kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "grid-gap",
+        "B": "grid-align",
+        "C": "grid-template-areas",
+        "D": "grid-flow",
+        "E": "grid-template-columns ve grid-template-rows"
+      },
+      "correctAnswer": "E",
+      "explanation": "Grid sütun ve satır sayılarını/şeritlerini belirlemek için grid-template-columns ve grid-template-rows kullanılır."
+    },
+    {
+      "id": "q-133",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 5",
+      "sections": [
+        "Deneme 5"
+      ],
+      "occurrences": 1,
+      "questionText": "Bootstrap'te bir öğeye yalnızca üst kenarlık eklemek için aşağıdakilerden hangisi kullanılır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": ".border-top",
+        "B": ".border-radius",
+        "C": ".border-right",
+        "D": ".border-left",
+        "E": ".border-bottom"
+      },
+      "correctAnswer": "A",
+      "explanation": "Yalnızca üst kenarlık ekleyen Bootstrap yardımcı sınıfı .border-top sınıfıdır."
+    },
+    {
+      "id": "q-134",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 6",
+      "sections": [
+        "Deneme 6",
+        "Deneme 7"
+      ],
+      "occurrences": 2,
+      "questionText": "I. HTML\nII. CSS\nIII. REACT\nYukarıdakilerden hangileri Bootstrap yazılırken kullanılmıştır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correctAnswer": "B",
+      "explanation": "Bootstrap yazılırken HTML ve CSS kullanılmıştır."
+    },
+    {
+      "id": "q-135",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 7",
+      "sections": [
+        "Deneme 7"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdaki CSS temel seçicilerinden hangisi diğerlerine göre daha önceliklidir?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "Class seçicisi",
+        "B": "Inline yazılan kural",
+        "C": "Etiket seçicisi",
+        "D": "Attribute seçicisi",
+        "E": "Id seçicisi"
+      },
+      "correctAnswer": "B",
+      "explanation": "CSS özgüllük sıralamasında doğrudan etikete yazılan Inline kurallar Id, Class, Attribute ve Etiket seçicilerinden daha önceliklidir."
+    },
+    {
+      "id": "q-136",
+      "course": "Web Arayüz Programlama",
+      "section": "Deneme 7",
+      "sections": [
+        "Deneme 7"
+      ],
+      "occurrences": 1,
+      "questionText": "CSS'te bir değişken tüm HTML dosyasında kullanılacak ise aşağıdaki sözdizimlerinden hangisi kullanılmalıdır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "options": {
+        "A": "~root",
+        "B": ".variable",
+        "C": "-variable",
+        "D": ":root",
+        "E": "+root"
+      },
+      "correctAnswer": "D",
+      "explanation": "CSS özel değişkenlerinin tüm HTML belgesinde geçerli olması için :root sözde sınıfı içinde tanımlanması gerekir."
     }
   ]
 }
