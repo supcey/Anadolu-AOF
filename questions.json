@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T00:36:53.653Z",
+    "generatedAt": "2026-12-02T02:59:45.428Z",
     "totalRawQuestions": 306,
     "uniqueQuestions": 136,
     "duplicatesRemoved": 170,
@@ -1958,8 +1958,8 @@
         "D": "*",
         "E": "~"
       },
-      "correctAnswer": "E",
-      "explanation": "AÖF ders içeriğindeki seçici birleştirme sorusuna göre doğru cevap E şıkkıdır."
+      "correctAnswer": "D",
+      "explanation": "CSS'te dört seçici birleştirici (combinator) bulunur: boşluk (torun), > (çocuk), + (bitişik kardeş) ve ~ (genel kardeş). Yıldız (*) birleştirici değil, tüm öğeleri seçen evrensel seçicidir."
     },
     {
       "id": "q-089",

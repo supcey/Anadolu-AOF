@@ -179,8 +179,8 @@ B) >
 C) +
 D) *
 E) ~
-Doğru Cevap: E
-Kısa Anlatım: AÖF ders içeriğindeki seçici birleştirme sorusuna göre doğru cevap E şıkkıdır.
+Doğru Cevap: D
+Kısa Anlatım: CSS'te dört seçici birleştirici (combinator) bulunur: boşluk (torun), > (çocuk), + (bitişik kardeş) ve ~ (genel kardeş). Yıldız (*) birleştirici değil, tüm öğeleri seçen evrensel seçicidir.
 
 Soru 6:
 CSS kuralları uygulanırken öncelik sıralamasında aşağıdakilerden hangisi diğerlerinden daha önceliklidir?
@@ -1837,7 +1837,7 @@ Soru 20:
 A) alt
 B) src
 C) height
-D) style
+D) width
 E) ismap
 Doğru Cevap: D
-Kısa Anlatım: <img> etiketinde görsel genişliğini ayarlamak için width özelliği kullanılır (orijinal sınav görselinde D şıkkı basım hatası olarak style yazılmış olsa da doğru yanıt genişliği ayarlayan width niteliğidir).
+Kısa Anlatım: <img> etiketinde görselin genişliğini ayarlamak için width niteliği kullanılır.
