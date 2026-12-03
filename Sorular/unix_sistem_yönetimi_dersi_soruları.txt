@@ -1,0 +1,2824 @@
+================================================================================
+AÖF BİLGİSAYAR PROGRAMCILIĞI - UNİX SİSTEM YÖNETİMİ VİZE SORU BANKASI
+(Alıştırma Soruları 61 Soru + Deneme Sınavları 1 - 8 | Toplam 221 Soru)
+================================================================================
+
+--------------------------------------------------------------------------------
+BÖLÜM 0: ALIŞTIRMA SORULARI (61 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi en çok bilinen Debian tabanlı Linux dağıtımlarından biridir?
+A. Fedora
+B. OpenSuse
+C. Centos
+D. Ubuntu
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+Linux dünyasında dağıtımlar genellikle Debian tabanlı (.deb paket sistemi, apt) ve Red Hat / RPM tabanlı (.rpm paket sistemi, dnf/yum) gibi ailelere ayrılır.
+- D. Ubuntu: Debian tabanından türetilmiş, kurulumu ve kullanımı kolay olduğu için hem masaüstünde hem sunucularda en yaygın bilinen dağıtımlardan biridir.
+- A. Fedora: Red Hat ekosistemiyle yakından ilişkili, yeni teknolojileri erken sunan RPM tabanlı bir Linux dağıtımıdır.
+- B. OpenSuse: Kurumsal ve masaüstü kullanımına yönelik, .rpm paket formatını kullanan köklü bir Linux dağıtımıdır.
+- C. Centos: Red Hat Enterprise Linux (RHEL) kaynak kodlarına dayanan, sunucu dünyasında sıkça kullanılan RPM tabanlı bir dağıtım ailesidir.
+
+Soru 2:
+Aşağıdakilerden hangisi Unix işletim sisteminin ilk versiyonudur?
+A. Free BSD
+B. SVR4
+C. Unix V6
+D. GPL
+E. Sun
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+Unix, 1969 sonlarında Bell Labs'ta Ken Thompson ve Dennis Ritchie öncülüğünde geliştirilmeye başlanmış; zamanla Version 1'den V7'ye kadar sürümlerle evrilmiştir. Ders müfredatındaki kronolojik sıralama içinde Unix V6 (1975) erken/ilk dönem klasik sürümleri temsil eden seçenektir.
+- A. Free BSD: Unix'in BSD (Berkeley Software Distribution) kolundan gelen özgür ve açık kaynaklı bir işletim sistemidir.
+- B. SVR4: AT&T'nin System V Release 4 adlı, farklı Unix dallarını birleştirmeyi hedefleyen ileriki dönem sürümüdür.
+- D. GPL: General Public License (Genel Kamu Lisansı); işletim sistemi sürümü değil, özgür yazılım lisans türüdür.
+- E. Sun: Unix sürümü değil, SunOS / Solaris gibi Unix sistemleriyle tanınan donanım/yazılım şirketidir (Sun Microsystems).
+
+Soru 3:
+Aşağıdakilerden hangisi düşük seviye işletim sistemi olarak da adlandırılan çekirdek bileşenlerindendir?
+A. Diskler
+B. Yazılımlar
+C. Bourne shell
+D. X Grafik Sistemi
+E. C shell
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+Unix/Linux mimarisinde en içte donanımla doğrudan konuşan katman çekirdek (kernel) ve sistemin temel kabuk/ortam bileşenleridir.
+- C. Bourne shell (sh): Unix'in klasik ve standart kabuklarından biridir; kabuk betikleri (shell script) ve temel sistem/çekirdek etkileşimi bağlamında işlenen temel kabuk bileşenidir.
+- A. Diskler: Depolama donanımıdır, işletim sisteminin yazılım bileşeni değildir.
+- B. Yazılımlar: Kullanıcı veya uygulama düzeyindeki genel programları ifade eder.
+- D. X Grafik Sistemi (X11 / X Window System): Pencere ve grafik arayüz altyapısını sağlayan üst/grafik katmandır, düşük seviyeli çekirdek bileşeni değildir.
+- E. C shell (csh): Sözdizimi C diline benzeyen alternatif bir komut kabuğudur.
+
+Soru 4:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı ara yüzüdür?
+A. dpkg
+B. KDE
+C. dnf
+D. Gnome
+E. Shell
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+Kullanıcının yazdığı komutları okuyup yorumlayan, programları çalıştıran ve istekleri çekirdek (kernel) üzerinden donanıma ileten komut yorumlayıcısına kabuk (Shell) denir (bash, sh, zsh, csh birer kabuktur).
+- E. Shell: Komut satırı arayüzü ve yorumlayıcısıdır.
+- A. dpkg: Debian tabanlı sistemlerde düşük seviyeli .deb paketlerini kurma/kaldırma/sorgulama komutudur.
+- B. KDE: Linux/Unix üzerinde çalışan popüler bir masaüstü ortamıdır (Desktop Environment).
+- C. dnf: Fedora/RHEL gibi RPM tabanlı sistemlerde bağımlılıkları çözerek paket kuran üst düzey paket yöneticisidir.
+- D. Gnome: KDE gibi Linux sistemlerde kullanılan yaygın bir grafik masaüstü ortamıdır.
+
+Soru 5:
+Aşağıdakilerden hangisi Linux işletim sisteminde komut satırında kullanılan sıkıştırma komutlarındandır?
+A. Winrar
+B. Rpm
+C. Bzip
+D. Winzip
+E. Dpkg
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+Linux komut satırında dosya sıkıştırma ve arşivleme için gzip, bzip2 (bzip), xz, tar ve zip gibi araçlar kullanılır.
+- C. Bzip: Blok sıralamalı sıkıştırma algoritması kullanan sıkıştırma ailesine/aracına (bzip2) yapılan atıftır.
+- A. Winrar: Sıkıştırma komut satırı aracı değil, özellikle Windows ortamında bilinen .rar/.zip arşiv yöneticisidir.
+- B. Rpm: Sıkıştırma komutu değil, Red Hat Package Manager paket formatı ve paket yönetim aracıdır.
+- D. Winzip: Windows merkezli bilinen arşiv/sıkıştırma programıdır, standart Linux komut satırı sıkıştırma komutu değildir.
+- E. Dpkg: Sıkıştırma komutu değil, Debian .deb paketlerini yöneten paket yöneticisidir.
+
+Soru 6:
+Linux aşağıdaki programlama dillerinden hangisiyle yazılmıştır?
+A. Python
+B. Bash
+C. Ruby
+D. Go
+E. C
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+Hem klasik Unix hem de Linus Torvalds tarafından geliştirilen Linux çekirdeği (kernel) ağırlıklı olarak C programlama dili (ve donanıma çok yakın düşük seviyeli kısımlarda Assembly) ile yazılmıştır.
+- E. C: İşletim sistemi çekirdeklerinin temel dilidir.
+- A. Python: Betik ve uygulama geliştirmede çok yaygın bir yüksek seviyeli dildir; çekirdeğin kendisi Python ile yazılmamıştır.
+- B. Bash: Programlama dili değil, Linux'ta komut çalıştırmak ve betik yazmak için kullanılan kabuk (shell) ve betik dilidir.
+- C. Ruby: Nesne yönelimli, web ve betik geliştirmede kullanılan üst düzey bir dildir.
+- D. Go: Sistem, bulut ve ağ servislerinde popüler modern bir dildir; Linux çekirdeğinin yazıldığı ana dil değildir.
+
+Soru 7:
+Aşağıdakilerden hangisi ana Linux dağıtım kategorilerinden biridir?
+A. RedHat
+B. Centos
+C. Ubuntu
+D. Kali
+E. Pardus
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+Linux ekosisteminde dağıtımlar sınıflandırılırken Red Hat (ve Debian/Slackware gibi ana kökler) temel ana ailelerden biri olarak ele alınır.
+- A. RedHat: Kurumsal Linux dünyasının ana dağıtım ailelerinden biridir.
+- B. Centos: Red Hat (RHEL) tabanlı türev dağıtımlardandır.
+- C. Ubuntu: Debian tabanlı türev bir dağıtımdır.
+- D. Kali: Debian tabanlı, güvenlik testi ve sızma testi (penetration testing) odaklı özel bir dağıtımdır.
+- E. Pardus: Debian tabanlı olarak geliştirilen ulusal Linux dağıtımımızdır.
+
+Soru 8:
+Aşağıdaki dağıtımlardan hangisinde rpm paket yönetim sistemi dönüştürücü bir araca gerek kalmadan kullanılabilir?
+A. Debian
+B. Ubuntu
+C. Kali
+D. Rocky
+E. Mint
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+Bir dağıtımın doğrudan .rpm paketlerini yerel olarak kullanabilmesi için Red Hat / RPM tabanlı olması gerekir.
+- D. Rocky: Rocky Linux, CentOS'un ardından RHEL uyumlu olarak ortaya çıkan RPM tabanlı bir dağıtımdır; bu nedenle rpm / dnf sistemini doğrudan kullanır.
+- A. Debian, B. Ubuntu, C. Kali, E. Mint: Tümü Debian tabanlı dağıtımlardır ve doğal paket formatları .deb (dpkg / apt) şeklindedir; doğrudan .rpm kurmak için dönüştürücü/ek araçlar gerekir.
+
+Soru 9:
+Aşağıdakilerden hangisi Debian tabanlı sistemlerde kullanılan paket yöneticisidir?
+A. apt
+B. rpm
+C. yum
+D. dnf
+E. emerge
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+Paket yöneticileri yazılımları depolardan indirip bağımlılıklarıyla birlikte kurmaya, güncellemeye ve kaldırmaya yarar.
+- A. apt: (Advanced Package Tool) Debian, Ubuntu, Kali, Mint ve Pardus gibi Debian tabanlı sistemlerin standart paket yönetim aracıdır.
+- B. rpm: Red Hat / RPM tabanlı sistemlerin düşük seviye paket aracı ve formatıdır.
+- C. yum: Eski Red Hat / CentOS sürümlerinde kullanılan RPM tabanlı paket yöneticisidir.
+- D. dnf: yum'un modern halefi olan, Fedora ve yeni RHEL/Rocky sürümlerinde kullanılan paket yöneticisidir.
+- E. emerge: Kaynak koddan derleme mantığıyla çalışan Gentoo Linux'un paket yöneticisidir.
+
+Soru 10:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A. umount
+B. lsblk
+C. mount
+D. blkid
+E. oop
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+Linux/Unix'te disk veya USB gibi depolama aygıtlarının dosya sistemini dizin ağacına bağlamaya mount, veri kaybı veya dosya sistemi bozulması olmadan güvenli biçimde ayırmaya/bağlantı noktasını kaldırmaya umount denir.
+- A. umount: Bağlanmış (mounted) bir dosya sisteminin/USB aygıtının bağlantı noktasını kaldırır.
+- B. lsblk: (List Block Devices) Sistemdeki diskleri, bölümleri (partition) ve varsa bağlandıkları dizinleri (mount point) ağaç yapısında listeler.
+- C. mount: Bir disk bölümünü, ISO dosyasını veya USB sürücüsünü sistemdeki bir klasöre bağlar (veya mevcut bağlı sistemleri listeler).
+- D. blkid: Blok aygıtlarının UUID (evrensel benzersiz kimlik) ve dosya sistemi türünü (ext4, ntfs, vfat vb.) gösterir.
+- E. oop: Standart bir Linux disk/bağlantı komutu değildir (Object-Oriented Programming kısaltmasıdır).
+
+Soru 11:
+Aşağıdaki dağıtımlardan hangisinde dnf paket yönetim sistemi kullanılabilir?
+A. Pardus
+B. Rocky
+C. Debian
+D. Ubuntu
+E. Kali
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+dnf (Dandified YUM), RPM tabanlı (Red Hat ailesi) Linux dağıtımlarında bağımlılıkları otomatik çözerek paket kurmak, güncellemek ve kaldırmak için kullanılan modern paket yöneticisidir.
+- B. Rocky: Rocky Linux, Red Hat Enterprise Linux (RHEL) uyumlu RPM tabanlı bir dağıtımdır ve varsayılan paket yöneticisi olarak dnf kullanır.
+- A. Pardus, C. Debian, D. Ubuntu, E. Kali: Bu dört dağıtımın tamamı Debian tabanlıdır; paket formatları .deb ve ana paket yöneticileri apt / dpkg şeklindedir.
+
+Soru 12:
+Aşağıdakilerden hangisi Debian tabanlı Linux dağıtımıdır?
+A. Pardus
+B. Fedora
+C. OpenSuse
+D. Arch
+E. Rocky
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Pardus: Debian tabanlı olarak geliştirilen, .deb paket yapısını ve apt araçlarını kullanan Linux dağıtımıdır.
+- B. Fedora: Red Hat ekosistemiyle bağlantılı, .rpm tabanlı ve dnf kullanan dağıtımdır.
+- C. OpenSuse: .rpm tabanlı olup zypper / YaST kullanan dağıtımdır.
+- D. Arch: Kendi bağımsız kök yapısına sahip, yuvarlanan sürüm (rolling release) modelinde çalışan ve pacman paket yöneticisini kullanan dağıtımdır.
+- E. Rocky: RHEL/RPM tabanlı dağıtımdır.
+
+Soru 13:
+Aşağıdakilerden hangisi Redhat tabanlı Linux dağıtımıdır?
+A. Rocky
+B. Kali
+C. Ubuntu
+D. OpenSuse
+E. Gentoo
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Rocky: RHEL uyumlu, Red Hat/RPM çizgisinde yer alan dağıtımdır.
+- B. Kali ve C. Ubuntu: Debian tabanlı dağıtımlardır.
+- D. OpenSuse: SUSE/RPM çizgisinde yer alan, zypper kullanan dağıtımdır.
+- E. Gentoo: Paketleri kaynaktan derleyen, portage / emerge kullanan bağımsız bir dağıtımdır.
+
+Soru 14:
+Aşağıdakilerden hangisi ana Centos dağıtımı paket yöneticisi olarak kullanılır?
+A. dnf
+B. zypper
+C. dpkg
+D. pacman
+E. yast2
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. dnf: Red Hat/CentOS ekosisteminin modern paket yöneticisidir.
+- B. zypper: OpenSuse paket yöneticisidir.
+- C. dpkg: Debian .deb paketlerini yöneten alt seviye araçtır.
+- D. pacman: Arch Linux paket yöneticisidir.
+- E. yast2: SUSE/OpenSuse sistem yapılandırma ve paket yönetim aracıdır (Yet another Setup Tool).
+
+Soru 15:
+Aşağıdakilerden hangisi ana OpenSuse dağıtımı paket yöneticisi olarak kullanılır?
+A. dnf
+B. zypper
+C. dpkg
+D. pacman
+E. yum
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. zypper: OpenSuse'nin komut satırı paket yöneticisidir.
+- A. dnf ve E. yum: Red Hat / Fedora / CentOS ailesinin paket yöneticileridir.
+- C. dpkg: Debian tabanlı sistemlerin .deb paket aracıdır.
+- D. pacman: Arch Linux paket yöneticisidir.
+
+Soru 16:
+Aşağıdakilerden hangisi ana Arch Linux dağıtımı paket yöneticisi olarak kullanılır?
+A. dnf
+B. zypper
+C. dpkg
+D. pacman
+E. yum
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. pacman: Arch Linux'un varsayılan paket yöneticisidir.
+- A. dnf, E. yum: Red Hat/Fedora/CentOS paket yöneticileridir.
+- B. zypper: OpenSuse paket yöneticisidir.
+- C. dpkg: Debian .deb paket aracıdır.
+
+Soru 17:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?
+A. Microsoft Windows
+B. MacOS
+C. VirtualBox
+D. VLC
+E. Ubuntu
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. VirtualBox: Masaüstü ve sunucu ortamlarında sık kullanılan açık kaynaklı/yaygın sanallaştırma yazılımıdır (VMware Workstation, KVM/QEMU gibi).
+- A. Microsoft Windows, B. MacOS ve E. Ubuntu: Sanallaştırma yazılımı değil, bizzat birer işletim sistemidir.
+- D. VLC: Çoklu ortam (ses ve video) oynatıcı yazılımdır.
+
+Soru 18:
+Aşağıdakilerden hangisi sanallaştırma yazılımının sağladığı kolaylıklardandır?
+A. Ana makinedeki işletim sisteminde bir diğer işletim sisteminin çalıştırılması
+B. Ana makinenin bellek miktarının sanal makine tarafından ayarlanması
+C. Ana makinedeki yazılım paketlerinin sanal makine üzerinden yüklenmesi
+D. Ana makinedeki disk türünün sanal makine ile ayarlanması
+E. Ana makinenin ağ kartlarının sanal makine üzerinden ayarlanması
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Ana makinedeki işletim sisteminde bir diğer işletim sisteminin çalıştırılması: Sanallaştırmanın doğrudan sağladığı temel imkândır.
+- B, C, D ve E şıkları: Sanal makine kendi sanal RAM, sanal disk ve sanal ağ arayüzünü kullanır; fiziksel ana makinenin donanım mimarisini veya işletim sistemini doğrudan yöneten/değiştiren bir mekanizma değildir.
+
+Soru 19:
+Araçlar menü öğelerinden hangisi ile ana bilgisayardaki tüm sanal makine diskleri görülebilir?
+A. Ağ
+B. Paylaşılan Klasörler
+C. Ortam
+D. Bağlantı Noktaları
+E. Ekran
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Ortam: Sanal sabit diskleri ve takılı/kayıtlı disk/ISO ortamlarını görüntüleme ve yönetme alanıdır.
+- A. Ağ: Sanal ağ adaptörleri ve sanal ağ ayarlarıyla ilgilidir.
+- B. Paylaşılan Klasörler: Ana makine ile sanal makine arasında dosya paylaşımı için tanımlanan klasörlerdir.
+- D. Bağlantı Noktaları: Seri port veya USB gibi bağlantı/aygıt ayarlarıyla ilişkilidir.
+- E. Ekran: Görüntü belleği, monitör sayısı veya grafik hızlandırma ayarlarıyla ilgilidir.
+
+Soru 20:
+Sanal makinede belirli bir yere kadar yapılan geliştirmelerin belirli bir anda alınmış yedeğine ne ad verilir?
+A. Ana makine diski
+B. Sanal makine disk görüntü dosyası
+C. Anlık görüntü dosyası
+D. Sanal makine diski
+E. USB Diski
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Anlık görüntü dosyası: Belirli bir andaki sanal makine durumunun kaydedilmiş yedeğini/geri dönüş noktasını (snapshot) ifade eder.
+- A. Ana makine diski: Fiziksel bilgisayarın kendi depolama sürücüsüdür.
+- B. Sanal makine disk görüntü dosyası ve D. Sanal makine diski: Sanal makinenin işletim sistemini ve dosyalarını barındıran sanal sabit disk yapısıdır (.vdi, .vmdk vb.).
+- E. USB Diski: Taşınabilir harici depolama birimidir.
+
+Soru 21:
+Aşağıdaki ip adreslerinden hangisi localhost olarak da bilinen makinenin kendisine karşılık gelmektedir?
+A. 255.255.0.0
+B. 192.168.56.101
+C. 127.0.0.1
+D. 172.20.10.3
+E. fe80::a00:27ff:fee5:d8fe
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. 127.0.0.1: IPv4 standartlarında loopback / localhost adresidir; gönderilen paket ağ kartından dışarı çıkmadan doğrudan makinenin kendisine geri döner.
+- A. 255.255.0.0: Bir IP adresi değil, ağ ve konak (host) bitlerini ayıran bir alt ağ maskesidir (subnet mask).
+- B. 192.168.56.101 ve D. 172.20.10.3: Yerel ağlarda (LAN) veya sanal ağ arayüzlerinde kullanılabilen özel/yerel IPv4 adresleridir.
+- E. fe80::a00:27ff:fee5:d8fe: IPv6 dünyasında bağlantı-yerel (link-local) adrestir.
+
+Soru 22:
+Aşağıdaki komutlardan hangisi ile Linux işletim sisteminde ağ cihazları ile ilgili bilgi alınabilir?
+A. ipv4
+B. ipv6
+C. enp0s3
+D. ip a
+E. lsblk
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. ip a: ip address komutunun kısaltmasıdır; sistemdeki ağ arayüzlerini ve bu arayüzlere atanmış IP adreslerini listeler.
+- A. ipv4 ve B. ipv6: Birer terminal komutu değil, internet protokolü sürümlerinin adıdır.
+- C. enp0s3: Komut değil, Linux'ta tahmin edilebilir ağ arayüzü isimlendirmesine göre bir ağ kartı/arayüz adıdır.
+- E. lsblk: Ağ cihazlarını değil, disk ve blok depolama aygıtlarını listeler.
+
+Soru 23:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A. 256
+B. 128
+C. 64
+D. 32
+E. 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: 8 bitlik son oktet 0'dan 255'e kadar toplam $2^8 = 256$ farklı IP adresi üretir. (Pratik ağ kullanımında biri ağ adresi, biri yayın/broadcast adresi olarak ayrıldığı için 254 kullanılabilir host IP'si kalır; ancak sorudaki toplam IP kapasitesi 256'dır.)
+- B. 128, C. 64, D. 32 ve E. 16: Alt ağlara bölme (subnetting) yapıldığında ortaya çıkan daha küçük blok boyutlarıdır.
+
+Soru 24:
+Linux'ta kişisel dosyalar ve ayarların tutulduğu kullanıcı dizini aşağıdakilerden hangisidir?
+A. /
+B. /root
+C. /home
+D. swap
+E. /boot
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. /home: Normal kullanıcıların kişisel dizinlerinin (/home/kullanici_adi) bulunduğu yerdir; belgeler, indirmeler ve kullanıcıya özel uygulama ayarları burada saklanır.
+- A. /: Tüm dosya sisteminin en tepesindeki kök dizindir (root directory).
+- B. /root: Sistem yöneticisi olan root kullanıcısının ev dizinidir.
+- D. swap: Dizin değil, fiziksel RAM yetersiz kaldığında bellekteki bazı sayfaların geçici olarak tutulduğu takas alanıdır.
+- E. /boot: Sistem açılışı için gerekli çekirdek (kernel), initramfs ve önyükleyici (GRUB) dosyalarının bulunduğu dizindir.
+
+Soru 25:
+Aşağıdakilerden hangisi ile ana bilgisayara takılan usb cihazının sanal makine tarafından da kullanılabilmesi sağlanmaktadır?
+A. Köprü Bağdaştırıcı
+B. Misafir Eklentileri
+C. Paylaşılan klasörler
+D. Depolama aygıtları
+E. Nat Ağı
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. Misafir Eklentileri: (Guest Additions) Konuk işletim sistemine kurulan ve sanal makine entegrasyonunu, cihaz/ekran/aygıt kullanım kolaylıklarını sağlayan eklenti paketidir.
+- A. Köprü Bağdaştırıcı ve E. Nat Ağı: Sanal makinenin ağ bağlantısını yapılandıran ağ modlarıdır (Bridged ve NAT).
+- C. Paylaşılan klasörler: Ana makinedeki belirli bir klasörü sanal makineyle ortak kullanmaya yarar.
+- D. Depolama aygıtları: Sanal sabit disk ve optik/ISO sürücü tanımlarıyla ilgilidir.
+
+Soru 26:
+Hangi ağ yapılandırması ile sanal makinede çalışan işletim sistemi ana makinenin ip adresi üzerinden İnternet ortamına çıkar?
+A. Yalnızca Ama makine Bağdaştırıcısı
+B. Köprü Bağdaştırıcısı
+C. Dahili Ağ
+D. NAT
+E. Eternet
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. NAT: (Network Address Translation) Sanal makine kendi iç/özel IP'sini kullanır ve internete çıkarken ana makinenin ağ arayüzü ve IP adresi üzerinden adres çevirimi yapılarak dışarı yönlendirilir.
+- A. Yalnızca Ana makine Bağdaştırıcısı: (Host-only) Sanal makine ile ana makine arasında özel bir ağ kurar; dış internete doğrudan erişim sağlamaz.
+- B. Köprü Bağdaştırıcı: (Bridged) Sanal makineyi fiziksel ağa ayrı bir bilgisayar gibi bağlar ve yerel ağdaki yönlendiriciden kendi IP adresini almasını sağlar.
+- C. Dahili Ağ: (Internal Network) Yalnızca aynı sanal ağa bağlı sanal makinelerin kendi aralarında haberleşmesini sağlar.
+- E. Eternet: Standart bir sanallaştırma ağ modu adı değildir.
+
+Soru 27:
+Aşağıdaki komutlardan hangisi ile Linux işletim sistemindeki disk yapısı görüntülenebilir?
+A. mount
+B. reboot
+C. umount
+D. mkdir
+E. lsblk
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. lsblk: (List Block Devices) Diskleri, bölümleri (sda, sda1, nvme0n1 vb.) ve bağlanma noktalarını listeler.
+- A. mount: Dosya sistemlerini/diskleri dizinlere bağlar veya mevcut bağlı sistemleri gösterir.
+- B. reboot: Sistemi yeniden başlatır.
+- C. umount: Bağlı bir dosya sisteminin/diskin bağlantı noktasını kaldırır.
+- D. mkdir: Yeni bir dizin/klasör oluşturur (make directory).
+
+Soru 28:
+Windows 10 işletim sisteminde SSH anahtarı oluşturmak için yüklenmesi gereken paket aşağıdakilerden hangisidir?
+A. ssh-keygen
+B. OpenSSH istemcisi
+C. OpenSSH sunucusu
+D. GPG anahtarları
+E. Powershell
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSSH istemcisi: (OpenSSH Client) Windows 10'da SSH bağlantısı kurmak ve ssh-keygen ile SSH anahtar çifti oluşturmak için kurulan/etkinleştirilen istemci bileşenidir.
+- A. ssh-keygen: Paket/özellik adı değil, anahtar çifti (public/private key) üreten komut satırı aracıdır.
+- C. OpenSSH sunucusu: (OpenSSH Server) Windows makinenin kendisine dışarıdan SSH ile bağlanılmasını sağlamak içindir.
+- D. GPG anahtarları: Dosya/ileti/imza şifrelemesinde kullanılan GNU Privacy Guard anahtarlarıdır.
+- E. Powershell: Windows komut ve betik kabuğudur.
+
+Soru 29:
+Aşağıdaki komutlardan hangisi ile vim editörü Debian tabanlı sistemlere kurulur?
+A. sudo dnf install vim
+B. sudo dpkg install vim
+C. sudo apt install vim
+D. sudp rpm install vim
+E. sudo yum install vim
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. sudo apt install vim: Yönetici yetkisiyle apt üzerinden vim metin editörünü kurar.
+- A. sudo dnf install vim ve E. sudo yum install vim: Fedora, RHEL, CentOS veya Rocky gibi RPM tabanlı dağıtımlarda kullanılır.
+- B. sudo dpkg install vim: dpkg yerel .deb dosyalarıyla çalışır (dpkg -i paket.deb), depodan isimle paket kurmak için apt tercih edilir.
+- D. sudp rpm install vim: Hem sudp yazım hatası içerir hem de rpm Debian sistemlerin paket yöneticisi değildir.
+
+Soru 30:
+Aşağıdaki komutlardan hangisi ile Debian tabanlı sistemlerde yüklü yazılım paketleri paket.txt dosyasına yazdırılır?
+A. yum install package-list > paket.txt
+B. dnf list --installed > paket.txt
+C. rpm install package-list > paket.txt
+D. apt list --installed > paket.txt
+E. pacman list packages > paket.txt
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. apt list --installed > paket.txt: Debian/Ubuntu sistemlerde yüklü paketleri listeler (apt list --installed) ve sonucu > yönlendirme operatörüyle paket.txt dosyasına kaydeder.
+- A. yum install ... ve C. rpm install ...: Paket listelemek değil paket kurma komutlarıdır ve RPM ailesine aittir.
+- B. dnf list --installed > paket.txt: Yüklü paketleri listeler ama dnf RPM/Fedora/Rocky ailesine özgüdür.
+- E. pacman list packages > paket.txt: pacman Arch Linux paket yöneticisidir ve sözdizimi bu şekilde değildir.
+
+Soru 31:
+Aşağıdakilerden hangisi Linux işletim sistemi kurulurken ip adresi bilgilerinin manuel verilmek istenmesi durumunda alt ağ maskesine karşılık gelmektedir?
+A. Gateway
+B. Address
+C. Subnet
+D. Name server
+E. Domain
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Subnet: Alt ağ maskesini (subnet mask) ifade eder.
+- A. Gateway: Varsayılan ağ geçididir (default gateway).
+- B. Address: Cihaza atanan asıl IP adresidir.
+- D. Name server: Alan adlarını IP adreslerine çeviren DNS sunucu adresidir.
+- E. Domain: Cihazın veya ağın ait olduğu etki alanı/alan adıdır.
+
+Soru 32:
+Aşağıdaki protokollerden hangisi işletim sisteminin otomatik ip adresi almasında kullanılır?
+A. DHCP
+B. NAT
+C. ENP0S8
+D. ETH
+E. IPv4
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. DHCP: (Dynamic Host Configuration Protocol) Cihazın ağa bağlandığında sunucudan/yönlendiriciden otomatik IP yapılandırması almasını sağlar.
+- B. NAT: Özel/iç ağ IP adresleri ile genel/dış ağ IP adresleri arasında adres çevirimi yapan mekanizmadır.
+- C. ENP0S8 ve D. ETH: Protokol değil, Linux ağ arayüzlerini/Ethernet kartlarını tanımlayan arayüz adlandırmalarıdır.
+- E. IPv4: 32 bitlik internet protokolü sürümüdür.
+
+Soru 33:
+IPv4 adresleri en fazla kaç bit sayısına izin verir?
+A. 8
+B. 16
+C. 32
+D. 48
+E. 64
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. 32: Noktalarla ayrılmış 4 oktetin her biri 8 bit olduğu için $4 \times 8 = 32$ bit toplam adres uzunluğu verir.
+- A. 8: Tek bir oktetin bit sayısıdır.
+- B. 16: İki oktetin toplam bit sayısıdır.
+- D. 48: Ağ kartlarının donanımsal MAC adreslerinin standart bit uzunluğudur.
+- E. 64: IPv4'ün değil farklı adresleme/sistem yapılarının bit genişliğidir.
+
+Soru 34:
+B sınıfı ip adres aralığı kaç oktettir?
+A. 1-32
+B. 1-125
+C. 1-126
+D. 128-191
+E. 192-223
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. 128-191: B sınıfı IP adreslerinin ilk oktet aralığıdır.
+- B. 1-125 ve C. 1-126: A sınıfı IP aralığına karşılık gelir (127 loopback/localhost için ayrılmıştır).
+- E. 192-223: C sınıfı IP adreslerinin ilk oktet aralığıdır.
+- A. 1-32: Standart IPv4 sınıf tablosundaki ilk oktet sınıf aralığı değildir.
+
+Soru 35:
+C sınıfı ip adres aralığı kaç oktettir?
+A. 1-32
+B. 1-125
+C. 1-126
+D. 128-191
+E. 192-223
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 192-223: C sınıfının ilk oktet aralığıdır.
+- D. 128-191: B sınıfı aralıktır.
+- B. 1-125 ve C. 1-126: A sınıfı ile ilişkilidir.
+- A. 1-32: Klasik sınıf tablosunda bu şekilde tanımlanmaz.
+
+Soru 36:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A. 256
+B. 127
+C. 64
+D. 32
+E. 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı varsayılan maskede 24 ağ biti (1) ve 8 ana makine/host biti (0) bulunur; $2^8 = 256$ toplam IP adresi (0'dan 255'e) üretilir.
+- B. 127, C. 64, D. 32 ve E. 16: Alt ağlara bölünmüş (subnetted) daha dar blok boyutları veya farklı bit sayılarının karşılıklarıdır.
+
+Soru 37:
+Aşağıdaki ip blok başlangıç rakamlarından hangisi localhost olarak da bilinen kullanılan makineye rezerve edilmiştir?
+A. 255
+B. 127
+C. 192
+D. 223
+E. 128
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. 127: Localhost (127.0.0.1 başta olmak üzere 127.x.x.x) bloğunun başlangıç oktetidir.
+- C. 192: C sınıfı IP aralığının başlangıcıdır.
+- D. 223: C sınıfı IP aralığının son değeridir.
+- E. 128: B sınıfı IP aralığının başlangıcıdır.
+- A. 255: Oktetlerde en yüksek 8 bitlik değerdir; yayın (broadcast) veya alt ağ maskesi bileşeni olarak görülür.
+
+Soru 38:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A. 255.255.255.255
+B. 255.255.0.0
+C. 255.0.0.0
+D. 255.0.255.0
+E. 255.255.255.0
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. 255.0.0.0: İlk okteti ağ, son üç okteti cihaz adresi olan A sınıfı (/8) varsayılan maskesidir.
+- B. 255.255.0.0: B sınıfı (/16) varsayılan maskesidir.
+- E. 255.255.255.0: C sınıfı (/24) varsayılan maskesidir.
+- A. 255.255.255.255: Tüm bitlerin 1 olduğu /32 maskesidir.
+- D. 255.0.255.0: Standart ardışık bir alt ağ maskesi değildir.
+
+Soru 39:
+B sınıfı varsayılan alt ağ maskesi aşağıdakilerden hangisidir?
+A. 255.255.255.255
+B. 255.255.0.0
+C. 255.0.0.0
+D. 255.0.255.0
+E. 255.255.255.0
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. 255.255.0.0: B sınıfı (/16) varsayılan alt ağ maskesidir.
+- C. 255.0.0.0: A sınıfı maskesidir.
+- E. 255.255.255.0: C sınıfı maskesidir.
+- A. 255.255.255.255: /32 maskesidir.
+- D. 255.0.255.0: Standart ardışık maske değildir.
+
+Soru 40:
+C sınıfı varsayılan alt ağ maskesi aşağıdakilerden hangisidir?
+A. 255.255.255.255
+B. 255.255.0.0
+C. 255.0.0.0
+D. 255.0.255.0
+E. 255.255.255.0
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 255.255.255.0: C sınıfı (/24) varsayılan alt ağ maskesidir.
+- C. 255.0.0.0: A sınıfı maskesidir.
+- B. 255.255.0.0: B sınıfı maskesidir.
+- A. 255.255.255.255: /32 maskesidir.
+- D. 255.0.255.0: Standart ardışık maske değildir.
+
+Soru 41:
+B sınıfı varsayılan alt ağ maskesinin bit cinsinden değeri aşağıdakilerden hangisidir?
+A. /8
+B. /16
+C. /20
+D. /24
+E. /32
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. /16: B sınıfı varsayılan maskesi 255.255.0.0'dır; ilk iki oktet dolu olduğu için $2 \times 8 = 16$ bit ağ bitine karşılık gelir (/16).
+- A. /8: A sınıfı varsayılan maskesi (255.0.0.0) değeridir.
+- D. /24: C sınıfı varsayılan maskesi (255.255.255.0) değeridir.
+- C. /20 ve E. /32: B sınıfının varsayılan maskesi değildir.
+
+Soru 42:
+C sınıfı varsayılan alt ağ maskesinin bit cinsinden değeri aşağıdakilerden hangisidir?
+A. /8
+B. /16
+C. /20
+D. /24
+E. /32
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. /24: C sınıfı varsayılan alt ağ maskesi 255.255.255.0'dır; ilk üç oktet ağ kısmına ayrıldığı için $3 \times 8 = 24$ bit eder (/24).
+- A. /8: A sınıfı varsayılan maskesidir.
+- B. /16: B sınıfı varsayılan maskesidir.
+- C. /20 ve E. /32: C sınıfının varsayılan maskesi değildir.
+
+Soru 43:
+Sistemin açılışında kullanılan Linux çekirdeğinin konumu aşağıdaki disk bölümlerinin hangisindedir?
+A. /
+B. swap
+C. /home
+D. /boot
+E. /root
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. /boot: Sistem açılırken önyükleyicinin (GRUB vb.) belleğe yüklediği Linux çekirdeği (vmlinuz), initramfs ve açılış yapılandırma dosyalarının bulunduğu dizin/bölümdür.
+- A. /: Ana kök dizindir.
+- B. swap: Fiziksel RAM dolduğunda bellek sayfalarının geçici takaslandığı alandır.
+- C. /home: Standart kullanıcıların kişisel dosya ve ayar dizinlerinin bulunduğu yerdir.
+- E. /root: Sistem yöneticisi (root) kullanıcısının ev dizinidir.
+
+Soru 44:
+Aşağıdaki hangi komut ile Linux işletim sisteminde disk bölümleri ve boyutları gösterilir?
+A. df -h
+B. tmpfs
+C. dev -h
+D. sda2 -s
+E. vg -lv
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. df -h: (Disk Free — human-readable) Dosya sistemlerinin boyut, kullanım ve boş alan bilgilerini KB, MB, GB gibi insanın kolay okuyabileceği birimlerle (-h) listeler.
+- B. tmpfs: Komut değil, geçici/bellek tabanlı bir dosya sistemi türüdür (temporary file system).
+- C. dev -h ve D. sda2 -s: Geçerli standart boyut komutları değildir.
+- E. vg -lv: LVM komut ailelerinde vgs ve lvs kullanılır; vg -lv geçersizdir.
+
+Soru 45:
+Aşağıdaki hangi komut ile Linux işletim sisteminde disk blokları gösterilir?
+A. df -h
+B. lsblk
+C. sda1 -s
+D. dev -h
+E. free -h
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. lsblk: (List Block Devices) Sistemdeki blok aygıtlarını (sabit diskler, SSD/NVMe sürücüler, bölümler ve bağlı disk blokları) hiyerarşik olarak gösterir.
+- A. df -h: Bağlı dosya sistemlerinin disk kullanım/boş alan kapasitesini gösterir.
+- C. sda1 -s ve D. dev -h: Geçerli standart komutlar değildir.
+- E. free -h: Disk bloklarını değil, RAM ve swap bellek kullanımını insan okunur formatta gösterir.
+
+Soru 46:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A. vgextend
+B. pvcreate
+C. resize2fs
+D. vgdisplay
+E. pvextend
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+LVM'de hiyerarşi PV (Fiziksel Hacim) -> VG (Bölüm Grubu / Volume Group) -> LV (Mantıksal Hacim) sırasıyla ilerler.
+- D. vgdisplay: Mevcut Volume Group (bölüm grubu) ayrıntılarını, adını, boyutunu ve boş alanını görüntüler.
+- A. vgextend: Bir fiziksel hacmi (PV) mevcut bir bölüm grubuna (VG) ekleyerek grubu genişletir.
+- B. pvcreate: Bir disk veya bölümü LVM fiziksel hacmi (Physical Volume) olarak başlatır.
+- C. resize2fs: ext2/ext3/ext4 dosya sisteminin boyutunu genişletir veya küçültür.
+- E. pvextend: Fiziksel hacim boyutunu genişletmek/güncellemek için kullanılan LVM komutudur.
+
+Soru 47:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A. vgextend
+B. pvcreate
+C. resize2fs
+D. vgdisplay
+E. pvextend
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. vgdisplay: Mevcut bölüm grubunun (Volume Group) adını ve özelliklerini görüntülemek için kullanılır.
+
+Soru 48:
+Aşağıdaki komutlardan hangisi ile fiziksel hacim yeniden boyutlandırılır?
+A. lvresize
+B. vgresize
+C. pvresize
+D. resize2fs
+E. dfresize
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. pvresize: Fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.
+- A. lvresize: Mantıksal hacmi (LV) yeniden boyutlandırır.
+- B. vgresize ve E. dfresize: Standart komutlar değildir.
+- D. resize2fs: Dosya sistemini (ext4 vb.) boyutlandırır.
+
+Soru 49:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A. resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B. pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C. vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E. pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Hedef mantıksal bölümü (ubuntu-lv) mevcut tüm boş alanı (+100%FREE) kullanarak genişletir.
+- A. resize2fs: Dosya sistemi boyutlandırma aracıdır; -l +100%FREE sözdizimi lvextend'e aittir.
+- B. pvextend ve E. pvcreate: Fiziksel hacim (pv) komutlarıdır.
+- C. vgextend: Bölüm grubuna (vg) fiziksel aygıt eklemek içindir.
+
+Soru 50:
+Aşağıdaki platformlardan hangisinde kişisel bilgisayarda oluşturulan ssh anahtarı kurulum sırasında çağrılarak kurulumu yapılan Linux işletim sistemine ssh anahtarı tanımı yapılabilir?
+A. Gitbook
+B. Google
+C. Github
+D. Gitpad
+E. Youtube
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Github: Hesaba tanımlanan SSH anahtarlarının uzak erişim ve kurulum/otomasyon süreçlerinde çağrılıp kullanabildiği popüler kod depolama ve geliştirme platformudur.
+- A. Gitbook: Dokümantasyon/kitap yayınlama platformudur.
+- B. Google ve E. Youtube: Arama/bulut ekosistemi ve video platformudur.
+- D. Gitpad: Seçenekler arasındaki çeldirici isimdir.
+
+Soru 51:
+Aşağıdaki komutlardan hangisi ile kullanılan bilgisayarda ssh anahtarı oluşturulur?
+A. ssh-generate
+B. ssh-keygen
+C. generate-key
+D. rsa-key
+E. ecdsa-sk
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. ssh-keygen: (SSH Key Generation) SSH kimlik doğrulaması için genel (public) ve özel (private) anahtar çifti oluşturan standart komuttur.
+- A. ssh-generate ve C. generate-key: SSH anahtar üretiminde kullanılan standart komut isimleri değildir.
+- D. rsa-key: Doğrudan anahtar üreten standart bir SSH komutu değildir (RSA şifreleme algoritmasıdır).
+- E. ecdsa-sk: Donanım güvenlik anahtarı (security key) destekli ECDSA anahtar türünü ifade eden bir terimdir.
+
+Soru 52:
+Aşağıdakilerden hangisi oluşturulan ssh anahtarı dosyasının uzantısıdır?
+A. *.pub
+B. *.txt
+C. *.deb
+D. *.sh
+E. *.vim
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. *.pub: Oluşturulan genel (public) SSH anahtarı dosyasının uzantısıdır (özel anahtar uzantısızdır).
+- B. *.txt: Düz metin dosyası uzantısıdır.
+- C. *.deb: Debian/Ubuntu paket kurulum dosyası uzantısıdır.
+- D. *.sh: Kabuk betiği (shell script) uzantısıdır.
+- E. *.vim: Vim editörüyle ilişkili dosya uzantısıdır.
+
+Soru 53:
+Aşağıdaki yazılımlardan hangisi Linux işletim sistemine ssh protokolü ile bağlantı yapmak için kullanılır?
+A. prometheus
+B. postgresql
+C. docker
+D. putty
+E. microk8s
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. putty: Özellikle Windows'ta ve çapraz platformda SSH (ve Telnet/Serial) üzerinden uzak Linux/Unix sunuculara bağlanmak için yaygın kullanılan istemci yazılımdır.
+- A. prometheus: Sistem ve uygulama metriklerini toplayan bir izleme (monitoring) sistemidir.
+- B. postgresql: İlişkisel bir veritabanı yönetim sistemidir (RDBMS).
+- C. docker: Uygulamaları izole konteynerler içinde paketleyip çalıştırmaya yarayan konteynerleştirme platformudur.
+- E. microk8s: Hafif bir Kubernetes dağıtımı/orkestrasyon ortamıdır.
+
+Soru 54:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardan biridir
+A) Ubuntu
+B) VLC
+C) Shell
+D) KVM
+E) TCP
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. KVM: (Kernel-based Virtual Machine) Linux çekirdeğini bir sanallaştırma altyapısına (hypervisor) dönüştüren donanım destekli sanallaştırma modülü/teknolojisidir.
+- A. Ubuntu: Sanallaştırma yazılımı değil, bir Linux işletim sistemidir.
+- B. VLC: Çoklu ortam (medya oynatıcı) yazılımdır.
+- C. Shell: Komutları yorumlayan kabuk arayüzüdür.
+- E. TCP: (Transmission Control Protocol) Ağda güvenilir veri iletimi sağlayan taşıma katmanı protokolüdür.
+
+Soru 55:
+Aşağıdaki ağ yapılandırma seçeneklerinden hangisi ile sanal makineler ana makine ve birbirleri ile iletişim kurabilir?
+A. NAT
+B. Yalnızca Ana Makine Ağı
+C. Putty
+D. DHCP
+E. SSH
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. Yalnızca Ana Makine Ağı: (Host-only Network) Sanal makineler ile ana bilgisayar arasında özel bir sanal ağ oluşturur; bu ağdaki sanal makineler birbirleriyle ve ana makineyle doğrudan iletişim kurabilir.
+- A. NAT: Sanal makinenin ana makine IP'si üzerinden dış ağa/internete çıkmasına odaklanan adres çevirimi modudur.
+- C. Putty: Ağ modu değil, uzak bağlantı istemci programıdır.
+- D. DHCP: Otomatik IP dağıtım protokolüdür.
+- E. SSH: Uzak güvenli oturum/komut protokolüdür.
+
+Soru 56:
+Aşağıdaki dosya uzantılarından hangisi VirtualBox yazılımında sanal makine disk dosyası uzantısıdır?
+A. *.ova
+B. *.iso
+C. *.dmg
+D. *.exe
+E. *.vdi
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. *.vdi: (VirtualBox Disk Image) VirtualBox'ın doğal sanal sabit disk dosyası uzantısıdır.
+- A. *.ova: (Open Virtualization Appliance) Sanal makinenin disk, ayar ve meta verilerinin birlikte paketlendiği açık sanallaştırma arşivi uzantısıdır.
+- B. *.iso: İşletim sistemi kurulumu için kullanılan optik disk/kalıp dosyası uzantısıdır.
+- C. *.dmg: Genellikle macOS disk imajı/kurulum dosyası uzantısıdır.
+- D. *.exe: Windows çalıştırılabilir program/kurulum dosyası uzantısıdır.
+
+Soru 57:
+Aşağıdaki komutlardan hangisi ile sda disk alanı bölümlendirilir?
+A. cfdisk /dev/sda
+B. format /dev/sda
+C. lsblk /dev/sda
+D. df /dev/sda
+E. vg /dev/sda
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. cfdisk /dev/sda: /dev/sda diski üzerinde metin tabanlı/etkileşimli arayüzle disk bölümlendirme (partitioning) yapmaya yarayan komuttur.
+- B. format /dev/sda: Standart bir Linux disk bölümleme komutu değildir.
+- C. lsblk /dev/sda: Yalnızca /dev/sda blok aygıtını ve bölümlerini listeler.
+- D. df /dev/sda: Bağlı dosya sistemlerinin disk kullanım/alan bilgisini gösterir.
+- E. vg /dev/sda: Geçerli bir LVM bölüm grubu komutu değildir.
+
+Soru 58:
+Disk bölümlendirmenin etkin olabilmesi için işletim sisteminin yeniden başlatılması istenmiyorsa hangi komut çalıştırılmalıdır?
+A. shutdown -r now
+B. partprobe /dev/sda
+C. shutdown -h now
+D. lsblk
+E. pvcreate /dev/sda
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. partprobe /dev/sda: Çekirdeğe /dev/sda üzerindeki bölüm tablosu değişikliklerini yeniden okutur; sistemi yeniden başlatmaya gerek kalmadan yeni bölümlerin görünmesini sağlar.
+- A. shutdown -r now: Sistemi hemen yeniden başlatır (reboot).
+- C. shutdown -h now: Sistemi hemen kapatır/durdurur (halt).
+- D. lsblk: Blok aygıtlarını ve bölümleri yalnızca listeler.
+- E. pvcreate /dev/sda: LVM fiziksel hacmi (Physical Volume) oluşturur.
+
+Soru 59:
+Aşağıdaki komutlardan hangisi ile sda4 adında bir fiziksel bölüm oluşturulur?
+A. vgcreate /dev/sda4
+B. vgextend /dev/sda4
+C. pvcreate /dev/sda4
+D. pvdisplay /dev/sda4
+E. vgdisplay /dev/sda4
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. pvcreate /dev/sda4: /dev/sda4 bölümünü LVM fiziksel hacmi (PV) olarak başlatır/oluşturur.
+- A. vgcreate /dev/sda4: Yeni bir bölüm grubu (Volume Group - VG) oluşturur.
+- B. vgextend /dev/sda4: Mevcut bir bölüm grubuna (VG) fiziksel hacim ekleyerek grubu genişletir.
+- D. pvdisplay /dev/sda4: Mevcut fiziksel hacmin (PV) bilgilerini görüntüler.
+- E. vgdisplay /dev/sda4: Bölüm grubu (VG) bilgilerini görüntülemek içindir.
+
+Soru 60:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm disk yolu öğrenilebilir?
+A. vgextend
+B. resize2fs
+C. lvextend
+D. lvdisplay
+E. pvextend
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. lvdisplay: Mantıksal bölümlerin (LV) adını, boyutunu, durumunu ve /dev/... biçimindeki LV Path (disk yolu) bilgisini gösterir.
+- A. vgextend: Bölüm grubuna (VG) fiziksel birim ekleyerek grubu genişletir.
+- B. resize2fs: ext2/ext3/ext4 dosya sisteminin boyutunu ayarlar.
+- C. lvextend: Mantıksal bölümün (LV) boyutunu büyütür.
+- E. pvextend: Fiziksel hacim (PV) boyutunu genişletir.
+
+Soru 61:
+Aşağıdakilerden hangisi Linux işletim sisteminde sistemin kapatılmasında shutdown komutu ile birlikte kullanılması gereken parametredir?
+A. -r
+B. -a
+C. -h
+D. -s
+E. -t
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. -h: (halt) Sistemi kapatma/durdurma amacıyla kullanılan parametredir (örneğin shutdown -h now).
+- A. -r: (reboot) Sistemi kapatıp yeniden başlatmak için kullanılır (örneğin shutdown -r now).
+- B. -a, D. -s ve E. -t: Bu sorudaki kapatma parametresi karşılığı değildir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 1: DENEME SINAVI 1 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardan biridir?
+A) TCP
+B) Ubuntu
+C) VLC
+D) Shell
+E) KVM
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. KVM: (Kernel-based Virtual Machine) Linux çekirdeğini bir sanallaştırma altyapısına dönüştüren sanallaştırma teknolojisi/yazılımıdır.
+- A. TCP: Taşıma katmanı ağ protokolüdür.
+- B. Ubuntu: Linux işletim sistemidir.
+- C. VLC: Medya oynatıcı yazılımdır.
+- D. Shell: Komut satırı kabuğudur.
+
+Soru 2:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.0.0
+B) 255.255.252.0
+C) 255.252.0.0
+D) 255.255.255.0
+E) 255.0.0.0
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir.
+- A. 255.255.0.0: B sınıfı (/16) varsayılan maskesidir.
+- D. 255.255.255.0: C sınıfı (/24) varsayılan maskesidir.
+- B ve C: Alt ağlara bölme (subnetting) senaryolarında görülen maskelerdir.
+
+Soru 3:
+Aşağıdakilerden hangisi en çok bilinen Debian tabanlı Linux dağıtımlarından biridir?
+A) Rocky
+B) Fedora
+C) OpenSuse
+D) Arch
+E) Ubuntu
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Ubuntu: Debian tabanlı, .deb paket yapısını ve apt araçlarını kullanan en yaygın bilinen dağıtımlardan biridir.
+- A. Rocky ve B. Fedora: RPM / Red Hat tabanlı dağıtımlardır.
+- C. OpenSuse: .rpm tabanlı, zypper kullanan dağıtımdır.
+- D. Arch: Kendi bağımsız kök yapısına sahip, pacman kullanan dağıtımdır.
+
+Soru 4:
+Disk ekleme yöntemi ile disk boyutu artırılırken "cfdisk /dev/sdb" komutu sonrasında komut satırı arayüzünde aşağıdakilerden hangisi seçilmelidir?
+A) gpt
+B) dos
+C) sgi
+D) sun
+E) sdb
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. gpt: (GUID Partition Table) Modern disklerde ve büyük disk bölümlendirmelerinde yaygın kullanılan bölüm tablosu standardıdır.
+- B. dos: (MBR) Eski Master Boot Record bölüm tablosu biçimidir.
+- C. sgi ve D. sun: Farklı/eski Unix donanım mimarilerine ait bölüm tablosu etiketleridir.
+- E. sdb: Hedef diskin aygıt adıdır.
+
+Soru 5:
+Aşağıdaki komutlardan hangisi ile fiziksel hacim yeniden boyutlandırılır?
+A) pvresize
+B) vgresize
+C) lsblk
+D) vg -lv
+E) lvresize
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. pvresize: Fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.
+- E. lvresize: Mantıksal hacmin (LV) boyutunu değiştirir.
+- B. vgresize ve D. vg -lv: Standart/geçerli LVM komutları değildir.
+- C. lsblk: Blok aygıtlarını ve bölümleri listeler.
+
+Soru 6:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.252.0
+B) 255.255.0.0
+C) 255.252.0.0
+D) 255.0.0.0
+E) 255.255.255.0
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir (255.255.0.0 B sınıfı, 255.255.255.0 C sınıfı varsayılan maskesidir).
+
+Soru 7:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo pacman install virtualbox
+B) sudo dnf install virtualbox
+C) sudo dpkg install virtualbox
+D) sudo zypper install virtualbox
+E) sudo apt install virtualbox
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. sudo apt install virtualbox: Ubuntu'da apt paket yöneticisiyle virtualbox paketini kurar.
+- A. sudo pacman ...: Arch Linux paket yöneticisidir.
+- B. sudo dnf ...: Fedora/RHEL/Rocky paket yöneticisidir.
+- C. sudo dpkg install ...: Yerel .deb dosyalarıyla çalışan dpkg için bu sözdizimi geçerli değildir.
+- D. sudo zypper ...: OpenSuse paket yöneticisidir.
+
+Soru 8:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Debian
+B) Pardus
+C) Centos
+D) Gentoo
+E) Ubuntu
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Gentoo: Paketleri kaynak koddan derleme (Portage) yaklaşımıyla yöneten ve emerge komutunu kullanan Linux dağıtımıdır.
+- A. Debian, B. Pardus ve E. Ubuntu: Debian tabanlı dağıtımlardır; apt / dpkg kullanırlar.
+- C. Centos: Red Hat / RPM tabanlı dağıtımdır; yum / dnf kullanır.
+
+Soru 9:
+Linux'ta kişisel dosyalar ve ayarların tutulduğu kullanıcı dizini aşağıdakilerden hangisidir?
+A) /home
+B) swap
+C) /
+D) /boot
+E) /root
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. /home: Normal kullanıcıların kişisel dizinlerinin (/home/kullanici) ve kullanıcı ayarlarının tutulduğu dizindir.
+- B. swap: Bellek takas alanıdır.
+- C. /: En üst kök dizindir.
+- D. /boot: Çekirdek ve önyükleyici dosyalarının bulunduğu dizindir.
+- E. /root: root (sistem yöneticisi) kullanıcısının ev dizinidir.
+
+Soru 10:
+OpenSUSE'deki paket yöneticisi aşağıdakilerden hangisidir?
+A) apt
+B) dpkg
+C) zypper
+D) dnf
+E) rpm
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. zypper: OpenSUSE'de paket kurma, güncelleme ve kaldırma işlemlerinde kullanılan komut satırı paket yöneticisidir.
+- A. apt ve B. dpkg: Debian tabanlı sistemlere aittir.
+- D. dnf ve E. rpm: Red Hat / RPM ekosistemine aittir.
+
+Soru 11:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı maskede (255.255.255.0 / /24) son oktetteki 8 bit ile $2^8 = 256$ farklı IP adresi (0-255) bulunur. Diğer sayılar alt ağlara bölme (subnetting) blok boyutlarıdır.
+
+Soru 12:
+Aşağıdakilerden hangisi Debian tabanlı Linux dağıtımlarından biridir?
+A) Arch
+B) OpenSuse
+C) Kali
+D) Rocky
+E) Fedora
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali: Debian tabanlı, güvenlik ve sızma testi odaklı bir Linux dağıtımıdır.
+- A. Arch: Bağımsız kök yapısına sahip, pacman kullanan dağıtımdır.
+- B. OpenSuse: .rpm tabanlı, zypper kullanan dağıtımdır.
+- D. Rocky ve E. Fedora: Red Hat / RPM tabanlı dağıtımlardır.
+
+Soru 13:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) blkid
+B) umount
+C) loop
+D) mount
+E) lsblk
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. umount: Bağlı (mounted) bir dosya sisteminin/USB aygıtının bağlantı noktasını kaldırır.
+- A. blkid: Blok aygıtlarının UUID ve dosya sistemi bilgisini gösterir.
+- C. loop: Döngü aygıtı kavramıdır.
+- D. mount: Disk/USB/ISO dosya sistemini bir dizine bağlar.
+- E. lsblk: Blok aygıtlarını ve bölümlerini listeler.
+
+Soru 14:
+Aşağıdakilerden hangisi Linux işletim sistemi kurulurken ip adresi bilgilerinin manuel verilmek istenmesi durumunda alt ağ maskesine karşılık gelmektedir?
+A) Address
+B) Subnet
+C) Gateway
+D) Name server
+E) Domain
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. Subnet: Alt ağ maskesine karşılık gelir.
+- A. Address: Cihazın IP adresidir.
+- C. Gateway: Varsayılan ağ geçididir.
+- D. Name server: DNS sunucu adresidir.
+- E. Domain: Etki alanı/alan adıdır.
+
+Soru 15:
+Aşağıdaki dağıtımlardan hangisinde apt paket yönetim sistemi kullanılabilir?
+A) Fedora
+B) Centos
+C) Ubuntu
+D) Rocky
+E) Gentoo
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Ubuntu: Debian tabanlı olduğu için apt paket yönetim sistemini kullanır.
+- A. Fedora, B. Centos ve D. Rocky: RPM / Red Hat tabanlıdır (dnf / yum).
+- E. Gentoo: emerge / Portage kullanır.
+
+Soru 16:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?
+A) MacOS
+B) Ubuntu
+C) NPM
+D) VLC
+E) Vmware
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Vmware: Sanal makineler oluşturup üzerinde farklı işletim sistemleri çalıştırmaya yarayan popüler sanallaştırma yazılım ailesidir.
+- A. MacOS ve B. Ubuntu: Birer işletim sistemidir.
+- C. NPM: (Node Package Manager) JavaScript/Node.js paket yöneticisidir.
+- D. VLC: Medya oynatıcıdır.
+
+Soru 17:
+Aşağıdaki komutlardan hangisi ile Linux işletim sisteminde çalışan bir makine yeniden başlatılır?
+A) reboot
+B) shutdown
+C) loop
+D) restart
+E) snapd
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. reboot: Çalışan Linux sistemini yeniden başlatmak için kullanılan temel komuttur.
+- B. shutdown: Sistemi kapatmak (veya uygun parametrelerle yeniden başlatmak/zamanlamak) için kullanılır.
+- C. loop: Döngü aygıtı kavramıdır.
+- D. restart: Servis yönetiminde (systemctl restart servis_adi) sık görülür; tek başına makineyi yeniden başlatan standart komut reboot'tur.
+- E. snapd: Snap paket arka plan servisidir (daemon).
+
+Soru 18:
+Aşağıdakilerden hangisi Suse tabanlı sistemlerde kullanılan paket yöneticisidir?
+A) rpm
+B) apt
+C) dpkg
+D) pacman
+E) emerge
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. rpm: SUSE/RPM ekosistemindeki paket formatı ve aracıdır (üst düzey komut satırı yöneticisi zypper'dır).
+- B. apt ve C. dpkg: Debian tabanlı sistemlere aittir.
+- D. pacman: Arch Linux paket yöneticisidir.
+- E. emerge: Gentoo paket yöneticisidir.
+
+Soru 19:
+Kullanıcı bilgisayarında ssh anahtarı üretildikten sonra aşağıdaki dosyalardan hangisinin içine kaydedilir?
+A) id_ed25519.crt
+B) id_ed25519.txt
+C) id_ed25519.pub
+D) id_ed25519.key
+E) id_ed25519.img
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. id_ed25519.pub: ssh-keygen ile ed25519 anahtar çifti üretildiğinde genel anahtarın (public key) kaydedildiği dosyadır (özel anahtar id_ed25519 dosyasında tutulur). Diğer uzantılar bu soru özelinde SSH genel anahtar dosyası adı değildir.
+
+Soru 20:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) dnf
+B) zypper
+C) dpkg
+D) pacman
+E) yast2
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. dpkg: Debian tabanlı sistemlerde (Pardus dahil) .deb paketlerini yöneten temel paket aracıdır.
+- A. dnf: Red Hat / Fedora / Rocky paket yöneticisidir.
+- B. zypper ve E. yast2: OpenSUSE / SUSE araçlarıdır.
+- D. pacman: Arch Linux paket yöneticisidir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 2: DENEME SINAVI 2 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdaki komutlardan hangisi ile Debian tabanlı sistemlerde yüklü yazılım paketleri paket.txt dosyasına yazdırılır?
+A) yum install package-list > paket.txt
+B) pacman list packages > paket.txt
+C) rpm install package-list > paket.txt
+D) dnf list --installed > paket.txt
+E) apt list --installed > paket.txt
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. apt list --installed > paket.txt: Yüklü paketleri listeler ve çıktıyı > ile paket.txt dosyasına yazar.
+- A. yum install ... ve C. rpm install ...: Paket listelemek için değil paket kurmak için kullanılan ve RPM ailesine ait komutlardır.
+- B. pacman list packages > paket.txt: Arch Linux paket yöneticisi pacman'a ait olmayan/hatalı sözdizimidir.
+- D. dnf list --installed > paket.txt: RPM/Fedora/Rocky ailesine ait dnf komutudur.
+
+Soru 2:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Gentoo
+B) Debian
+C) Pardus
+D) Centos
+E) Ubuntu
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Gentoo: Paketleri kaynak koddan derleme (Portage) mantığıyla yöneten ve emerge komutunu kullanan Linux dağıtımıdır.
+- B, C, E: Debian tabanlıdır; apt / dpkg kullanırlar.
+- D. Centos: Red Hat / RPM tabanlıdır; yum / dnf kullanır.
+
+Soru 3:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) dnf
+B) zypper
+C) yast2
+D) dpkg
+E) pacman
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. dpkg: Debian tabanlı Pardus'ta .deb paketlerini yöneten temel paket aracıdır.
+- A. dnf: Red Hat / Fedora / Rocky paket yöneticisidir.
+- B. zypper ve C. yast2: OpenSUSE / SUSE araçlarıdır.
+- E. pacman: Arch Linux paket yöneticisidir.
+
+Soru 4:
+VirtualBox yazılımında Sistem menü öğesi altındaki hangi sekmede sanal makinenin Ram (Bellek) miktarı belirlenir?
+A) Ana makine diski
+B) Hızlandırma
+C) İşlemci
+D) Anakart
+E) Sanal makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Anakart: (Motherboard) Sanal makinenin Ana Bellek (RAM) miktarının, önyükleme sırasının ve yonga seti türünün ayarlandığı sekmedir.
+- C. İşlemci: (Processor) Sanal CPU çekirdek sayısının belirlendiği sekmedir.
+- B. Hızlandırma: (Acceleration) Donanımsal sanallaştırma (VT-x/AMD-V) ayarlarının bulunduğu sekmedir.
+- A ve E: Bellek sekmesi adları değildir.
+
+Soru 5:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.252.0
+B) 255.255.0.0
+C) 255.252.0.0
+D) 255.0.0.0
+E) 255.255.255.0
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir.
+- B. 255.255.0.0: B sınıfı (/16) varsayılan maskesidir.
+- E. 255.255.255.0: C sınıfı (/24) varsayılan maskesidir.
+- A ve C: Alt ağlara bölme (subnetting) maskeleridir.
+
+Soru 6:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) dnf
+D) Shell
+E) Gnome
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Shell: Girilen komutları yorumlayan ve çekirdek (kernel) aracılığıyla donanıma/sisteme ileten komut satırı kabuğudur.
+- A. dpkg: Debian .deb paket aracıdır.
+- C. dnf: RPM tabanlı sistemlerin paket yöneticisidir.
+- B. KDE ve E. Gnome: Grafik masaüstü ortamlarıdır.
+
+Soru 7:
+Aşağıdaki dağıtımlardan hangisinde apt paket yönetim sistemi kullanılabilir?
+A) Fedora
+B) Centos
+C) Ubuntu
+D) Rocky
+E) Gentoo
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Ubuntu: Debian tabanlı olduğu için apt paket yönetim sistemini kullanır.
+- A, B, D: RPM / Red Hat tabanlı dağıtımlardır.
+- E. Gentoo: emerge / Portage kullanır.
+
+Soru 8:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvcreate
+B) vgdisplay
+C) pvextend
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. vgdisplay: Mevcut bölüm gruplarının (VG) adını, boyutunu ve ayrıntılarını görüntüler.
+- A. pvcreate: Fiziksel hacim (PV) oluşturur.
+- C. pvextend: Fiziksel hacim boyutunu genişletir.
+- D. resize2fs: ext2/ext3/ext4 dosya sistemini boyutlandırır.
+- E. vgenxtend: Yazım hatalı bir ifadedir (doğru komut vgextend'dir).
+
+Soru 9:
+Aşağıdakilerden hangisi Debian tabanlı Linux dağıtımlarından biridir?
+A) Arch
+B) OpenSuse
+C) Kali
+D) Rocky
+E) Fedora
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali: Debian tabanlı bir Linux dağıtımıdır.
+- A. Arch: Bağımsız kök yapısına sahip, pacman kullanan dağıtımdır.
+- B. OpenSuse: .rpm tabanlı, zypper kullanan dağıtımdır.
+- D. Rocky ve E. Fedora: Red Hat / RPM tabanlı dağıtımlardır.
+
+Soru 10:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı maskede (255.255.255.0 / /24) son 8 bit ile $2^8 = 256$ farklı IP adresi (0-255) bulunur.
+
+Soru 11:
+Aşağıdakilerden hangisi Suse tabanlı sistemlerde kullanılan paket yöneticisidir?
+A) rpm
+B) apt
+C) dpkg
+D) pacman
+E) emerge
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. rpm: SUSE/OpenSUSE ekosisteminin dayandığı RPM paket formatı/aracıdır.
+- B. apt ve C. dpkg: Debian tabanlı sistemlere aittir.
+- D. pacman: Arch Linux paket yöneticisidir.
+- E. emerge: Gentoo paket yöneticisidir.
+
+Soru 12:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?
+A) TCP
+B) Ubuntu
+C) VLC
+D) Shell
+E) KVM
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. KVM: Linux çekirdeğini sanallaştırma altyapısına dönüştüren sanallaştırma teknolojisidir.
+- A. TCP: Taşıma katmanı ağ protokolüdür.
+- B. Ubuntu: Linux işletim sistemidir.
+- C. VLC: Medya oynatıcıdır.
+- D. Shell: Komut kabuğudur.
+
+Soru 13:
+Linux'ta kişisel dosyalar ve ayarların tutulduğu kullanıcı dizini aşağıdakilerden hangisidir?
+A) /home
+B) swap
+C) /
+D) /boot
+E) /root
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. /home: Standart kullanıcıların kişisel dosyalarının ve kullanıcı ayarlarının tutulduğu dizindir.
+- B. swap: Bellek takas alanıdır.
+- C. /: Kök dizindir.
+- D. /boot: Çekirdek ve önyükleyici dosyalarının bulunduğu dizindir.
+- E. /root: root kullanıcısının ev dizinidir.
+
+Soru 14:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) umount
+B) lsblk
+C) mount
+D) blkid
+E) loop
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+- B. lsblk: Blok aygıtlarını ve bölümlerini listeler.
+- C. mount: Dosya sistemini/USB aygıtını bir dizine bağlar.
+- D. blkid: Blok aygıtlarının UUID ve dosya sistemi bilgisini gösterir.
+- E. loop: Döngü aygıtı kavramıdır.
+
+Soru 15:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) pacman
+B) dpkg
+C) dnf
+D) yast2
+E) zypper
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. dpkg: Debian tabanlı Pardus'ta .deb paketlerini yöneten temel paket aracıdır.
+- A. pacman: Arch Linux, C. dnf: Red Hat/Fedora/Rocky, D. yast2 ve E. zypper: SUSE/OpenSUSE araçlarıdır.
+
+Soru 16:
+Aşağıdakilerden hangisi ssh istemci yazılımlarından biridir?
+A) Microk8s
+B) Postgresql
+C) Prometheus
+D) MobaXterm
+E) Docker
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. MobaXterm: SSH, SFTP, RDP ve uzak terminal oturumlarını destekleyen yaygın bir uzak bağlantı/istemci yazılımıdır.
+- A. Microk8s: Hafif Kubernetes dağıtımıdır.
+- B. Postgresql: İlişkisel veritabanı yönetim sistemidir.
+- C. Prometheus: Sistem izleme (monitoring) sistemidir.
+- E. Docker: Konteynerleştirme platformudur.
+
+Soru 17:
+OpenSUSE'deki paket yöneticisi aşağıdakilerden hangisidir?
+A) apt
+B) dpkg
+C) zypper
+D) dnf
+E) rpm
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. zypper: OpenSUSE'de paket işlemlerini yöneten komut satırı paket yöneticisidir.
+- A. apt ve B. dpkg: Debian tabanlı sistemlere aittir.
+- D. dnf ve E. rpm: Red Hat / RPM ekosistemine aittir.
+
+Soru 18:
+352 adet IP ihtiyacı olan bir birimde aşağıdaki ağ yapılandırma sınıflarından hangisi kullanılmalıdır?
+A) A
+B) B
+C) C
+D) D
+E) E
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. B: Standart bir C sınıfı ağda toplam 256 IP adresi (pratikte 254 kullanılabilir host IP'si) bulunur; 352 adet IP ihtiyacı tek bir C sınıfı bloğu aştığı için daha büyük adres bloğu sunan B sınıfı ağ yapısı kullanılmalıdır (D multicast, E deneysel bloktur).
+
+Soru 19:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.252.0.0
+B) 255.0.0.0
+C) 255.255.0.0
+D) 255.255.255.0
+E) 255.255.252.0
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir (255.255.0.0 B sınıfı, 255.255.255.0 C sınıfı varsayılan maskesidir).
+
+Soru 20:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?
+A) MacOS
+B) Ubuntu
+C) NPM
+D) VLC
+E) Vmware
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Vmware: Sanallaştırma yoluyla sanal makineler çalıştırmaya yarayan sanallaştırma yazılım ailesidir.
+- A. MacOS ve B. Ubuntu: İşletim sistemleridir.
+- C. NPM: JavaScript/Node.js paket yöneticisidir.
+- D. VLC: Medya oynatıcıdır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 3: DENEME SINAVI 3 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) Shell
+D) Gnome
+E) dnf
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Shell: Komut satırı arayüzü ve yorumlayıcısıdır.
+- A. dpkg: Debian .deb paket aracıdır.
+- B. KDE ve D. Gnome: Grafik masaüstü ortamlarıdır.
+- E. dnf: RPM tabanlı paket yöneticisidir.
+
+Soru 2:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A) resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B) pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C) vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D) lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E) pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Hedef mantıksal bölümü (ubuntu-lv) mevcut tüm boş alanı (+100%FREE) kullanarak genişletir.
+- A. resize2fs: Dosya sistemini boyutlandıran araçtır; -l +100%FREE parametresi lvextend komutuna aittir.
+- B, C, E: Fiziksel hacim ve bölüm grubu komutlarıdır.
+
+Soru 3:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvextend
+B) pvcreate
+C) vgdisplay
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. vgdisplay: Mevcut bölüm gruplarının (VG) adını, boyutunu ve ayrıntılarını görüntüler.
+- A. pvextend ve B. pvcreate: Fiziksel hacim komutlarıdır.
+- D. resize2fs: Dosya sistemini boyutlandırır.
+- E. vgenxtend: Yazım hatalı bir ifadedir.
+
+Soru 4:
+Aşağıdaki komutlardan hangisi ile sda3 fiziksel alanı yeniden boyutlandırılır?
+A) vgresize /dev/sda3
+B) lvresize -l +100%FREE /dev/sda3
+C) resize2fs /dev/sda3
+D) pvresize /dev/sda3
+E) lsblk /dev/sda3
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. pvresize /dev/sda3: /dev/sda3 üzerindeki fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.
+- A. vgresize: Standart bir LVM komutu değildir.
+- B. lvresize ...: Mantıksal hacmi (LV) yeniden boyutlandırır.
+- C. resize2fs /dev/sda3: Dosya sistemini boyutlandırır.
+- E. lsblk /dev/sda3: Blok aygıtı ve bölümlerini yalnızca listeler.
+
+Soru 5:
+Aşağıdakilerin hangisinde sanal makine, üzerinde kurulduğu ana makine ile aynı bloktan farklı bir IP adresine sahip olur?
+A) lo
+B) NAT
+C) Host
+D) Loopback
+E) Köprü Modu
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Köprü Modu: (Bridged) Sanal makineyi fiziksel ağa ana makineyle aynı ağ katmanında bağımsız bir istemci gibi köprüler; böylece ana makine ile aynı IP bloğundan kendi ayrı IP adresini alır.
+- B. NAT: Sanal makine kendi iç IP'sini kullanır ve dış ağa çıkarken ana makinenin IP adresi üzerinden adres çevirimi yapılır.
+- C. Host: Sanal makine ile ana makine arasında özel bir sanal ağ kurar.
+- A. lo ve D. Loopback: Yerel geri dönüş (127.0.0.1) arayüzü ve kavramıdır.
+
+Soru 6:
+Disk ekleme yöntemi ile disk boyutu artırılırken "cfdisk /dev/sdb" komutu sonrasında komut satırı arayüzünde aşağıdakilerden hangisi seçilmelidir?
+A) gpt
+B) dos
+C) sgi
+D) sun
+E) sdb
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. gpt: (GUID Partition Table) Modern disklerde yaygın kullanılan bölüm tablosu standardıdır (dos eski MBR, sgi/sun eski Unix etiketleri, sdb disk adıdır).
+
+Soru 7:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı maskede (255.255.255.0 / /24) son 8 bit ile $2^8 = 256$ toplam IP adresi vardır.
+
+Soru 8:
+352 adet IP ihtiyacı olan bir birimde aşağıdaki ağ yapılandırma sınıflarından hangisi kullanılmalıdır?
+A) A
+B) B
+C) C
+D) D
+E) E
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. B: Tek bir C sınıfı ağ 256 toplam (254 kullanılabilir) IP sunduğundan 352 IP ihtiyacı için B sınıfı ağ yapısı kullanılmalıdır.
+
+Soru 9:
+Aşağıdakilerden hangisi ile kullanılan ana makineden kurulumu yapılan Linux işletim sistemine parola girmeden bağlantı sağlanır?
+A) TCP
+B) Putty
+C) FTP
+D) DHCP
+E) SSH anahtarı
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. SSH anahtarı: Genel/özel anahtar çifti (public/private key) doğrulaması ile parola girmeden güvenli SSH oturumu açılmasını sağlar.
+- A. TCP: Taşıma katmanı protokolü, B. Putty: SSH istemci yazılımı, C. FTP: Dosya aktarım protokolü, D. DHCP: Otomatik IP dağıtım protokolüdür.
+
+Soru 10:
+Aşağıdaki komutlardan hangisi ile sda3 fiziksel alanı yeniden boyutlandırılır?
+A) lvresize -l +100%FREE /dev/sda3
+B) lsblk /dev/sda3
+C) resize2fs /dev/sda3
+D) pvresize /dev/sda3
+E) vgresize /dev/sda3
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. pvresize /dev/sda3: Fiziksel hacim (pv) boyutunu güncellemek için kullanılır.
+
+Soru 11:
+Aşağıdakilerden hangisi ssh istemci yazılımlarından biridir?
+A) Microk8s
+B) Postgresql
+C) Prometheus
+D) MobaXterm
+E) Docker
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. MobaXterm: SSH ve uzak terminal oturumlarını destekleyen uzak bağlantı/istemci yazılımıdır.
+- A. Microk8s: Kubernetes dağıtımı, B. Postgresql: Veritabanı, C. Prometheus: Sistem izleme aracı, E. Docker: Konteyner platformudur.
+
+Soru 12:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.0.0
+B) 255.255.252.0
+C) 255.252.0.0
+D) 255.255.255.0
+E) 255.0.0.0
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir.
+
+Soru 13:
+Yetersiz bellek kalması durumunda, ana makine ihtiyacı olan belleği sabit diskteki hangi alandan alır?
+A) root
+B) swap
+C) lsblk
+D) home
+E) boot
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. swap: Fiziksel RAM dolduğunda bellek sayfalarının geçici olarak tutulduğu sabit diskteki takas alanıdır.
+- A. root: Yönetici ev dizini, C. lsblk: Blok listeleme komutu, D. home: Kullanıcı dizini, E. boot: Çekirdek/önyükleyici dizinidir.
+
+Soru 14:
+Aşağıdakilerden hangisi Debian tabanlı Linux dağıtımlarından biridir?
+A) Arch
+B) OpenSuse
+C) Kali
+D) Rocky
+E) Fedora
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali: Debian tabanlı bir Linux dağıtımıdır.
+
+Soru 15:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) dnf
+D) Shell
+E) Gnome
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Shell: Komut satırı kabuğudur (dpkg paket aracı, dnf paket yöneticisi, KDE ve Gnome grafik masaüstü ortamlarıdır).
+
+Soru 16:
+Aşağıdakilerden hangisi Linux işletim sistemi kurulurken ip adresi bilgilerinin manuel verilmek istenmesi durumunda alt ağ maskesine karşılık gelmektedir?
+A) Address
+B) Subnet
+C) Gateway
+D) Name server
+E) Domain
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. Subnet: Alt ağ maskesine karşılık gelir (Address IP adresi, Gateway ağ geçidi, Name server DNS sunucusu, Domain alan adıdır).
+
+Soru 17:
+OpenSUSE'deki paket yöneticisi aşağıdakilerden hangisidir?
+A) apt
+B) dpkg
+C) zypper
+D) dnf
+E) rpm
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. zypper: OpenSUSE komut satırı paket yöneticisidir.
+
+Soru 18:
+Windows 10 işletim sisteminde SSH anahtarı oluşturmak için yüklenmesi gereken paket aşağıdakilerden hangisidir?
+A) ssh-keygen
+B) OpenSSH istemcisi
+C) OpenSSH sunucusu
+D) GPG anahtarları
+E) powershell
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSSH istemcisi: (OpenSSH Client) Windows 10'da SSH bağlantıları ve ssh-keygen ile anahtar üretimi için kurulan istemci bileşenidir.
+
+Soru 19:
+VirtualBox yazılımında sistem menü öğesi altındaki hangi sekmede sanal makine tarafından kullanılması planlanan CPU miktarı ayarlanır?
+A) Hızlandırma
+B) Sanal makine diski
+C) İşlemci
+D) Anakart
+E) Ana makine diski
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. İşlemci: (Processor) Sanal makineye atanacak sanal CPU çekirdek sayısının ayarlandığı sekmedir (Anakart sekmesinde RAM ayarlanır).
+
+Soru 20:
+Aşağıdaki komutlardan hangisi ile Debian tabanlı sistemlerde yüklü yazılım paketleri paket.txt dosyasına yazdırılır?
+A) yum install package-list > paket.txt
+B) pacman list packages > paket.txt
+C) rpm install package-list > paket.txt
+D) dnf list --installed > paket.txt
+E) apt list --installed > paket.txt
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. apt list --installed > paket.txt: Debian/Ubuntu sistemlerde yüklü paketleri listeler ve çıktıyı > ile paket.txt dosyasına yönlendirir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 4: DENEME SINAVI 4 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardan biridir?
+A) TCP
+B) Ubuntu
+C) VLC
+D) Shell
+E) KVM
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. KVM: Linux çekirdeğini sanallaştırma altyapısına dönüştüren sanallaştırma yazılımıdır/modülüdür.
+- A. TCP: Taşıma katmanı protokolü, B. Ubuntu: İşletim sistemi, C. VLC: Medya oynatıcı, D. Shell: Komut kabuğudur.
+
+Soru 2:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A) vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B) lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C) pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D) pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E) resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Mantıksal birimi (ubuntu-lv) mevcut tüm boş alanı (+100%FREE) kullanarak genişletir.
+
+Soru 3:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.0.0
+B) 255.255.252.0
+C) 255.252.0.0
+D) 255.255.255.0
+E) 255.0.0.0
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir.
+
+Soru 4:
+Aşağıdaki komutlardan hangisi ile Debian tabanlı sistemlerde yüklü yazılım paketleri paket.txt dosyasına yazdırılır?
+A) yum install package-list > paket.txt
+B) pacman list packages > paket.txt
+C) rpm install package-list > paket.txt
+D) dnf list --installed > paket.txt
+E) apt list --installed > paket.txt
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. apt list --installed > paket.txt: Debian/Ubuntu sistemlerde yüklü paketleri listeler ve sonucu paket.txt dosyasına yazar.
+
+Soru 5:
+Aşağıdakilerden hangisi A sınıfı varsayılan alt ağ maskesidir?
+A) 255.252.0.0
+B) 255.0.0.0
+C) 255.255.0.0
+D) 255.255.255.0
+E) 255.255.252.0
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. 255.0.0.0: A sınıfı (/8) varsayılan alt ağ maskesidir.
+
+Soru 6:
+VirtualBox yazılımında Sistem menü öğesi altındaki hangi sekmede sanal makinenin Ram (Bellek) miktarı belirlenir?
+A) Ana makine diski
+B) Hızlandırma
+C) İşlemci
+D) Anakart
+E) Sanal makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Anakart: (Motherboard) Sanal makinenin Ana Bellek (RAM) miktarının ayarlandığı sekmedir.
+
+Soru 7:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Pardus
+B) Centos
+C) Debian
+D) Ubuntu
+E) Gentoo
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Gentoo: Paketleri kaynak koddan derleme (Portage) mantığıyla yöneten ve emerge komutunu kullanan Linux dağıtımıdır.
+
+Soru 8:
+Aşağıdakilerden hangisi localhost olarak da bilinen ve 127.0.0.1 rakamlarından oluşan sanal makinenin kendisini temsil etmektedir?
+A) lo
+B) ipV6
+C) enp0s8
+D) enp0s3
+E) ipV4
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. lo: (Loopback) 127.0.0.1 (localhost) adresine karşılık gelen yerel geri dönüş arayüzüdür (enp0s8 ve enp0s3 Ethernet arayüz adlarıdır).
+
+Soru 9:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) dnf
+D) Shell
+E) Gnome
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Shell: Girilen komutları yorumlayan ve çekirdek aracılığıyla donanıma ileten komut satırı kabuğudur.
+
+Soru 10:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A) lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B) vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C) pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D) pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E) resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Mantıksal birimi (LV) tüm boş alanı kullanarak genişletir.
+
+Soru 11:
+Aşağıdaki komutlardan hangisi ile sda3 fiziksel alanı yeniden boyutlandırılır?
+A) lvresize -l +100%FREE /dev/sda3
+B) lsblk /dev/sda3
+C) resize2fs /dev/sda3
+D) pvresize /dev/sda3
+E) vgresize /dev/sda3
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. pvresize /dev/sda3: /dev/sda3 üzerindeki fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.
+
+Soru 12:
+Aşağıdaki dağıtımlardan hangisinde yast2 paket yönetim sistemi kullanılır?
+A) Gentoo
+B) OpenSuse
+C) Debian
+D) Ubuntu
+E) Pardus
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSuse: SUSE/OpenSUSE sistemlerde paket ve sistem ayarlarını yöneten araçlardan biri YaST2 (yast2)'dir.
+
+Soru 13:
+"vgextend ubuntu-vg /dev/sda4"
+Yukarıdaki komut örneğinde hangi bölüm disk grubu adını gösterir?
+A) /dev
+B) vgextend
+C) ubuntu-vg
+D) /dev/sda4
+E) vg
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. ubuntu-vg: Genişletilecek bölüm grubunun (Volume Group) adıdır (vgextend komut, /dev/sda4 eklenecek fiziksel aygıt yoludur).
+
+Soru 14:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A) resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B) pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C) vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D) lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E) pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Mantıksal bölümü (LV) tüm boş alanı (+100%FREE) kullanarak genişletir.
+
+Soru 15:
+Sanal makinede belirli bir yere kadar yapılan geliştirmelerin belirli bir anda alınmış yedeğine ne ad verilir?
+A) USB diski
+B) Ana makine diski
+C) Sanal makine disk görüntü dosyası
+D) Anlık görüntü dosyası
+E) Sanal makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Anlık görüntü dosyası: Sanal makinede belirli bir andaki durumun alınan yedeğine/geri dönüş noktasına (snapshot) verilen isimdir.
+
+Soru 16:
+Aşağıdakilerin hangisinde sanal makine, üzerinde kurulduğu ana makine ile aynı bloktan farklı bir IP adresine sahip olur?
+A) lo
+B) NAT
+C) Host
+D) Loopback
+E) Köprü Modu
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Köprü Modu: (Bridged) Sanal makineyi ana makineyle aynı yerel ağ segmentine bağlayarak ana makineden ayrı, ağa özgü kendi IP adresini almasını sağlar.
+
+Soru 17:
+Aşağıdaki komutlardan hangisi ile ubuntu sunucu ile kullanılabilir olarak gelen yazılım paketlerinin listesi "uygulamalar.txt" dosyasına yazdırılır?
+A) rpm install package-list > uygulamalar.txt
+B) pacman list packages > uygulamalar.txt
+C) yum install package-list > uygulamalar.txt
+D) dnf list --installed > uygulamalar.txt
+E) apt list --installed > uygulamalar.txt
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. apt list --installed > uygulamalar.txt: Debian/Ubuntu tabanlı sunucuda yüklü paketleri listeler ve çıktıyı uygulamalar.txt dosyasına kaydeder.
+
+Soru 18:
+Aşağıdaki komutlardan hangisi ile fiziksel hacim yeniden boyutlandırılır?
+A) pvresize
+B) vgresize
+C) lsblk
+D) vg -lv
+E) lvresize
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. pvresize: Fiziksel hacmin (Physical Volume) boyutunu yeniden boyutlandırır.
+
+Soru 19:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo dnf install virtualbox
+B) sudo zypper install virtualbox
+C) sudo apt install virtualbox
+D) sudo dpkg install virtualbox
+E) sudo pacman install virtualbox
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. sudo apt install virtualbox: Ubuntu'da yönetici yetkisiyle apt üzerinden virtualbox paketini kurar.
+
+Soru 20:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) blkid
+B) umount
+C) loop
+D) mount
+E) lsblk
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 5: DENEME SINAVI 5 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Yetersiz bellek kalması durumunda, ana makine ihtiyacı olan belleği sabit diskteki hangi alandan alır?
+A) root
+B) swap
+C) boot
+D) lsblk
+E) home
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. swap: Sabit diskteki bellek takas alanıdır (root yönetici ev dizini, boot çekirdek/önyükleyici dizini, lsblk blok listeleme komutu, home kullanıcı dizinidir).
+
+Soru 2:
+Aşağıdakilerden hangisi ile kullanılan ana makineden kurulumu yapılan Linux işletim sistemine parola girmeden bağlantı sağlanır?
+A) TCP
+B) Putty
+C) FTP
+D) DHCP
+E) SSH anahtarı
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. SSH anahtarı: Genel/özel anahtar çifti kimlik doğrulaması kullanarak parola girmeden güvenli SSH oturumu açılmasını sağlar.
+
+Soru 3:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı varsayılan maskede (255.255.255.0 / /24) son oktette 8 bit yer alır ve $2^8 = 256$ farklı IP adresi (0-255) üretir.
+
+Soru 4:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) vgenxtend
+B) pvcreate
+C) resize2fs
+D) vgdisplay
+E) pvextend
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. vgdisplay: Mevcut bölüm gruplarının (VG) adını, boyutunu ve ayrıntılarını gösterir.
+
+Soru 5:
+Aşağıdaki dağıtımlardan hangisinde yast2 paket yönetim sistemi kullanılır?
+A) Gentoo
+B) OpenSuse
+C) Debian
+D) Ubuntu
+E) Pardus
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSuse: SUSE/OpenSUSE sistemlerde paket ve sistem yapılandırmasını yöneten araçlardan biri YaST2 (yast2)'dir.
+
+Soru 6:
+Aşağıdaki komutlardan hangisi ile mantıksal bölüm tüm boş alan kullanılacak şekilde genişletilir?
+A) vgextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+B) lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+C) pvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+D) pvcreate -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+E) resize2fs -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv: Mantıksal birimi (ubuntu-lv) bölüm grubundaki tüm boş alanı (+100%FREE) kullanarak genişletir.
+
+Soru 7:
+Siber güvenlik alanında kariyer yapmak isteyenler için Offensive Security tarafından geliştirilen işletim sistemi aşağıdakilerden hangisidir?
+A) XFCE
+B) Arch Linux
+C) Kali Linux
+D) Debian
+E) Alma Linux
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali Linux: Offensive Security tarafından geliştirilen, sızma testi (penetration testing), adli bilişim ve güvenlik analizine yönelik araçlarla gelen Debian tabanlı Linux dağıtımıdır.
+- A. XFCE: Hafif bir masaüstü ortamıdır (Desktop Environment).
+- B. Arch Linux: Bağımsız kök yapısına sahip, pacman kullanan genel amaçlı bir dağıtımdır.
+- D. Debian: Kali'nin taban aldığı köklü Linux dağıtımıdır.
+- E. Alma Linux: RHEL uyumlu, sunucu odaklı bir dağıtımdır.
+
+Soru 8:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Gentoo
+B) Debian
+C) Pardus
+D) Centos
+E) Ubuntu
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Gentoo: Paketleri kaynak koddan derleyen ve emerge komutunu kullanan Linux dağıtımıdır.
+
+Soru 9:
+Aşağıdaki komutlardan hangisi ile Debian tabanlı sistemlerde yüklü yazılım paketleri paket.txt dosyasına yazdırılır?
+A) yum install package-list > paket.txt
+B) pacman list packages > paket.txt
+C) rpm install package-list > paket.txt
+D) dnf list --installed > paket.txt
+E) apt list --installed > paket.txt
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. apt list --installed > paket.txt: Debian/Ubuntu sistemlerde yüklü paketleri listeler ve çıktıyı > ile paket.txt dosyasına yönlendirir.
+
+Soru 10:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvextend
+B) pvcreate
+C) vgdisplay
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. vgdisplay: Mevcut bölüm grubu (VG) bilgilerini görüntüler.
+
+Soru 11:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) Shell
+D) Gnome
+E) dnf
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Shell: Çalıştırılan komutları yorumlayan ve çekirdek aracılığıyla donanıma ileten komut satırı kabuğudur.
+
+Soru 12:
+Debian tabanlı bir sunucu'da kurulu paket listesini paketler.txt dosyasına yazdırmak için kullanılması gereken komut aşağıdakilerden hangisidir?
+A) apt list --installed > paketler.txt
+B) pacman list packages > paketler.txt
+C) yum install package-list > paketler.txt
+D) dnf list --installed > paketler.txt
+E) rpm install package-list > paketler.txt
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. apt list --installed > paketler.txt: Debian tabanlı sunucuda kurulu paketleri listeler ve çıktıyı > yönlendirmesiyle paketler.txt dosyasına kaydeder.
+
+Soru 13:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo pacman install virtualbox
+B) sudo dnf install virtualbox
+C) sudo dpkg install virtualbox
+D) sudo zypper install virtualbox
+E) sudo apt install virtualbox
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. sudo apt install virtualbox: Ubuntu'da yönetici yetkisiyle apt üzerinden virtualbox paketini kurar.
+
+Soru 14:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Debian
+B) Pardus
+C) Centos
+D) Gentoo
+E) Ubuntu
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Gentoo: Paketleri kaynak koddan derleyen ve emerge komutunu kullanan Linux dağıtımıdır.
+
+Soru 15:
+Aşağıdakilerin hangisinde sanal makine, üzerinde kurulduğu ana makine ile aynı bloktan farklı bir IP adresine sahip olur?
+A) lo
+B) NAT
+C) Host
+D) Loopback
+E) Köprü Modu
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Köprü Modu: (Bridged) Sanal makineyi ana makineyle aynı ağ bloğunda bağımsız bir düğüm gibi konumlandırarak kendi IP adresini almasını sağlar.
+
+Soru 16:
+127.0.0.1 adresini temsil eden ifade aşağıdakilerden hangisidir?
+A) localhost
+B) ipV6
+C) enp0s8
+D) enp0s3
+E) ipV4
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. localhost: Makinenin kendisine geri dönen loopback adresini (127.0.0.1) temsil eden standart isimdir.
+
+Soru 17:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) blkid
+B) loop
+C) mount
+D) umount
+E) lsblk
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+Soru 18:
+Aşağıdaki dağıtımlardan hangisinde apt paket yönetim sistemi kullanılabilir?
+A) Fedora
+B) Centos
+C) Ubuntu
+D) Rocky
+E) Gentoo
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Ubuntu: Debian tabanlı olduğu için apt paket yönetim sistemini kullanır.
+
+Soru 19:
+Linux'ta kişisel dosyalar ve ayarların tutulduğu kullanıcı dizini aşağıdakilerden hangisidir?
+A) /
+B) /root
+C) /home
+D) swap
+E) /boot
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. /home: Normal kullanıcıların kişisel dizinlerinin (/home/kullanici) ve kullanıcı ayarlarının tutulduğu dizindir.
+
+Soru 20:
+Aşağıdaki komutlardan hangisi ile sda3 fiziksel alanı yeniden boyutlandırılır?
+A) lvresize -l +100%FREE /dev/sda3
+B) lsblk /dev/sda3
+C) resize2fs /dev/sda3
+D) pvresize /dev/sda3
+E) vgresize /dev/sda3
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. pvresize /dev/sda3: /dev/sda3 üzerindeki fiziksel hacmin (Physical Volume) boyutunu yeniden boyutlandırır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 6: DENEME SINAVI 6 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+SSH anahtarı oluşturulduğunda istemci makine içerisindeki hangi dosyada yer alır?
+A) id_ed25519.txt
+B) id_ed25519.pub
+C) id_ed25519.crt
+D) id_ed25519.key
+E) id_ed25519.img
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. id_ed25519.pub: ssh-keygen ile ed25519 anahtar çifti üretildiğinde genel anahtarın (public key) kaydedildiği standart dosyadır (özel anahtar uzantısız id_ed25519 dosyasında tutulur).
+
+Soru 2:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı varsayılan alt ağ maskesinde (255.255.255.0 / /24) son oktette 8 ana makine (host) biti bulunur ve $2^8 = 256$ farklı IP adresi üretir.
+
+Soru 3:
+Aşağıdakilerden hangisi ile kullanılan ana makineden kurulumu yapılan Linux işletim sistemine parola girmeden bağlantı sağlanır?
+A) TCP
+B) Putty
+C) FTP
+D) DHCP
+E) SSH anahtarı
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. SSH anahtarı: Genel/özel anahtar çifti kimlik doğrulaması sayesinde kullanıcı parolası girmeden güvenli SSH bağlantısı kurmayı sağlar.
+
+Soru 4:
+Sanal makinede belirli bir yere kadar yapılan geliştirmelerin belirli bir anda alınmış yedeğine ne ad verilir?
+A) Sanal makine disk görüntü dosyası
+B) Anlık görüntü dosyası
+C) Sanal makine diski
+D) Ana makine diski
+E) USB diski
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. Anlık görüntü dosyası: Sanal makinede yapılan işlemlerin belirli bir andaki durumunun kaydedilmiş yedeğine/geri dönüş noktasına (snapshot) verilen isimdir.
+
+Soru 5:
+OpenSUSE'deki paket yöneticisi aşağıdakilerden hangisidir?
+A) apt
+B) dpkg
+C) zypper
+D) dnf
+E) rpm
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. zypper: OpenSUSE'de paket kurma, güncelleme ve kaldırma işlemlerini yöneten komut satırı paket yöneticisidir.
+
+Soru 6:
+Aşağıdakilerden hangisi ssh istemci yazılımlarından biridir?
+A) Microk8s
+B) Postgresql
+C) Prometheus
+D) MobaXterm
+E) Docker
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. MobaXterm: SSH, SFTP ve uzak terminal oturumlarını destekleyen uzak bağlantı/istemci yazılımıdır.
+
+Soru 7:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) pacman
+B) dpkg
+C) dnf
+D) yast2
+E) zypper
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. dpkg: Debian tabanlı sistemlerde .deb paketlerini yöneten temel paket aracıdır.
+
+Soru 8:
+Disk ekleme yöntemi ile disk boyutu artırılırken "cfdisk /dev/sdb" komutu sonrasında komut satırı arayüzünde aşağıdakilerden hangisi seçilmelidir?
+A) gpt
+B) dos
+C) sgi
+D) sun
+E) sdb
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. gpt: (GUID Partition Table) Modern disklerde yaygın kullanılan bölüm tablosu standardıdır.
+
+Soru 9:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) dnf
+B) zypper
+C) yast2
+D) dpkg
+E) pacman
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. dpkg: Debian tabanlı Pardus'ta .deb paketlerini yöneten temel paket aracıdır.
+
+Soru 10:
+Aşağıdakilerden hangisi Debian tabanlı Linux dağıtımlarından biridir?
+A) Arch
+B) OpenSuse
+C) Kali
+D) Rocky
+E) Fedora
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali: Debian tabanlı bir Linux dağıtımıdır.
+
+Soru 11:
+Rocky Linux'ta kullanılan varsayılan paket yöneticisi aşağıdakilerden hangisidir?
+A) dnf
+B) pacman
+C) yast2
+D) dpkg
+E) apt
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. dnf: Rocky Linux (RHEL uyumlu RPM tabanlı dağıtım) varsayılan paket yöneticisidir.
+- B. pacman: Arch Linux, C. yast2: OpenSUSE/SUSE, D. dpkg ve E. apt: Debian tabanlı sistemlere aittir.
+
+Soru 12:
+"Imsadmin" kullanıcısı ile "10.0.34.251" IP'li sunucuya SSH bağlantısı sağlamak için yazılması gereken komut aşağıdakilerden hangisidir?
+A) ssh Imsadmin>10.0.34.251
+B) ssh Imsadmin#10.0.34.251
+C) ssh Imsadmin-10.0.34.251
+D) ssh Imsadmin=10.0.34.251
+E) ssh Imsadmin@10.0.34.251
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. ssh Imsadmin@10.0.34.251: SSH bağlantısında kullanıcı adı ve hedef sunucu/IP adresi arasına @ işareti konur (ssh kullanici_adi@hedef_ip). Diğer işaretler (>, #, -, =) bu amaçla kullanılmaz.
+
+Soru 13:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) dnf
+B) zypper
+C) dpkg
+D) pacman
+E) yast2
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. dpkg: Debian tabanlı Pardus'ta kullanılan temel paket aracıdır.
+
+Soru 14:
+VirtualBox yazılımında Sistem menü öğesi altındaki hangi sekmede sanal makinenin Ram (Bellek) miktarı belirlenir?
+A) Ana makine diski
+B) Hızlandırma
+C) İşlemci
+D) Anakart
+E) Sanal makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Anakart: (Motherboard) Sanal makinenin Ana Bellek (RAM) miktarının ayarlandığı sekmedir.
+
+Soru 15:
+Siber güvenlik alanında kariyer yapmak isteyenler için Offensive Security tarafından geliştirilen işletim sistemi aşağıdakilerden hangisidir?
+A) XFCE
+B) Arch Linux
+C) Kali Linux
+D) Debian
+E) Alma Linux
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. Kali Linux: Offensive Security tarafından siber güvenlik/sızma testi odaklı geliştirilen Linux dağıtımıdır.
+
+Soru 16:
+Aşağıdakilerden hangisi ile ssh anahtarı başka bir dosyaya yapıştırılmak için kopyalanır?
+A) nano
+B) copy
+C) pbcopy
+D) pbpaste
+E) paste
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. pbcopy: Standart girdiden (stdin) gelen veriyi/dosya içeriğini sistem panosuna (clipboard) kopyalamak için kullanılır.
+- D. pbpaste: Panodaki içeriği yapıştırmak / standart çıktıya basmak için kullanılır.
+- A. nano: Terminal metin editörüdür.
+- B. copy ve E. paste: Standart Linux terminal komutları değildir.
+
+Soru 17:
+Aşağıdakilerden hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvcreate
+B) vgdisplay
+C) pvextend
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. vgdisplay: Mevcut LVM bölüm gruplarının (Volume Group) adını, boyutunu ve ayrıntılarını görüntüler.
+
+Soru 18:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) umount
+B) lsblk
+C) mount
+D) blkid
+E) loop
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+Soru 19:
+Sanal makinede belirli bir yere kadar yapılan geliştirmelerin belirli bir anda alınmış yedeğine ne ad verilir?
+A) USB diski
+B) Ana makine diski
+C) Sanal makine disk görüntü dosyası
+D) Anlık görüntü dosyası
+E) Sanal makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Anlık görüntü dosyası: Sanal makinede belirli bir andaki durumun kaydedilmiş yedeğine (snapshot) verilen isimdir.
+
+Soru 20:
+VirtualBox sistem menüsü altında bulunan ve CPU miktarının ayarlandığı sekme aşağıdakilerden hangisidir?
+A) Anakart
+B) Hızlandırma
+C) Sanal makine diski
+D) İşlemci
+E) Ana makine diski
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. İşlemci: (Processor) Sanal makineye atanacak sanal CPU çekirdek sayısının ayarlandığı sekmedir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 7: DENEME SINAVI 7 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) pacman
+B) dpkg
+C) dnf
+D) yast2
+E) zypper
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. dpkg: Debian tabanlı Pardus'ta .deb paketlerini yöneten temel paket aracıdır.
+
+Soru 2:
+Aşağıdakilerden hangisi Suse tabanlı sistemlerde kullanılan paket yöneticisidir?
+A) rpm
+B) apt
+C) dpkg
+D) pacman
+E) emerge
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. rpm: SUSE/OpenSUSE ekosisteminin dayandığı RPM paket formatı/aracıdır.
+
+Soru 3:
+Linux'ta kişisel dosyalar ve ayarların tutulduğu kullanıcı dizini aşağıdakilerden hangisidir?
+A) /root
+B) /home
+C) /
+D) swap
+E) /boot
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. /home: Normal kullanıcıların kişisel dizinlerinin (/home/kullanici_adi) ve kullanıcı ayarlarının tutulduğu dizindir.
+
+Soru 4:
+Aşağıdakilerden hangisi B sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.255.0
+B) 255.252.0.0
+C) 255.255.0.0
+D) 255.255.252.0
+E) 255.0.0.0
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. 255.255.0.0: İlk iki okteti ağ, son iki okteti cihaz adresi olan B sınıfı (/16) varsayılan alt ağ maskesidir (255.0.0.0 A sınıfı, 255.255.255.0 C sınıfı varsayılan maskesidir).
+
+Soru 5:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo zypper install virtualbox
+B) sudo dnf install virtualbox
+C) sudo apt install virtualbox
+D) sudo dpkg install virtualbox
+E) sudo pacman install virtualbox
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. sudo apt install virtualbox: Ubuntu'da apt paket yöneticisiyle virtualbox paketini kurar.
+
+Soru 6:
+Yetersiz bellek kalması durumunda, ana makine ihtiyacı olan belleği sabit diskteki hangi alandan alır?
+A) root
+B) swap
+C) boot
+D) lsblk
+E) home
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. swap: Fiziksel RAM dolduğunda bellek sayfalarının geçici olarak saklandığı sabit diskteki takas alanıdır.
+
+Soru 7:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) mount
+B) lsblk
+C) blkid
+D) umount
+E) loop
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+Soru 8:
+Kullanıcı bilgisayarında ssh anahtarı üretildikten sonra aşağıdaki dosyalardan hangisinin içine kaydedilir?
+A) id_ed25519.crt
+B) id_ed25519.txt
+C) id_ed25519.pub
+D) id_ed25519.key
+E) id_ed25519.img
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. id_ed25519.pub: ssh-keygen ile ed25519 anahtar çifti üretildiğinde genel (public) anahtarın kaydedildiği dosyadır.
+
+Soru 9:
+"vgextend ubuntu-vg /dev/sda4"
+Yukarıdaki komut örneğinde hangi bölüm disk grubu adını gösterir?
+A) /dev
+B) vgextend
+C) ubuntu-vg
+D) /dev/sda4
+E) vg
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. ubuntu-vg: Genişletilecek bölüm grubunun (Volume Group) adıdır.
+
+Soru 10:
+Aşağıdaki dağıtımlardan hangisinde yast2 paket yönetim sistemi kullanılır?
+A) Gentoo
+B) OpenSuse
+C) Debian
+D) Ubuntu
+E) Pardus
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSuse: SUSE/OpenSUSE sistemlerde paket ve sistem yapılandırmasını yöneten araçlardan biri YaST2 (yast2)'dir.
+
+Soru 11:
+OpenSUSE'deki paket yöneticisi aşağıdakilerden hangisidir?
+A) apt
+B) dpkg
+C) zypper
+D) dnf
+E) rpm
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. zypper: OpenSUSE komut satırı paket yöneticisidir.
+
+Soru 12:
+127.0.0.1 adresini temsil eden ifade aşağıdakilerden hangisidir?
+A) localhost
+B) ipV6
+C) enp0s8
+D) enp0s3
+E) ipV4
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. localhost: Makinenin kendisine geri dönen loopback adresini (127.0.0.1) temsil eden standart isimdir.
+
+Soru 13:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) blkid
+B) umount
+C) loop
+D) mount
+E) lsblk
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+Soru 14:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) resize2fs
+B) pvcreate
+C) pvextend
+D) vgenxtend
+E) vgdisplay
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. vgdisplay: Mevcut LVM bölüm gruplarının (Volume Group) adını, boyutunu ve ayrıntılarını görüntüler.
+
+Soru 15:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı varsayılan alt ağ maskesinde (255.255.255.0 / /24) son oktette 8 bit bulunur ve $2^8 = 256$ farklı IP adresi üretir.
+
+Soru 16:
+VirtualBox yazılımında sistem menü öğesi altındaki hangi sekmede sanal makine tarafından kullanılması planlanan CPU miktarı ayarlanır?
+A) Hızlandırma
+B) Sanal makine diski
+C) İşlemci
+D) Anakart
+E) Ana makine diski
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. İşlemci: (Processor) Sanal makineye atanacak sanal CPU çekirdek sayısının ayarlandığı sekmedir.
+
+Soru 17:
+Aşağıdakilerden hangisi C sınıfı oktet aralığını göstermektedir?
+A) 1-32
+B) 1-125
+C) 1-126
+D) 128-191
+E) 192-223
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. 192-223: C sınıfı IP adreslerinin ilk oktet aralığıdır (1-126 A sınıfı, 128-191 B sınıfı aralığıdır).
+
+Soru 18:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) dnf
+D) Gnome
+E) Shell
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Shell: Girilen komutları yorumlayan ve çekirdek aracılığıyla donanıma ileten komut satırı kabuğudur.
+
+Soru 19:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvcreate
+B) vgdisplay
+C) pvextend
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. vgdisplay: Mevcut LVM bölüm gruplarının (Volume Group) adını, boyutunu ve ayrıntılarını görüntüler.
+
+Soru 20:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) KDE
+B) dnf
+C) Gnome
+D) dpkg
+E) Shell
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Shell: Komutları yorumlayıp çekirdek aracılığıyla donanıma ileten komut satırı arayüzüdür.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 8: DENEME SINAVI 8 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Yetersiz bellek kalması durumunda, ana makine ihtiyacı olan belleği sabit diskteki hangi alandan alır?
+A) swap
+B) lsblk
+C) boot
+D) root
+E) home
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. swap: Sabit diskteki bellek takas alanıdır.
+
+Soru 2:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo zypper install virtualbox
+B) sudo dnf install virtualbox
+C) sudo apt install virtualbox
+D) sudo dpkg install virtualbox
+E) sudo pacman install virtualbox
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. sudo apt install virtualbox: Ubuntu'da apt paket yöneticisiyle virtualbox paketini kurar.
+
+Soru 3:
+Aşağıdaki komutlardan hangisi ile virtualbox yazılımı Ubuntu işletim sistemine yüklenir?
+A) sudo pacman install virtualbox
+B) sudo dnf install virtualbox
+C) sudo dpkg install virtualbox
+D) sudo zypper install virtualbox
+E) sudo apt install virtualbox
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. sudo apt install virtualbox: Ubuntu'da apt paket yöneticisiyle virtualbox paketini kurar.
+
+Soru 4:
+Aşağıdakilerden hangisi Pardus'ta paket yöneticisi olarak kullanılan komutlardan biridir?
+A) pacman
+B) dpkg
+C) dnf
+D) yast2
+E) zypper
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. dpkg: Debian tabanlı Pardus'ta .deb paketlerini yöneten temel paket aracıdır.
+
+Soru 5:
+Aşağıdakilerden hangisi B sınıfı varsayılan alt ağ maskesidir?
+A) 255.255.255.0
+B) 255.252.0.0
+C) 255.255.0.0
+D) 255.255.252.0
+E) 255.0.0.0
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. 255.255.0.0: B sınıfı (/16) varsayılan alt ağ maskesidir.
+
+Soru 6:
+Aşağıdaki Linux dağıtımlarından hangisinde emerge paket yönetim sistemi kullanılır?
+A) Gentoo
+B) Debian
+C) Pardus
+D) Centos
+E) Ubuntu
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. Gentoo: Paketleri kaynak koddan derleme (Portage) mantığıyla yöneten ve emerge komutunu kullanan Linux dağıtımıdır.
+
+Soru 7:
+Aşağıdaki komutlardan hangisi ile fiziksel hacim yeniden boyutlandırılır?
+A) pvresize
+B) vgresize
+C) lsblk
+D) vg -lv
+E) lvresize
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. pvresize: Fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.
+
+Soru 8:
+Aşağıdaki komutlardan hangisi ile sanal makineye eklenmiş USB aygıtının bağlantı noktası kaldırılır?
+A) umount
+B) lsblk
+C) mount
+D) blkid
+E) loop
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. umount: Bağlı dosya sisteminin veya USB aygıtının bağlantı noktasını kaldırır.
+
+Soru 9:
+C sınıfı bir alt ağ maskesinde en fazla verilebilecek toplam IP sayısı kaçtır?
+A) 256
+B) 128
+C) 64
+D) 32
+E) 16
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. 256: C sınıfı varsayılan maskede (255.255.255.0 / /24) son oktette 8 bit bulunur ve $2^8 = 256$ farklı IP adresi üretir.
+
+Soru 10:
+Aşağıdaki komutlardan hangisi ile Linux işletim sisteminde çalışan bir makine yeniden başlatılır?
+A) reboot
+B) shutdown
+C) loop
+D) restart
+E) snapd
+Doğru Cevap: A
+Detaylı Anlatım ve Diğer Şıklar:
+- A. reboot: Çalışan Linux sistemini yeniden başlatmak için kullanılan temel komuttur.
+
+Soru 11:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) pvcreate
+B) vgdisplay
+C) pvextend
+D) resize2fs
+E) vgenxtend
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. vgdisplay: Mevcut bölüm gruplarının (VG) adını, boyutunu ve ayrıntılarını gösterir.
+
+Soru 12:
+Aşağıdakilerden hangisi ile ssh anahtarı başka bir dosyaya yapıştırılmak için kopyalanır?
+A) nano
+B) copy
+C) pbcopy
+D) pbpaste
+E) paste
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. pbcopy: Standart girdiden gelen veriyi/dosya içeriğini sistem panosuna (clipboard) kopyalamak için kullanılır (pbpaste yapıştırır, nano editördür).
+
+Soru 13:
+Aşağıdaki dağıtımlardan hangisinde yast2 paket yönetim sistemi kullanılır?
+A) Gentoo
+B) OpenSuse
+C) Debian
+D) Ubuntu
+E) Pardus
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSuse: SUSE/OpenSUSE sistemlerde paket ve sistem ayarlarını yöneten araçlardan biri YaST2 (yast2)'dir.
+
+Soru 14:
+yast2 paket yöneticisini kullanan Linux dağıtımı aşağıdakilerden hangisidir?
+A) Pardus
+B) OpenSuse
+C) Ubuntu
+D) Debian
+E) Gentoo
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. OpenSuse: YaST2 (yast2) paket ve yapılandırma aracını kullanan Linux dağıtımıdır.
+
+Soru 15:
+Aşağıdaki komutlardan hangisi ile diskin ekleneceği bölüm grubu adı öğrenilir?
+A) resize2fs
+B) pvcreate
+C) pvextend
+D) vgenxtend
+E) vgdisplay
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. vgdisplay: Mevcut bölüm gruplarının (VG) adını, boyutunu ve ayrıntılarını gösterir.
+
+Soru 16:
+Aşağıdakilerden hangisi çalıştırılan komutları çekirdek aracılığı ile donanıma ileten komut satırı arayüzüdür?
+A) dpkg
+B) KDE
+C) dnf
+D) Shell
+E) Gnome
+Doğru Cevap: D
+Detaylı Anlatım ve Diğer Şıklar:
+- D. Shell: Girilen komutları yorumlayan ve çekirdek aracılığıyla donanıma ileten komut satırı kabuğudur.
+
+Soru 17:
+Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?
+A) MacOS
+B) Ubuntu
+C) NPM
+D) VLC
+E) Vmware
+Doğru Cevap: E
+Detaylı Anlatım ve Diğer Şıklar:
+- E. Vmware: Sanal makineler oluşturup üzerinde farklı işletim sistemleri çalıştırmaya yarayan sanallaştırma yazılım ailesidir.
+
+Soru 18:
+Yetersiz bellek kalması durumunda, ana makine ihtiyacı olan belleği sabit diskteki hangi alandan alır?
+A) root
+B) swap
+C) lsblk
+D) home
+E) boot
+Doğru Cevap: B
+Detaylı Anlatım ve Diğer Şıklar:
+- B. swap: Sabit diskteki bellek takas alanıdır.
+
+Soru 19:
+Linux sisteminde fiziksel hacmi yeniden boyutlandırmak için kullanılan komut aşağıdakilerden hangisidir?
+A) sda1 -s
+B) df -h
+C) pvresize
+D) lvresize
+E) vgresize
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. pvresize: Fiziksel hacmi (Physical Volume) yeniden boyutlandırır (lvresize mantıksal hacmi boyutlandırır, df -h disk kullanımını gösterir).
+
+Soru 20:
+"vgextend ubuntu-vg /dev/sda4"
+Yukarıdaki komut örneğinde hangi bölüm disk grubu adını gösterir?
+A) /dev
+B) vgextend
+C) ubuntu-vg
+D) /dev/sda4
+E) vg
+Doğru Cevap: C
+Detaylı Anlatım ve Diğer Şıklar:
+- C. ubuntu-vg: Genişletilecek bölüm grubunun (Volume Group) adıdır.

@@ -1,0 +1,2441 @@
+================================================================================
+AÖF BİLGİSAYAR PROGRAMCILIĞI - VERİ YAPILARI VİZE SORU BANKASI
+(Deneme Sınavları 1 - 8 | 160 Soru | Cevaplı ve Detaylı Öğretici Çözümlü)
+================================================================================
+
+--------------------------------------------------------------------------------
+BÖLÜM 1: DENEME SINAVI 1 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Yığının içerisindeki tüm elemanları temizlememiz gereken durumlarda, eleman sayısı kadar ------- işlemi uygulamak yerine ------- yöntemi uygulanabilir.
+Yukarıdaki boşluğu aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?
+A) Pop - Clear
+B) Peek - Clear
+C) Push - Peek
+D) Clear - Pop
+E) Push - Pop
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Yığın (Stack) veri yapısında elemanlar üst üste konur ve tek tek çıkarmak için Pop metodu kullanılır. Yığındaki tüm elemanları boşaltmak istediğimizde eleman sayısı kadar Pop çağırmak yerine koleksiyonu tek seferde temizleyen Clear metodu kullanılır.
+- Diğer yöntemler: Push yığına eleman ekler, Peek ise en üstteki elemanı silmeden yalnızca okur.
+- Sonuç: İlk boşluğa Pop, ikinci boşluğa Clear gelir (A).
+
+Soru 2:
+Sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagrama ne ad verilir?
+A) Akış şeması
+B) Büyük O notasyonu
+C) Asimptotik analiz
+D) Bağlantı
+E) Alan karmaşıklığı
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Algoritmaların veya sistem süreçlerinin hangi sırayla ilerlediğini, karar noktalarını ve veri/kontrol akışının yönünü görsel simgelerle gösteren diyagrama Akış şeması (flowchart) denir.
+- Diğer kavramlar: Büyük O notasyonu ve asimptotik analiz girdi boyutu büyüdüğünde maliyet artışını ölçer; alan karmaşıklığı bellek tüketimini ifade eder.
+- Sonuç: Doğru cevap Akış şeması'dır (A).
+
+Soru 3:
+Aşağıdaki C# veri tiplerinden hangisi gerçek sayı türlerinden biridir?
+A) long
+B) int
+C) float
+D) let
+E) short
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? C# dilinde short, int ve long yalnızca tam sayı saklar; ondalıklı/kayan noktalı (gerçek) sayılar için float, double veya decimal kullanılır.
+- Sonuç: Gerçek sayı türlerinden biri float'tır (C).
+
+Soru 4:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Yığın
+B) Graf
+C) Dizi
+D) Linkli liste
+E) Kuyruk
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dizi, Linkli liste, Yığın ve Kuyruk elemanların tek bir hat/sıra boyunca ardışık dizildiği doğrusal (linear) yapılardır. Graf (Graph) ise düğümlerin (vertex) kenarlarla (edge) çok yönlü veya ağ biçiminde bağlandığı doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 5:
+I. Bilgisayardaki dijital verileri depolamayı sağlar.
+II. Veriler üzerinde farklı eylemlerin gerçekleştirilmesini sağlar.
+III. Farklı görevlerin uzay ve zaman karmaşıklığının azalmasını sağlar.
+Veri yapıları ile ilgili olarak yukarıdakilerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Veri yapıları veriyi bellekte düzenli saklamayı (I), arama/ekleme/silme gibi işlemlerin yürütülmesini (II) ve uygun veri yapısı seçimiyle zaman ile bellek/uzay karmaşıklığının azaltılmasını (III) sağlar.
+- Sonuç: Üç ifade de doğrudur (E).
+
+Soru 6:
+-En üstteki ögeyi yığından çıkarmak için RemoveAt metodunu çağırır.
+-Index değişkenini 1 azaltır.
+-Yığından çıkarılan nesneyi döndürür.
+Yığın sınıflarında yukarıdaki işlemleri gerçekleştiren yöntem aşağıdakilerden hangisidir?
+A) Constructor
+B) Clear
+C) Pop
+D) Peek
+E) Count
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığın LIFO (Son Giren İlk Çıkar) mantığıyla çalıştığı için çıkarma işlemi en üstten yapılır; tepe eleman silinir, tepe indeksi 1 azaltılır ve çıkarılan nesne döndürülür. Bu işi yapan metot Pop'tur (Peek silmeden sadece okur).
+- Sonuç: Doğru cevap Pop'tur (C).
+
+Soru 7:
+Algoritmanın çalışma süresi, N kez logaritmik bir işlem gerçekleştirmenin sonucu olarak hesaplanmaktadır. Ortalama hızlı sıralama (quick sort), yığın sıralama (heap sort) ve birleştirme sıralama (merge sort) durumu ------- zaman alan algoritmalara örnek olarak verilebilir.
+Yukarıdaki ifadede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Logaritmik
+B) Kuadratik
+C) Doğrusal
+D) Faktöriyel
+E) Doğrusal Aritmik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? N adet öğe için her aşamada log N maliyetli işlem yapan ve zaman karmaşıklığı O(N log N) olan algoritmalar Doğrusal Aritmik (linearithmic) zamanlı algoritmalar olarak adlandırılır.
+- Sonuç: Doğru cevap Doğrusal Aritmik'tir (E).
+
+Soru 8:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralamasında (Insertion Sort) soldan sağa ilerlenerek her eleman solundaki sıralı alt diziye yerleştirilir:
+  * 1. Adım: İlk iki eleman (26, 45) zaten sıralıdır: 26 45 22 15 7
+  * 2. Adım: Sıradaki 22 başa eklenir: 22 26 45 15 7
+  * 3. Adım: Sıradaki 15 başa eklenir: 15 22 26 45 7
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 9:
+int, string veya kullanıcı tanımlı bir sınıf gibi aynı türden birçok değişkeni saklamak için kullanılabilen bir veri yapısıdır. Eleman sayısı ilk değer atama işleminden sonra değiştirilemez.
+Yukarıda açıklaması verilen veri yapısı aşağıdakilerden hangisidir?
+A) Küme
+B) Hashtable
+C) Ağaç
+D) Dizi
+E) Sözlük
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Aynı veri tipindeki elemanları bellekte bitişik alanlarda tutan ve oluşturulduktan sonra eleman sayısı sabit kalan veri yapısı Dizi (Array) yapısıdır.
+- Sonuç: Doğru cevap Dizi'dir (D).
+
+Soru 10:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) İngiltere / Türkiye / İtalya / Almanya
+D) Türkiye / Almanya / İngiltere / İtalya
+E) Türkiye / İngiltere / Almanya / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Stack (Yığın) LIFO (Son Giren İlk Çıkar) düzenindedir. En son eklenen "Almanya" yığının tepesinde, ilk eklenen "İngiltere" en alttadır. CopyTo(array, 0) yığını tepeden tabana doğru diziye kopyalar ve döngü Almanya, İtalya, Türkiye, İngiltere sırasıyla yazdırır.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 11:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Cumartesi
+E) Pazartesi / Çarşamba / Pazar
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Dizilerde indeksleme 0'dan başlar: haftagunleri[0] "Pazartesi", [1] "Salı", [3] "Perşembe" ve [6] "Pazar" elemanına karşılık gelir.
+- Sonuç: Ekran çıktısı Salı / Perşembe / Pazar'dır (A).
+
+Soru 12:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Dizi
+B) Graf
+C) Yığın
+D) Kuyruk
+E) Linkli liste
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dizi, Linkli liste, Yığın ve Kuyruk doğrusal yapılar iken Graf düğüm ve kenarlardan oluşan doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 13:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Seçerek sıralama
+C) Ekleme sıralama
+D) Baloncuk sıralama
+E) Hızlı sıralama
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Bir pivot belirleyip diziyi pivottan küçükler ve büyükler olarak iki alt parçaya bölerek özyinelemeli (recursive) sıralayan algoritma Hızlı sıralama (Quick Sort) algoritmasıdır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (E).
+
+Soru 14:
+Ekleme sıralama algoritması, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıdaki açıklamaya göre, ekleme sıralama algoritmasının BigO notasyonuna göre karmaşıklığı aşağıdakilerden hangisidir?
+A) n^2
+B) n
+C) n^3
+D) n/2
+E) n*2
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Dış döngü n elemanı gezerken iç döngü en kötü durumda her elemanı solundaki elemanlarla karşılaştırıp kaydırır; iç içe iki döngü yapısı nedeniyle zaman karmaşıklığı O(n^2) olur.
+- Sonuç: Doğru cevap n^2'dir (A).
+
+Soru 15:
+Queue kuyruk = new Queue();
+
+kuyruk.Enqueue("Anadolu");
+kuyruk.Enqueue("Üniversitesi");
+kuyruk.Enqueue("Açıköğretim");
+kuyruk.Enqueue("Fakültesi");
+
+try
+{
+    string metin = kuyruk.Peek();
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(metin+"-");
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(kuyruk.Peek()+"-");
+    Console.Write(kuyruk.Dequeue());
+}
+catch (InvalidOperationException)
+{
+    Console.Write("Kuyruk Boş.");
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Kuyruk Boş.
+B) Anadolu-Üniversitesi-Açıköğretim-Fakültesi
+C) Anadolu-Anadolu-Üniversitesi-Açıköğretim
+D) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim
+E) Anadolu-Anadolu-Açıköğretim-Açıköğretim-Fakültesi
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Kuyruk (Queue) FIFO (İlk Giren İlk Çıkar) mantığıyla işler. Dequeue() baştaki elemanı çıkarıp döndürür, Peek() ise çıkarmadan okur:
+  * metin = kuyruk.Peek() -> "Anadolu" okunur.
+  * Dequeue()+"-" -> "Anadolu-" yazılır.
+  * metin+"-" -> "Anadolu-" yazılır.
+  * Dequeue()+"-" -> "Üniversitesi-" yazılır.
+  * Peek()+"-" -> "Açıköğretim-" yazılır.
+  * Dequeue() -> "Açıköğretim" yazılır.
+- Sonuç: Çıktı Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim olur (D).
+
+Soru 16:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Peek
+B) ToArray
+C) Contains
+D) Pop
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? C# Stack sınıfında belirtilen nesnenin yığın içinde bulunup bulunmadığını kontrol edip bool (true/false) döndüren metot Contains metodudur.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 17:
+“Belirli bir işlev için büyüme tavanı olarak tanımlanabilir. Bir algoritmanın çalışma zamanının büyüme hızı için bize asimptotik bir üst sınır sağlamaktadır. Yazılım geliştiriciler genellikle bu durum için çözüm üretmektedir.”
+Yukarıda açıklanan algoritmalar için zaman karmaşıklığı durumu aşağıdakilerden hangisidir?
+A) Faktöriyel durum
+B) En kötü durum
+C) Sabit durum
+D) Ortalama durum
+E) En iyi durum
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? "Büyüme tavanı" ve "asimptotik üst sınır" ifadeleri, algoritmanın en yavaş çalışacağı/en fazla adım harcayacağı senaryoyu yani En kötü durum (Worst-case) karmaşıklığını tanımlar.
+- Sonuç: Doğru cevap En kötü durum'dur (B).
+
+Soru 18:
+Aşağıdakilerden hangisi ekleme sıralama algoritması için doğrudur?
+A) Ekleme sıralama, sıralı bir diziyi baştan sona tarayarak yeni elemanlar ekler.
+B) Algoritma, sıralama işlemini bitirene kadar tüm elemanları aynı anda karşılaştırır.
+C) Ekleme sıralama algoritması, her adımda dizinin en büyük elemanını bulur.
+D) Bu algoritma, rastgele dizideki elemanları sol taraftan başlayarak, sıradaki elemanı önceki elemanlar arasındaki uygun yere yerleştirir.
+E) Ekleme sıralama, yalnızca tek bir döngü kullanarak çalışır.
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralaması (Insertion Sort) diziyi soldan sağa tarar ve sıradaki her elemanı solundaki sıralanmış elemanlar arasındaki doğru konumuna araya sokarak yerleştirir.
+- Sonuç: Doğru tanım D şıkkındadır.
+
+Soru 19:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Pazartesi / Salı / Çarşamba
+B) Salı / Perşembe / Pazar
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Pazar
+E) Pazartesi / Çarşamba / Cumartesi
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? C# dizilerinde indeksleme 0'dan başlar: [1] "Salı", [3] "Perşembe", [6] "Pazar" değerini verir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 20:
+Sözlük sınıfında tüm ögeleri kaldırmak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) Count
+B) Clear
+C) Remove
+D) Add
+E) ContainsValue
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? C# Dictionary (Sözlük) sınıfında koleksiyon içerisindeki tüm anahtar-değer çiftlerini tek seferde silip sözlüğü boşaltan metot Clear metodudur (Remove tek bir anahtarı siler).
+- Sonuç: Doğru cevap Clear'dır (B).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 2: DENEME SINAVI 2 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+[Akış Diyagramı: Başla -> x, y -> x > y? (Hayır: Sonuç=(x)^2 + (y*0,7) | Evet: Sonuç=(x*0,7) + (y)^2) -> Sonuç -> Bitir]
+Yukarıdaki akış diyagramında "x=5" ve y="20" olduğunda ekran çıktısı kaç olur?
+A) 39
+B) 36
+C) 28
+D) 24
+E) 19
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? x = 5 ve y = 20 için karar kutusundaki x > y (5 > 20) koşulu yanlıştır; akış Hayır koluna sapar ve Sonuç = 5^2 + (20 * 0,7) = 25 + 14 = 39 hesaplanır.
+- Sonuç: Ekran çıktısı 39'dur (A).
+
+Soru 2:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Yığın
+B) Graf
+C) Dizi
+D) Linkli liste
+E) Kuyruk
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dizi, Linkli liste, Yığın ve Kuyruk doğrusal yapılar iken Graf doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 3:
+int[, ,] sayilar = new int[3, 4, 5];
+Yukarıda C# dilinde tanımlanan dizinin boyutu aşağıdakilerden hangisidir?
+A) 2
+B) 3
+C) 4
+D) 7
+E) 9
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? C#'ta çok boyutlu dikdörtgensel dizi tanımlanırken köşeli parantez içindeki virgül sayısı boyut sayısını verir (int[, ,] -> 2 virgül = 3 boyutlu dizi).
+- Sonuç: Tanımlanan dizinin boyutu 3'tür (B).
+
+Soru 4:
+------- algoritması, listedeki elemanları, ikili olarak yanındaki ile karşılaştırır ve sıralama yapılmak istenen yönde yer değiştirir. Artan sıralama yapılıyorsa büyük olan eleman sağ tarafa, küçük eleman sol tarafa alınarak yerleştirme yapılır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Baloncuk sıralama
+B) Selection sıralama
+C) Ekleme sıralama
+D) Seçerek sıralama
+E) Hızlı sıralama
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Elemanları her adımda yanındaki (komşu) elemanla ikili olarak kıyaslayıp büyük olanı sağa, küçük olanı sola yer değiştiren algoritma Baloncuk sıralama (Bubble Sort) algoritmasıdır.
+- Sonuç: Doğru cevap Baloncuk sıralama'dır (A).
+
+Soru 5:
+C#'ta başlangıç kapasitesi 50 eleman olan ve kapasitesi dolduğunda bir sonraki kapasitesinin 150 eleman olması istenen kuyruk yapısını oluşturmak için aşağıdakilerden hangisi kullanılır?
+A) Stack myStack = new Stack(50,3)
+B) Queue myQueue = new Queue(50, 3)
+C) Queue myQueue = new Queue(50, 150)
+D) Queue myQueue = new Queue(50)
+E) Stack myStack = new Stack(50,150)
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Kuyruk istendiği için Queue sınıfı kullanılır. Queue(capacity, growFactor) kurucusunda ilk parametre başlangıç kapasitesini (50), ikinci parametre ise kapasite dolduğunda mevcut kapasitenin kaç katına çıkacağını belirleyen büyüme çarpanını (3) gösterir (50 * 3 = 150).
+- Sonuç: Doğru kullanım Queue myQueue = new Queue(50, 3)'tür (B).
+
+Soru 6:
+Aşağıdakilerden hangisi algoritmanın özelliklerinden biri değildir?
+A) Algoritma, yalnızca sınırlı sayıda komut yürütüldükten sonra durmalıdır.
+B) Algoritma, bir problem çözümünde tamamen belirli bir programlama diline bağlıdır.
+C) Algoritma, bir dizi girdiye uygulanır ve çıktı üretir.
+D) Algoritmanın her adımı benzersiz bir şekilde tanımlanmalıdır.
+E) Algoritmanın adımları kesin olarak belirtilmelidir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Algoritma bir problemi çözmek için izlenen mantıksal adımlar bütünüdür ve belirli bir programlama diline bağlı değildir; herhangi bir dille kodlanabilir.
+- Sonuç: Algoritmanın özelliği olmayan ifade B şıkkındadır.
+
+Soru 7:
+-------, algoritması, listedeki elemanları, ikili olarak yanındaki ile karşılaştırır ve sıralama yapılmak istenen yönde yer değiştirir. Artan sıralama yapılıyorsa büyük olan eleman sağ tarafa, küçük eleman sol tarafa alınarak yerleştirme yapılır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Hızlı sıralama
+B) Ekleme sıralama
+C) Seçerek sıralama
+D) Baloncuk sıralama
+E) Selection sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Komşu elemanları ikili karşılaştırıp yer değiştiren algoritma Baloncuk sıralama (Bubble Sort) algoritmasıdır.
+- Sonuç: Doğru cevap Baloncuk sıralama'dır (D).
+
+Soru 8:
+"------- yöntemi, ögeyi yığından çıkarmak zorunda kalmadan yığının tepesindeki ögenin değerine bakmayı sağlar. Bu yöntem, yığının en üstündeki ögeyi çıkarmadan değerini öğrenmek için kullanılabilir."
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Pop
+B) Clear
+C) Push
+D) Peek
+E) Pull
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Yığının en üstündeki elemanı koleksiyondan çıkarmadan yalnızca değerini okumak için Peek metodu kullanılır (Pop çıkararak döndürür).
+- Sonuç: Doğru cevap Peek'tir (D).
+
+Soru 9:
+Sözlük sınıfında tüm ögeleri kaldırmak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) Count
+B) Clear
+C) Remove
+D) Add
+E) ContainsValue
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Sözlükteki tüm anahtar-değer çiftlerini silip yapıyı boşaltan metot Clear metodudur.
+- Sonuç: Doğru cevap Clear'dır (B).
+
+Soru 10:
+I. Bilgisayardaki dijital verileri depolamayı sağlar.
+II. Veriler üzerinde farklı eylemlerin gerçekleştirilmesini sağlar.
+III. Farklı görevlerin uzay ve zaman karmaşıklığının azalmasını sağlar.
+Veri yapıları ile ilgili olarak yukarıdakilerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Veri yapıları verileri düzenli depolamayı, üzerlerinde işlem yapabilmeyi ve zaman/uzay karmaşıklığını azaltmayı sağlar.
+- Sonuç: I, II ve III'ün tamamı doğrudur (E).
+
+Soru 11:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasında sıralanıyor. Buna göre Algoritmanın çalışma aşamaları aşağıdakilerden hangisinde doğru verilmiştir?
+A) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralama (Selection Sort) her adımda kalan kısımdaki en küçük elemanı bulup sıradaki konumla takas eder:
+  * 1. Adım: En küçük 16 ile baştaki 45 yer değiştirir -> 16 50 33 45 52
+  * 2. Adım: Kalanların en küçüğü 33 ile ikinci sıradaki 50 yer değiştirir -> 16 33 50 45 52
+  * 3. Adım: Kalanların en küçüğü 45 ile üçüncü sıradaki 50 yer değiştirir -> 16 33 45 50 52
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 12:
+Sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagrama ne ad verilir?
+A) Akış şeması
+B) Büyük O notasyonu
+C) Asimptotik analiz
+D) Bağlantı
+E) Alan karmaşıklığı
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Süreç akışını ve dinamik ilişkileri gösteren diyagram Akış şeması'dır.
+- Sonuç: Doğru cevap Akış şeması'dır (A).
+
+Soru 13:
+Tek taraflı veri giriş ve çıkışına izin verir ve verileri sıralı olarak tutar. Yalnızca tepe olarak adlandırılan, en sondan erişilebilen ögelerin bir listesi olarak tanımlanabilir.
+Yukarıda açıklaması verilen veri yapısı türü aşağıdakilerden hangisidir?
+A) Kuyruk
+B) Liste
+C) Ağaç
+D) Yığın
+E) Linkli liste
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Hem ekleme hem de çıkarma işleminin yalnızca tepe (top) adı verilen tek bir uçtan yapıldığı LIFO (Son Giren İlk Çıkar) veri yapısı Yığın (Stack) yapısıdır.
+- Sonuç: Doğru cevap Yığın'dır (D).
+
+Soru 14:
+Algoritmanın çalışma süresi, N kez logaritmik bir işlem gerçekleştirmenin sonucu olarak hesaplanmaktadır. Ortalama hızlı sıralama (quick sort), yığın sıralama (heap sort) ve birleştirme sıralama (merge sort) durumu ------- zaman alan algoritmalara örnek olarak verilebilir.
+Yukarıdaki ifadede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Logaritmik
+B) Kuadratik
+C) Doğrusal
+D) Faktöriyel
+E) Doğrusal Aritmik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? N eleman için log N düzeyinde çalışan Quick Sort, Heap Sort ve Merge Sort O(N log N) karmaşıklığa sahiptir ve bu sınıf Doğrusal Aritmik zaman olarak adlandırılır.
+- Sonuç: Doğru cevap Doğrusal Aritmik'tir (E).
+
+Soru 15:
+Bu algoritma, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Baloncuk sıralama
+C) Seçerek sıralama
+D) Ekleme sıralama
+E) Hızlı sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Sıradaki elemanı alıp solundaki sıralanmış elemanlar arasındaki uygun yere yerleştiren algoritma Ekleme sıralama (Insertion Sort) algoritmasıdır.
+- Sonuç: Doğru cevap Ekleme sıralama'dır (D).
+
+Soru 16:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Pop
+B) ToArray
+C) Contains
+D) Peek
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığında eleman varlığını kontrol edip true/false döndüren metot Contains metodudur.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 17:
+“Belirli bir işlev için büyüme tavanı olarak tanımlanabilir. Bir algoritmanın çalışma zamanının büyüme hızı için bize asimptotik bir üst sınır sağlamaktadır. Yazılım geliştiriciler genellikle bu durum için çözüm üretmektedir.”
+Yukarıda açıklanan algoritmalar için zaman karmaşıklığı durumu aşağıdakilerden hangisidir?
+A) Faktöriyel durum
+B) En kötü durum
+C) Sabit durum
+D) Ortalama durum
+E) En iyi durum
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Çalışma süresi için büyüme tavanı / asimptotik üst sınır ifadesi En kötü durum (Worst-case) karmaşıklığını anlatır.
+- Sonuç: Doğru cevap En kötü durum'dur (B).
+
+Soru 18:
+int [][][] dizi = new int[3][][];
+{
+    new int [][] { {1,5}, {5,3} },
+    new int [][] { {0,4,5}, {8,6,7}, {3,10,15} },
+    new int [][] { {11,44}, {66,77}, {0,6} }
+};
+Yukarıdaki kod bloğunda örneği verilen dizi türü aşağıdakilerden hangisidir?
+A) Tek boyutlu dizi
+B) Üç boyutlu dizi
+C) İki boyutlu dizi
+D) Pürüzlü dizi
+E) Matris dizi
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? C#'ta int[][][] gibi her boyutu ayrı köşeli parantezle tanımlanan ve içindeki alt dizilerin uzunlukları birbirinden farklı olabilen yapılara Pürüzlü dizi (Jagged array — dizi dizisi) denir.
+- Sonuç: Doğru cevap Pürüzlü dizi'dir (D).
+
+Soru 19:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Peek
+B) ToArray
+C) Contains
+D) Pop
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığında eleman varlığını kontrol eden metot Contains metodudur.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 20:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) İngiltere / Türkiye / İtalya / Almanya
+D) Türkiye / Almanya / İngiltere / İtalya
+E) Türkiye / İngiltere / Almanya / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Yığına son eklenen "Almanya" en tepededir; CopyTo yığını tepeden tabana doğru diziye kopyalar ve çıktı Almanya, İtalya, Türkiye, İngiltere sırasıyla oluşur.
+- Sonuç: Doğru seçenek A'dır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 3: DENEME SINAVI 3 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasında sıralanıyor. Buna göre Algoritmanın çalışma aşamaları aşağıdakilerden hangisinde doğru verilmiştir?
+A) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralama her adımda en küçük sayıyı bulup sıradaki konumla takas eder: 1. Adım: 16 50 33 45 52 -> 2. Adım: 16 33 50 45 52 -> 3. Adım: 16 33 45 50 52.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 2:
+------- algoritması, listedeki elemanları, ikili olarak yanındaki ile karşılaştırır ve sıralama yapılmak istenen yönde yer değiştirir. Artan sıralama yapılıyorsa büyük olan eleman sağ tarafa, küçük eleman sol tarafa alınarak yerleştirme yapılır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Baloncuk sıralama
+B) Selection sıralama
+C) Ekleme sıralama
+D) Seçerek sıralama
+E) Hızlı sıralama
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Komşu ikili elemanları karşılaştırıp yer değiştiren algoritma Baloncuk sıralama (Bubble Sort) algoritmasıdır.
+- Sonuç: Doğru cevap Baloncuk sıralama'dır (A).
+
+Soru 3:
+Queue kuyruk = new Queue();
+
+kuyruk.Enqueue("Anadolu");
+kuyruk.Enqueue("Üniversitesi");
+kuyruk.Enqueue("Açıköğretim");
+kuyruk.Enqueue("Fakültesi");
+
+try
+{
+    string metin = kuyruk.Peek();
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(metin+"-");
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(kuyruk.Peek()+"-");
+    Console.Write(kuyruk.Dequeue());
+}
+catch (InvalidOperationException)
+{
+    Console.Write("Kuyruk Boş.");
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Kuyruk Boş.
+B) Anadolu-Üniversitesi-Açıköğretim-Fakültesi
+C) Anadolu-Anadolu-Üniversitesi-Açıköğretim
+D) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim
+E) Anadolu-Anadolu-Açıköğretim-Açıköğretim-Fakültesi
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? FIFO sırasına göre Dequeue() çıkarıp yazdırır, Peek() çıkarmadan okur: Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim çıktısı oluşur.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 4:
+[Akış Diyagramı: Başla -> x, y -> x > y? (Hayır: Sonuç=(x)^2 + (y*0,7) | Evet: Sonuç=(x*0,7) + (y)^2) -> Sonuç -> Bitir]
+Yukarıdaki akış diyagramında "x=5" ve y="20" olduğunda ekran çıktısı kaç olur?
+A) 39
+B) 36
+C) 28
+D) 24
+E) 19
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 5 > 20 koşulu Hayır koluna gider ve 5^2 + (20 * 0,7) = 25 + 14 = 39 hesaplanır.
+- Sonuç: Doğru cevap 39'dur (A).
+
+Soru 5:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Ekleme sıralama
+B) Baloncuk sıralama
+C) Rastgele sıralama
+D) Seçerek sıralama
+E) Hızlı sıralama
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Pivot seçerek diziyi pivottan küçük ve büyük gruplara ayırıp özyinelemeli sıralayan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (E).
+
+Soru 6:
+Algoritmanın çalışma süresi, N kez logaritmik bir işlem gerçekleştirmenin sonucu olarak hesaplanmaktadır. Ortalama hızlı sıralama (quick sort), yığın sıralama (heap sort) ve birleştirme sıralama (merge sort) durumu ------- zaman alan algoritmalara örnek olarak verilebilir.
+Yukarıdaki ifadede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Logaritmik
+B) Kuadratik
+C) Doğrusal
+D) Faktöriyel
+E) Doğrusal Aritmik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? N * log N = O(N log N) karmaşıklığına sahip algoritmalar Doğrusal Aritmik zamanlıdır.
+- Sonuç: Doğru cevap Doğrusal Aritmik'tir (E).
+
+Soru 7:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Dizi
+B) Graf
+C) Yığın
+D) Kuyruk
+E) Linkli liste
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dizi, Linkli liste, Yığın ve Kuyruk doğrusal yapılarken Graf doğrusal olmayan bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 8:
+Tek taraflı veri giriş ve çıkışına izin verir ve verileri sıralı olarak tutar. Yalnızca tepe olarak adlandırılan, en sondan erişilebilen ögelerin bir listesi olarak tanımlanabilir.
+Yukarıda açıklaması verilen veri yapısı türü aşağıdakilerden hangisidir?
+A) Kuyruk
+B) Liste
+C) Ağaç
+D) Yığın
+E) Linkli liste
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Yalnızca tepe (top) noktasından ekleme ve çıkarma yapılan LIFO yapısı Yığın (Stack) yapısıdır.
+- Sonuç: Doğru cevap Yığın'dır (D).
+
+Soru 9:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralamasında 1. Adım: 26 45 22 15 7 -> 2. Adım: 22 26 45 15 7 -> 3. Adım: 15 22 26 45 7 şeklinde ilerlenir.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 10:
+Aşağıdaki C# veri tiplerinden hangisi gerçek sayı türlerinden biridir?
+A) long
+B) int
+C) float
+D) let
+E) short
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ondalıklı/gerçek sayılar için kullanılan veri tipi float'tır.
+- Sonuç: Doğru cevap float'tır (C).
+
+Soru 11:
+Yığının içerisindeki tüm elemanları temizlememiz gereken durumlarda, eleman sayısı kadar ------- işlemi uygulamak yerine ------- yöntemi uygulanabilir.
+Yukarıdaki boşluğu aşağıdakilerden hangisi sırasıyla ve doğru şekilde tamamlar?
+A) Pop - Clear
+B) Peek - Clear
+C) Push - Peek
+D) Clear - Pop
+E) Push - Pop
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Tek tek Pop yapmak yerine tüm yığını boşaltmak için Clear kullanılır.
+- Sonuç: Doğru cevap Pop - Clear'dır (A).
+
+Soru 12:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Çarşamba / Cumartesi
+C) Pazartesi / Çarşamba / Pazar
+D) Salı / Çarşamba / Cumartesi
+E) Pazartesi / Salı / Çarşamba
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 0 tabanlı indekslemeye göre [1] Salı, [3] Perşembe, [6] Pazar değerini yazdırır.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 13:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Cumartesi
+E) Pazartesi / Çarşamba / Pazar
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe ve [6] Pazar elemanlarını ekrana yazdırır.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 14:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Push
+B) Peek
+C) Contains
+D) Pop
+E) ToArray
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığın içinde öğenin bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 15:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Yığın
+B) Graf
+C) Dizi
+D) Linkli liste
+E) Kuyruk
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Graf doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 16:
+Hızlı sıralama algoritmasının bir dizi n öğeyi sıralamak için en kötü durum zaman karmaşıklığı aşağıdakilerden hangisidir?
+A) O(n)
+B) O(n^2)
+C) O(nlogn)
+D) O(logn)
+E) O(n^3)
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Hızlı sıralama (Quick Sort) ortalama durumda O(n log n) çalışır; ancak en kötü durumda (dizi zaten sıralıyken uçtaki elemanın sürekli pivot seçilmesi gibi dengesiz bölünmelerde) O(n^2) zaman karmaşıklığına ulaşır.
+- Sonuç: En kötü durum karmaşıklığı O(n^2)'dir (B).
+
+Soru 17:
+Aşağıdakilerden hangisi algoritmanın özelliklerinden biri değildir?
+A) Algoritma, yalnızca sınırlı sayıda komut yürütüldükten sonra durmalıdır.
+B) Algoritma, bir problem çözümünde tamamen belirli bir programlama diline bağlıdır.
+C) Algoritma, bir dizi girdiye uygulanır ve çıktı üretir.
+D) Algoritmanın her adımı benzersiz bir şekilde tanımlanmalıdır.
+E) Algoritmanın adımları kesin olarak belirtilmelidir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Algoritma belirli bir programlama diline bağlı değildir; dilden bağımsız mantıksal adımlar bütünüdür.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 18:
+int[, ,] sayilar = new int[3, 4, 5];
+Yukarıda C# dilinde tanımlanan dizinin boyutu aşağıdakilerden hangisidir?
+A) 2
+B) 3
+C) 4
+D) 7
+E) 9
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? int[, ,] ifadesinde 2 virgül bulunduğundan dizi 3 boyutludur.
+- Sonuç: Doğru cevap 3'tür (B).
+
+Soru 19:
+I. Kuyruk yapısı, her zaman önce giren verinin önce çıktığı bir mantıkla çalışır.
+II. Kuyruğa yeni bir öge eklendiğinde listenin önüne eklenir.
+III. Kuyruklar, öğeleri oluştukları sırayla depolamak için kullanılır.
+Kuyruk(Queue) yapısı ile ilgili yukarıdakilerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Kuyruk FIFO (önce giren önce çıkar — I doğru) mantığıyla çalışır ve öğeleri oluş sırasıyla depolar (III doğru). Yeni öğe listenin önüne değil sonuna (arkasına) eklenir (II yanlış).
+- Sonuç: I ve III doğrudur (D).
+
+Soru 20:
+Bu algoritma, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Baloncuk sıralama
+C) Seçerek sıralama
+D) Ekleme sıralama
+E) Hızlı sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Sıradaki elemanı solundaki sıralı elemanlar arasındaki doğru yere yerleştiren algoritma Ekleme sıralama'dır.
+- Sonuç: Doğru cevap Ekleme sıralama'dır (D).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 4: DENEME SINAVI 4 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) İngiltere / Türkiye / İtalya / Almanya
+D) Türkiye / Almanya / İngiltere / İtalya
+E) Türkiye / İngiltere / Almanya / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Stack LIFO yapısında olduğundan son eklenen "Almanya" en üsttedir ve CopyTo yığını tepeden tabana kopyalar: Almanya, İtalya, Türkiye, İngiltere.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 2:
+Bu algoritma, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Baloncuk sıralama
+C) Seçerek sıralama
+D) Ekleme sıralama
+E) Hızlı sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Sıradaki elemanı solundaki sıralanmış kısma araya sokan algoritma Ekleme sıralama'dır.
+- Sonuç: Doğru cevap Ekleme sıralama'dır (D).
+
+Soru 3:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Dizi listesinde kaç elemanın saklanabileceğini
+B) Ögenin dizi listesindeki ilk bulunduğu konumu
+C) Ögenin son bulunduğu dizin değerini
+D) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? C# ArrayList yapısında Count özelliği liste içinde o anda fiilen depolanan eleman sayısını döndürür (Capacity ise toplam kapasiteyi verir).
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 4:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Kuyruk
+B) Linkli liste
+C) Dizi
+D) Graf
+E) Yığın
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Graf düğümler ve kenarlardan oluşan doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (D).
+
+Soru 5:
+Aşağıda sözlük veri yapısı ile ilgili bir kod bloğu verilmiştir.
+
+var sehirler = new Dictionary<string, string> ()
+{
+    {"Türkiye", "Ankara, İstanbul, Eskişehir"},
+    {"İngiltere", "London, Manchester, Birmingham"},
+    {"Hindistan", "Mumbai, New Delhi, Pune"},
+    {"Amerika", "Chicago, New York, Washington"},
+    {"Çin", "Pekin, Vuhan, Şanghay"}
+};
+
+foreach(var kvp in sehirler )
+    Console.WriteLine("Anahtar: {0}, Değer: {1}", kvp.Key, kvp.Value);
+
+Buna göre aşağıdaki anahtar değer eşleşmelerinden hangisi yanlıştır?
+A) Anahtar: Amerika, Değer: Chicago, New York, Washington
+B) Anahtar: İngiltere, Değer: London, Manchester, Birmingham
+C) Anahtar: Çin, Değer: Pekin, Vuhan, Şanghay
+D) Anahtar: Türkiye, Değer: Ankara, İstanbul, Eskişehir
+E) Anahtar: Hindistan, Değer: New Delhi, Pune
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Kodda "Hindistan" anahtarına karşılık gelen değer "Mumbai, New Delhi, Pune" şeklindedir; E şıkkında "Mumbai" şehri eksik bırakılmıştır.
+- Sonuç: Yanlış eşleşme E şıkkındadır.
+
+Soru 6:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) Türkiye / İngiltere / Almanya / İtalya
+D) İngiltere / Türkiye / İtalya / Almanya
+E) Türkiye / Almanya / İngiltere / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? LIFO prensibine göre çıktı Almanya, İtalya, Türkiye, İngiltere sırasıyla oluşur.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 7:
+C#'ta başlangıç kapasitesi 50 eleman olan ve kapasitesi dolduğunda bir sonraki kapasitesinin 150 eleman olması istenen kuyruk yapısını oluşturmak için aşağıdakilerden hangisi kullanılır?
+A) Stack myStack = new Stack(50,150)
+B) Stack myStack = new Stack(50,3)
+C) Queue myQueue = new Queue(50)
+D) Queue myQueue = new Queue(50, 3)
+E) Queue myQueue = new Queue(50, 150)
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Başlangıç kapasitesi 50 ve büyüme çarpanı 3 olan Queue(50, 3) tanımlaması dolduğunda kapasiteyi 50 * 3 = 150 elemana çıkarır.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 8:
+[Akış Diyagramı: Başla -> x, y -> x > y? (Hayır: Sonuç=(x)^2 + (y*0,7) | Evet: Sonuç=(x*0,7) + (y)^2) -> Sonuç -> Bitir]
+Yukarıdaki akış diyagramında "x=5" ve y="20" olduğunda ekran çıktısı kaç olur?
+A) 39
+B) 36
+C) 28
+D) 24
+E) 19
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 5 > 20 koşulu Hayır koluna gider ve 5^2 + (20 * 0,7) = 39 bulunur.
+- Sonuç: Doğru cevap 39'dur (A).
+
+Soru 9:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Cumartesi
+E) Pazartesi / Çarşamba / Pazar
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 0 tabanlı indekslemeye göre [1] Salı, [3] Perşembe, [6] Pazar elemanlarını verir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 10:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralamasında sırayla 26 45 22 15 7 -> 22 26 45 15 7 -> 15 22 26 45 7 adımları oluşur.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 11:
+Ekleme sıralama algoritması, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıdaki açıklamaya göre, ekleme sıralama algoritmasının BigO notasyonuna göre karmaşıklığı aşağıdakilerden hangisidir?
+A) n^2
+B) n
+C) n^3
+D) n/2
+E) n*2
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? İç içe iki döngü yapısı nedeniyle Ekleme sıralamasının zaman karmaşıklığı O(n^2) olur.
+- Sonuç: Doğru cevap n^2'dir (A).
+
+Soru 12:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Baloncuk sıralama
+B) Ekleme sıralama
+C) Rastgele sıralama
+D) Hızlı sıralama
+E) Seçerek sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Pivot eleman etrafında bölerek özyinelemeli sıralama yapan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (D).
+
+Soru 13:
+Aşağıdakilerden hangisi ekleme sıralama algoritması için doğrudur?
+A) Ekleme sıralama, sıralı bir diziyi baştan sona tarayarak yeni elemanlar ekler.
+B) Algoritma, sıralama işlemini bitirene kadar tüm elemanları aynı anda karşılaştırır.
+C) Ekleme sıralama algoritması, her adımda dizinin en büyük elemanını bulur.
+D) Bu algoritma, rastgele dizideki elemanları sol taraftan başlayarak, sıradaki elemanı önceki elemanlar arasındaki uygun yere yerleştirir.
+E) Ekleme sıralama, yalnızca tek bir döngü kullanarak çalışır.
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralaması soldan sağa ilerleyerek sıradaki elemanı önceki elemanlar arasındaki doğru yere yerleştirir.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 14:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Yığın
+B) Graf
+C) Dizi
+D) Linkli liste
+E) Kuyruk
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Graf doğrusal olmayan (non-linear) veri yapısı sınıfındandır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 15:
+Aşağıdaki C# veri tiplerinden hangisi gerçek sayı türlerinden biridir?
+A) long
+B) int
+C) float
+D) let
+E) short
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Gerçek (ondalıklı) sayı veri tiplerinden biri float'tır.
+- Sonuç: Doğru cevap float'tır (C).
+
+Soru 16:
+int, string veya kullanıcı tanımlı bir sınıf gibi aynı türden birçok değişkeni saklamak için kullanılabilen bir veri yapısıdır. Eleman sayısı ilk değer atama işleminden sonra değiştirilemez.
+Yukarıda açıklaması verilen veri yapısı aşağıdakilerden hangisidir?
+A) Küme
+B) Hashtable
+C) Ağaç
+D) Dizi
+E) Sözlük
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Sabit boyutlu, aynı türden elemanları ardışık tutan yapı Dizi'dir.
+- Sonuç: Doğru cevap Dizi'dir (D).
+
+Soru 17:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Ekleme sıralama
+B) Baloncuk sıralama
+C) Rastgele sıralama
+D) Seçerek sıralama
+E) Hızlı sıralama
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Pivot tabanlı böl-ve-yönet mantığıyla özyinelemeli çalışan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (E).
+
+Soru 18:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Seçerek sıralama
+C) Ekleme sıralama
+D) Baloncuk sıralama
+E) Hızlı sıralama
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Pivot seçip iki gruba ayırarak özyinelemeli sıralama yapan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (E).
+
+Soru 19:
+Veri tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?
+A) Değer tutabilir ama veri tutamaz.
+B) Belirli bir değişkene yalnızca verilen veri türünün değerlerinin atanabileceğini belirtir.
+C) Yığın, kuyruk, ağaç örnek verilebilir.
+D) Zaman karmaşıklığı yoktur.
+E) Yalnızca depolanabilecek veri türünü temsil ettiği için verilerin değeri saklanmaz.
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Veri tipi (int, float vb.) değişkenin alacağı değer türünü tanımlayan soyut kuraldır. Yığın, kuyruk ve ağaç birer veri tipi değil, verileri bellekte organize eden veri yapılarıdır.
+- Sonuç: Yanlış olan ifade C şıkkındadır.
+
+Soru 20:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin son bulunduğu dizin değerini
+B) Dizi listesinde kaç elemanın saklanabileceğini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Ögenin dizi listesindeki ilk bulunduğu konumu
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede o anda fiilen depolanan eleman sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 5: DENEME SINAVI 5 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Bu algoritma, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Rastgele sıralama
+B) Baloncuk sıralama
+C) Seçerek sıralama
+D) Ekleme sıralama
+E) Hızlı sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Sıradaki elemanı solundaki düzenlenmiş elemanlar arasında uygun konuma yerleştiren algoritma Ekleme sıralama'dır.
+- Sonuç: Doğru cevap Ekleme sıralama'dır (D).
+
+Soru 2:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Dizi
+B) Graf
+C) Yığın
+D) Kuyruk
+E) Linkli liste
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Graf doğrusal olmayan (non-linear) bir veri yapısıdır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 3:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Baloncuk sıralama
+B) Ekleme sıralama
+C) Rastgele sıralama
+D) Hızlı sıralama
+E) Seçerek sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Pivot eleman belirleyip özyinelemeli olarak alt parçalara ayırarak sıralayan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (D).
+
+Soru 4:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin son bulunduğu dizin değerini
+B) Dizi listesinde kaç elemanın saklanabileceğini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Ögenin dizi listesindeki ilk bulunduğu konumu
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 5:
+Hızlı sıralama algoritmasının bir dizi n öğeyi sıralamak için en kötü durum zaman karmaşıklığı aşağıdakilerden hangisidir?
+A) O(n)
+B) O(n^2)
+C) O(nlogn)
+D) O(logn)
+E) O(n^3)
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dengesiz bölünme durumunda Hızlı sıralama n derinliğe iner ve O(n^2) zaman karmaşıklığına ulaşır.
+- Sonuç: Doğru cevap O(n^2)'dir (B).
+
+Soru 6:
+Aşağıdakilerden hangisi algoritmanın özelliklerinden biri değildir?
+A) Algoritma, yalnızca sınırlı sayıda komut yürütüldükten sonra durmalıdır.
+B) Algoritma, bir problem çözümünde tamamen belirli bir programlama diline bağlıdır.
+C) Algoritma, bir dizi girdiye uygulanır ve çıktı üretir.
+D) Algoritmanın her adımı benzersiz bir şekilde tanımlanmalıdır.
+E) Algoritmanın adımları kesin olarak belirtilmelidir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Algoritma belirli bir programlama diline bağımlı değildir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 7:
+Veri tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?
+A) Değer tutabilir ama veri tutamaz.
+B) Belirli bir değişkene yalnızca verilen veri türünün değerlerinin atanabileceğini belirtir.
+C) Yığın, kuyruk, ağaç örnek verilebilir.
+D) Zaman karmaşıklığı yoktur.
+E) Yalnızca depolanabilecek veri türünü temsil ettiği için verilerin değeri saklanmaz.
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığın, kuyruk ve ağaç veri tipi değil, veri yapılarıdır.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 8:
+C# dilinde Queue nesnesi kullanılarak yeni bir kuyruk oluşturulduğunda ve herhangi bir kapasite belirtilmediğinde, kuyruğun varsayılan başlangıç eleman kapasitesi kaçtır?
+A) 10
+B) 20
+C) 25
+D) 32
+E) 64
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? C# System.Collections.Queue sınıfında parametresiz kurucu metot çağrıldığında varsayılan başlangıç kapasitesi 32 olarak ayarlanır (Stack için bu değer 10'dur).
+- Sonuç: Doğru cevap 32'dir (D).
+
+Soru 9:
+int, string veya kullanıcı tanımlı bir sınıf gibi aynı türden birçok değişkeni saklamak için kullanılabilen bir veri yapısıdır. Eleman sayısı ilk değer atama işleminden sonra değiştirilemez.
+Yukarıda açıklaması verilen veri yapısı aşağıdakilerden hangisidir?
+A) Küme
+B) Hashtable
+C) Ağaç
+D) Dizi
+E) Sözlük
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Aynı veri tipinden öğeleri bellekte ardışık tutan ve eleman sayısı sabit kalan veri yapısı Dizi'dir.
+- Sonuç: Doğru cevap Dizi'dir (D).
+
+Soru 10:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Push
+B) Peek
+C) Contains
+D) Pop
+E) ToArray
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Öğenin yığında bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 11:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasına göre küçükten büyüğe doğru sıralanıyor. Buna göre algoritmanın çalışma aşamaları aşağıdakilerin hangisinde doğru verilmiştir?
+A) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralamada her adımda en küçük sayı başa takas edilir: 16 50 33 45 52 -> 16 33 50 45 52 -> 16 33 45 50 52.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 12:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Pazartesi / Çarşamba / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Pazartesi / Çarşamba / Cumartesi
+D) Salı / Çarşamba / Cumartesi
+E) Salı / Perşembe / Pazar
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe ve [6] Pazar değerlerini verir.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 13:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) İngiltere / Türkiye / İtalya / Almanya
+D) Türkiye / Almanya / İngiltere / İtalya
+E) Türkiye / İngiltere / Almanya / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? LIFO sırasıyla yığın tepeden tabana kopyalanır: Almanya, İtalya, Türkiye, İngiltere.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 14:
+-------, sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagram için kullanılan bir terimdir. Karmaşık bir sistemi yapılandırmak ve sıralamak ya da ögelerin altında yatan yapıyı ve bunların etkileşimini ortaya çıkarmak için kullanılır.
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Veri yapısı
+B) Algoritma
+C) Akış şeması
+D) Program
+E) İşlem
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Sistemdeki akışı ve dinamik ilişkileri gösteren diyagram Akış şeması'dır.
+- Sonuç: Doğru cevap Akış şeması'dır (C).
+
+Soru 15:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Ekleme sıralama
+B) Baloncuk sıralama
+C) Rastgele sıralama
+D) Seçerek sıralama
+E) Hızlı sıralama
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Pivot etrafında bölerek özyinelemeli sıralama yapan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (E).
+
+Soru 16:
+-------, sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagram için kullanılan bir terimdir. Karmaşık bir sistemi yapılandırmak ve sıralamak ya da ögelerin altında yatan yapıyı ve bunların etkileşimini ortaya çıkarmak için kullanılır.
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Program
+B) Algoritma
+C) Akış şeması
+D) İşlem
+E) Veri yapısı
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Akış ve dinamik ilişkileri temsil eden diyagram Akış şeması'dır.
+- Sonuç: Doğru cevap Akış şeması'dır (C).
+
+Soru 17:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Cumartesi
+E) Pazartesi / Çarşamba / Pazar
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe, [6] Pazar değerini verir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 18:
+Kuyruk (Queue) yapısının temel çalışma mantığı aşağıdakilerden hangisidir?
+A) Son Giren İlk Çıkar (LIFO)
+B) Rastgele Erişim
+C) İlk Giren İlk Çıkar (FIFO)
+D) Yalnızca Push ve Pop işlemleri
+E) Tek taraflı veri girişi
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Kuyruk yapısında ilk eklenen eleman ilk çıkar; bu prensibe İlk Giren İlk Çıkar (FIFO) denir (LIFO yığın yapısına aittir).
+- Sonuç: Doğru cevap C şıkkındadır.
+
+Soru 19:
+Bir nesne hakkındaki tüm niteliksel ve niceliksel değişkenlerin sayısal değeri olduğu söylenen ve tek başlarına anlam ifade etmeyip bilginin ham maddesi olarak görülen kavram aşağıdakilerden hangisidir?
+A) Sistem
+B) Program
+C) Bilgi
+D) Algoritma
+E) Veri
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Tek başına işlenmemiş ham halde duran ve bilginin ham maddesi kabul edilen kavram Veri'dir (işlenip anlam kazandığında Bilgi olur).
+- Sonuç: Doğru cevap Veri'dir (E).
+
+Soru 20:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasında sıralanıyor. Buna göre Algoritmanın çalışma aşamaları aşağıdakilerden hangisinde doğru verilmiştir?
+A) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralamada en küçük eleman sıradaki konumla takas edilir: 16 50 33 45 52 -> 16 33 50 45 52 -> 16 33 45 50 52.
+- Sonuç: Doğru seçenek E'dir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 6: DENEME SINAVI 6 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+int[, ,] sayilar = new int[3, 4, 5];
+Yukarıda C# dilinde tanımlanan dizinin boyutu aşağıdakilerden hangisidir?
+A) 2
+B) 3
+C) 4
+D) 7
+E) 9
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? int[, ,] tanımında 2 virgül bulunduğundan dizi 3 boyutludur.
+- Sonuç: Doğru cevap 3'tür (B).
+
+Soru 2:
+- En üstteki ögeyi yığından çıkarmak için RemoveAt metodunu çağırır.
+- Index değişkenini 1 azaltır.
+- Yığından çıkarılan nesneyi döndürür.
+Yığın sınıflarında yukarıdaki işlemleri gerçekleştiren yöntem aşağıdakilerden hangisidir?
+A) Peek
+B) Pop
+C) Count
+D) Clear
+E) Constructor
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Tepedeki öğeyi silip indeksi 1 azaltan ve çıkarılan nesneyi döndüren metot Pop'tur.
+- Sonuç: Doğru cevap Pop'tur (B).
+
+Soru 3:
+Queue kuyruk = new Queue();
+
+kuyruk.Enqueue("Anadolu");
+kuyruk.Enqueue("Üniversitesi");
+kuyruk.Enqueue("Açıköğretim");
+kuyruk.Enqueue("Fakültesi");
+
+try
+{
+    string metin = kuyruk.Peek();
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(metin+"-");
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(kuyruk.Peek()+"-");
+    Console.Write(kuyruk.Dequeue());
+}
+catch (InvalidOperationException)
+{
+    Console.Write("Kuyruk Boş.");
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Kuyruk Boş.
+B) Anadolu-Üniversitesi-Açıköğretim-Fakültesi
+C) Anadolu-Anadolu-Üniversitesi-Açıköğretim
+D) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim
+E) Anadolu-Anadolu-Açıköğretim-Açıköğretim-Fakültesi
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? FIFO prensibine göre çıktı Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim olur.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 4:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Baloncuk sıralama
+B) Ekleme sıralama
+C) Rastgele sıralama
+D) Hızlı sıralama
+E) Seçerek sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Pivot eleman seçerek özyinelemeli bölme yapan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (D).
+
+Soru 5:
+-------, sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagram için kullanılan bir terimdir. Karmaşık bir sistemi yapılandırmak ve sıralamak ya da ögelerin altında yatan yapıyı ve bunların etkileşimini ortaya çıkarmak için kullanılır.
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Program
+B) Algoritma
+C) Akış şeması
+D) İşlem
+E) Veri yapısı
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Akış ve dinamik ilişkileri temsil eden diyagram Akış şeması'dır.
+- Sonuç: Doğru cevap Akış şeması'dır (C).
+
+Soru 6:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Dizi listesinde kaç elemanın saklanabileceğini
+B) Ögenin dizi listesindeki ilk bulunduğu konumu
+C) Ögenin son bulunduğu dizin değerini
+D) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 7:
+Bilgisayar endüstrisinin başlangıcından bu yana depolanan veriler üzerinde en çok uygulanan iki temel işlem aşağıdakilerden hangisidir?
+A) Sıkıştırma ve şifreleme işlemleri
+B) Güncelleme ve yedekleme işlemleri
+C) Sıralama ve arama işlemleri
+D) Veri madenciliği ve modelleme işlemleri
+E) Doğrulama ve iletim işlemleri
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Depolanan veriler üzerinde en çok uygulanan iki temel işlem veriyi düzene sokma (sıralama) ve istenen kayda erişme (arama) işlemleridir.
+- Sonuç: Doğru cevap Sıralama ve arama işlemleri'dir (C).
+
+Soru 8:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Pazartesi / Çarşamba / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Pazartesi / Çarşamba / Cumartesi
+D) Salı / Çarşamba / Cumartesi
+E) Salı / Perşembe / Pazar
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe, [6] Pazar elemanlarını verir.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 9:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Pazartesi / Salı / Çarşamba
+B) Salı / Perşembe / Pazar
+C) Salı / Çarşamba / Cumartesi
+D) Pazartesi / Çarşamba / Pazar
+E) Pazartesi / Çarşamba / Cumartesi
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe ve [6] Pazar değerlerini verir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 10:
+[Venn Şeması: A ve B kesişen iki kümeden yalnızca B'ye ait olan sağ hilal bölgesi taralıdır]
+Yukarıdaki şekilde koyu renkli bölgenin gösterimi aşağıdakilerden hangisidir?
+A) A \ B
+B) A ∩ B
+C) B \ A
+D) A Δ B
+E) A ∪ B
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? B kümesinde bulunup A kümesinde bulunmayan (kesişim dışındaki B bölgesi) fark kümesi B \ A olarak gösterilir.
+- Sonuç: Doğru cevap B \ A'dır (C).
+
+Soru 11:
+Yığın veri yapısında, en üstteki/en öndeki ögeyi veri yapısından çıkarmadan yalnızca değerini öğrenmek için kullanılan yöntem aşağıdakilerden hangisidir?
+A) Pop
+B) Push
+C) Clear
+D) Dequeue
+E) Peek
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Öğeyi çıkarmadan yalnızca değerine bakmayı sağlayan yöntem Peek yöntemidir.
+- Sonuç: Doğru cevap Peek'tir (E).
+
+Soru 12:
+C#'ta başlangıç kapasitesi 50 eleman olan ve kapasitesi dolduğunda bir sonraki kapasitesinin 150 eleman olması istenen kuyruk yapısını oluşturmak için aşağıdakilerden hangisi kullanılır?
+A) Stack myStack = new Stack(50,3)
+B) Queue myQueue = new Queue(50, 3)
+C) Queue myQueue = new Queue(50, 150)
+D) Queue myQueue = new Queue(50)
+E) Stack myStack = new Stack(50,150)
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Başlangıç kapasitesi 50 ve büyüme çarpanı 3 olan Queue(50, 3) tanımlaması dolduğunda 50 * 3 = 150 kapasiteye ulaşır.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 13:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralamasında 26 45 22 15 7 -> 22 26 45 15 7 -> 15 22 26 45 7 adımları izlenir.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 14:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Pop
+B) ToArray
+C) Contains
+D) Peek
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Öğenin yığında bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 15:
+-En üstteki ögeyi yığından çıkarmak için RemoveAt metodunu çağırır.
+-Index değişkenini 1 azaltır.
+-Yığından çıkarılan nesneyi döndürür.
+Yığın sınıflarında yukarıdaki işlemleri gerçekleştiren yöntem aşağıdakilerden hangisidir?
+A) Constructor
+B) Clear
+C) Pop
+D) Peek
+E) Count
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Tepedeki öğeyi çıkarıp indeksi 1 azaltan ve nesneyi döndüren metot Pop'tur.
+- Sonuç: Doğru cevap Pop'tur (C).
+
+Soru 16:
+Aşağıdakilerden hangisi küme veri yapısının (Set) temel matematiksel modelleri ve işlemlerinden biri değildir?
+A) Simetrik fark
+B) Birleştirme
+C) Sıralama
+D) Çıkarma
+E) Kesişme
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Küme (Set) sırasız ve benzersiz elemanlardan oluşur; Birleştirme, Kesişme, Çıkarma ve Simetrik fark temel küme işlemleridir ancak Sıralama küme modelinin temel işlemi değildir.
+- Sonuç: Doğru cevap Sıralama'dır (C).
+
+Soru 17:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin dizi listesindeki ilk bulunduğu konumu
+B) Ögenin son bulunduğu dizin değerini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Dizi listesinde kaç elemanın saklanabileceğini
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan eleman sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 18:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Push
+B) Peek
+C) Contains
+D) Pop
+E) ToArray
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yığında eleman arama/bulunma kontrolü Contains metoduyla yapılır.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 19:
+Aşağıdakilerden hangisi algoritmanın özelliklerinden biri değildir?
+A) Algoritma, yalnızca sınırlı sayıda komut yürütüldükten sonra durmalıdır.
+B) Algoritma, bir problem çözümünde tamamen belirli bir programlama diline bağlıdır.
+C) Algoritma, bir dizi girdiye uygulanır ve çıktı üretir.
+D) Algoritmanın her adımı benzersiz bir şekilde tanımlanmalıdır.
+E) Algoritmanın adımları kesin olarak belirtilmelidir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Algoritma belirli bir programlama diline bağlı değildir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 20:
+-------, algoritması, listedeki elemanları, ikili olarak yanındaki ile karşılaştırır ve sıralama yapılmak istenen yönde yer değiştirir. Artan sıralama yapılıyorsa büyük olan eleman sağ tarafa, küçük eleman sol tarafa alınarak yerleştirme yapılır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Hızlı sıralama
+B) Ekleme sıralama
+C) Seçerek sıralama
+D) Baloncuk sıralama
+E) Selection sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Yan yana ikili elemanları karşılaştırıp yer değiştiren algoritma Baloncuk sıralama'dır.
+- Sonuç: Doğru cevap Baloncuk sıralama'dır (D).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 7: DENEME SINAVI 7 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+"------- yöntemi, ögeyi yığından çıkarmak zorunda kalmadan yığının tepesindeki ögenin değerine bakmayı sağlar. Bu yöntem, yığının en üstündeki ögeyi çıkarmadan değerini öğrenmek için kullanılabilir."
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Pop
+B) Clear
+C) Push
+D) Peek
+E) Pull
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Yığının en üstündeki öğeyi çıkarmadan değerini öğrenmek için Peek metodu kullanılır.
+- Sonuç: Doğru cevap Peek'tir (D).
+
+Soru 2:
+Bir nesne hakkındaki tüm niteliksel ve niceliksel değişkenliklerin sayısal değeri olduğu söylenen ve tek başlarına anlam ifade etmeyip bilginin ham maddesi olarak görülen kavram aşağıdakilerden hangisidir?
+A) Sistem
+B) Program
+C) Bilgi
+D) Algoritma
+E) Veri
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? İşlenmemiş ham halde duran ve bilginin ham maddesi kabul edilen kavram Veri'dir.
+- Sonuç: Doğru cevap Veri'dir (E).
+
+Soru 3:
+I. Bilgisayardaki dijital verileri depolamayı sağlar.
+II. Veriler üzerinde farklı eylemlerin gerçekleştirilmesini sağlar.
+III. Farklı görevlerin uzay ve zaman karmaşıklığının azalmasını sağlar.
+Veri yapıları ile ilgili olarak yukarıdakilerden hangisi/hangileri doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) II ve III
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Veri yapıları verileri depolamayı, üzerlerinde eylemler gerçekleştirmeyi ve zaman/uzay karmaşıklığını azaltmayı sağlar.
+- Sonuç: Üç ifade de doğrudur (E).
+
+Soru 4:
+Aşağıdakilerden hangisi doğrusal olmayan veri yapısı sınıflarından biridir?
+A) Yığın
+B) Graf
+C) Dizi
+D) Linkli liste
+E) Kuyruk
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Graf doğrusal olmayan (non-linear) veri yapısı sınıflarındandır.
+- Sonuç: Doğru cevap Graf'tır (B).
+
+Soru 5:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin dizi listesindeki ilk bulunduğu konumu
+B) Ögenin son bulunduğu dizin değerini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Dizi listesinde kaç elemanın saklanabileceğini
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 6:
+“-------, cebirsel terimler kullanarak kodun karmaşıklığının açıklanmasıdır. Bir algoritmanın performansını veya zaman karmaşıklığını hesaplamak için kullanılır.”
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Uzay karmaşıklığı
+B) O(n^2) karmaşıklığı
+C) Sabit zaman karmaşıklığı
+D) Büyük O notasyonu
+E) Alan karmaşıklığı
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Algoritmaların girdi boyutu büyüdüğünde zaman/kaynak karmaşıklığını cebirsel terimlerle ifade eden genel gösterim Büyük O notasyonu (Big-O Notation) olarak adlandırılır.
+- Sonuç: Doğru cevap Büyük O notasyonu'dur (D).
+
+Soru 7:
+Hash tablosunun en önemli varsayımlarından biri; Anahtara dayalı bir Değer için çok hızlı arama yapabilen, O(1) işlem karmaşıklığında arama işlemi yapabilmesi gerekmektedir. Bu amaca ulaşmak için ------ kullanılmaktadır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Değer (Value)
+B) Anahtar (Key)
+C) Sözlük (Dictionary)
+D) Hash Fonksiyonu (Hash Function)
+E) Hashtable Sınıfı
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Anahtarı (Key) doğrudan bellek indeksine dönüştürerek O(1) sabit zamanda erişim sağlayan mekanizma Hash Fonksiyonu (Hash Function)'dır.
+- Sonuç: Doğru cevap D şıkkındadır.
+
+Soru 8:
+I. Seçerek sıralama algoritması, her adımda dizinin en küçük elemanını bulur.
+II. n elemana sahip dizide n tekrar yapılarak işlem tamamlanır.
+III. Algoritma yalnızca tek bir döngü kullanır.
+Yukarıdakilerden hangisi/hangileri seçerek sıralama algoritması için doğrudur?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralama her adımda en küçük elemanı bulur (I doğru) ve n elemanlı dizide n tekrarlı geçiş mantığıyla tamamlanır (II doğru); ancak iç içe iki döngü kullandığından III yanlıştır.
+- Sonuç: I ve II doğrudur (C).
+
+Soru 9:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) İngiltere / Türkiye / İtalya / Almanya
+D) Türkiye / Almanya / İngiltere / İtalya
+E) Türkiye / İngiltere / Almanya / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? LIFO sırasıyla yığın tepeden tabana kopyalanır: Almanya, İtalya, Türkiye, İngiltere.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 10:
+using System;
+using System.Collections;
+class GFG {
+    public static void Main()
+    {
+        Stack myStack = new Stack();
+        myStack.Push("İngiltere");
+        myStack.Push("Türkiye");
+        myStack.Push("İtalya");
+        myStack.Push("Almanya");
+        string[] array = new string [myStack.Count];
+        myStack.CopyTo(array, 0);
+        for (int i = 0; i < array.Length; i++)
+        {
+            Console.WriteLine(array[i]);
+        }
+    }
+}
+Yukarıdaki kod bloğunun çıktısı aşağıdakilerden hangisidir?
+A) Almanya / İtalya / Türkiye / İngiltere
+B) Almanya / İngiltere / Türkiye / İtalya
+C) Türkiye / İngiltere / Almanya / İtalya
+D) İngiltere / Türkiye / İtalya / Almanya
+E) Türkiye / Almanya / İngiltere / İtalya
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? LIFO prensibine göre çıktı Almanya, İtalya, Türkiye, İngiltere olur.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 11:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Pop
+B) ToArray
+C) Contains
+D) Peek
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Öğenin yığında bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 12:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralaması adımları: 26 45 22 15 7 -> 22 26 45 15 7 -> 15 22 26 45 7.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 13:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasına göre küçükten büyüğe doğru sıralanıyor. Buna göre algoritmanın çalışma aşamaları aşağıdakilerin hangisinde doğru verilmiştir?
+A) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralama adımları: 16 50 33 45 52 -> 16 33 50 45 52 -> 16 33 45 50 52.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 14:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Pazartesi / Çarşamba / Pazar
+B) Pazartesi / Salı / Çarşamba
+C) Pazartesi / Çarşamba / Cumartesi
+D) Salı / Çarşamba / Cumartesi
+E) Salı / Perşembe / Pazar
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe, [6] Pazar elemanlarını verir.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 15:
+Algoritmanın çalışma süresi, N kez logaritmik bir işlem gerçekleştirmenin sonucu olarak hesaplanmaktadır. Ortalama hızlı sıralama (quick sort), yığın sıralama (heap sort) ve birleştirme sıralama (merge sort) durumu ------- zaman alan algoritmalara örnek olarak verilebilir.
+Yukarıdaki ifadede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Logaritmik
+B) Kuadratik
+C) Doğrusal
+D) Faktöriyel
+E) Doğrusal Aritmik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? O(N log N) karmaşıklığına sahip algoritmalar Doğrusal Aritmik zamanlıdır.
+- Sonuç: Doğru cevap Doğrusal Aritmik'tir (E).
+
+Soru 16:
+C#'ta başlangıç kapasitesi 50 eleman olan ve kapasitesi dolduğunda bir sonraki kapasitesinin 150 eleman olması istenen kuyruk yapısını oluşturmak için aşağıdakilerden hangisi kullanılır?
+A) Stack myStack = new Stack(50,150)
+B) Stack myStack = new Stack(50,3)
+C) Queue myQueue = new Queue(50)
+D) Queue myQueue = new Queue(50, 3)
+E) Queue myQueue = new Queue(50, 150)
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Başlangıç kapasitesi 50 ve büyüme çarpanı 3 olan Queue(50, 3) tanımlaması dolduğunda 50 * 3 = 150 kapasiteye ulaşır.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 17:
+Sıralama algoritmasında ideal zaman karmaşıklığı değeri olan O(1)’e ulaşmak için gereken iki şart aşağıdakilerden hangisidir?
+A) Algoritmanın yalnızca küçük veri setleri ile çalışması ve özyinelemeli (recursive) olması gerekir.
+B) Veri setinin çok büyük olması ve algoritmanın tüm verileri ikili karşılaştırması gerekir.
+C) Algoritmaya verilen verilerin sıralı olması ve algoritmanın veri setinde tek bir gezinmede sıralamayı sonlandırması gerekir.
+D) Algoritmanın BigO notasyonunun O(nlogn) olması ve pivot değeri seçilmesi gerekir.
+E) Algoritmanın yalnızca tek bir döngü kullanması ve sabit zamanlı çalışması gerekir.
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ders müfredatındaki kavramsal yaklaşımda sıralama algoritmasının ideal O(1) seviyesine ulaşabilmesi için verilerin zaten sıralı verilmesi ve tek bir gezinmede sıralamanın sonlandırılması şarttır.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 18:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin son bulunduğu dizin değerini
+B) Dizi listesinde kaç elemanın saklanabileceğini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Ögenin dizi listesindeki ilk bulunduğu konumu
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 19:
+using System;
+public class Program
+{
+    public static void Main()
+    {
+        String[] haftagunleri = { "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar" };
+        Console.WriteLine(haftagunleri[1]);
+        Console.WriteLine(haftagunleri[3]);
+        Console.WriteLine(haftagunleri[6]);
+    }
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Salı / Perşembe / Pazar
+B) Pazartesi / Çarşamba / Cumartesi
+C) Pazartesi / Çarşamba / Pazar
+D) Salı / Çarşamba / Cumartesi
+E) Pazartesi / Salı / Çarşamba
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? [1] Salı, [3] Perşembe ve [6] Pazar değerini verir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 20:
+Sistemdeki bir akışı veya dinamik ilişkiler kümesini temsil eden diyagrama ne ad verilir?
+A) Akış şeması
+B) Büyük O notasyonu
+C) Asimptotik analiz
+D) Bağlantı
+E) Alan karmaşıklığı
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Sistemdeki akışı ve dinamik ilişkileri temsil eden diyagram Akış şeması'dır.
+- Sonuç: Doğru cevap Akış şeması'dır (A).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 8: DENEME SINAVI 8 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+- Dizi elemanlarından biri pivot değer olarak seçilerek algoritma başlatılır. Pivot, baştaki eleman seçilebileceği gibi rastgele bir elemanda seçilebilir.
+- Pivot seçildikten sonra dizinin diğer elemanları, pivottan küçük veya büyük olmasına göre iki gruba ayrılır.
+- Sonraki adımda, bu iki grup kendi içlerinde tekrar bölünerek sıralanır.
+- Grupların sıralaması için sıralama algoritması özyinelemeli (recursive) olarak çalıştırılır.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Baloncuk sıralama
+B) Ekleme sıralama
+C) Rastgele sıralama
+D) Hızlı sıralama
+E) Seçerek sıralama
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Pivot eleman seçip diziyi iki gruba bölerek özyinelemeli sıralayan algoritma Hızlı sıralama'dır.
+- Sonuç: Doğru cevap Hızlı sıralama'dır (D).
+
+Soru 2:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Pop
+B) ToArray
+C) Contains
+D) Peek
+E) Push
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Öğenin yığında bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 3:
+Sözlük sınıfında tüm ögeleri kaldırmak için kullanılan yöntem aşağıdakilerden hangisidir?
+A) Add
+B) ContainsValue
+C) Count
+D) Remove
+E) Clear
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Sözlük sınıfında tüm öğeleri tek seferde kaldıran metot Clear metodudur.
+- Sonuç: Doğru cevap Clear'dır (E).
+
+Soru 4:
+[Akış Diyagramı: Başla -> x, y -> x > y? (Hayır: Sonuç=(x)^2 + (y*0,7) | Evet: Sonuç=(x*0,7) + (y)^2) -> Sonuç -> Bitir]
+Yukarıdaki akış diyagramında "x=5" ve y="20" olduğunda ekran çıktısı kaç olur?
+A) 39
+B) 36
+C) 28
+D) 24
+E) 19
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 5 > 20 koşulu Hayır koluna gider ve 5^2 + (20 * 0,7) = 39 hesaplanır.
+- Sonuç: Doğru cevap 39'dur (A).
+
+Soru 5:
+Queue kuyruk = new Queue();
+
+kuyruk.Enqueue("Anadolu");
+kuyruk.Enqueue("Üniversitesi");
+kuyruk.Enqueue("Açıköğretim");
+kuyruk.Enqueue("Fakültesi");
+
+try
+{
+    string metin = kuyruk.Peek();
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(metin+"-");
+    Console.Write(kuyruk.Dequeue()+"-");
+    Console.Write(kuyruk.Peek()+"-");
+    Console.Write(kuyruk.Dequeue());
+}
+catch (InvalidOperationException)
+{
+    Console.Write("Kuyruk Boş.");
+}
+Yukarıdaki kod bloğunun ekran çıktısı aşağıdakilerden hangisidir?
+A) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Kuyruk Boş.
+B) Anadolu-Üniversitesi-Açıköğretim-Fakültesi
+C) Anadolu-Anadolu-Üniversitesi-Açıköğretim
+D) Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim
+E) Anadolu-Anadolu-Açıköğretim-Açıköğretim-Fakültesi
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? FIFO prensibine göre çıktı Anadolu-Anadolu-Üniversitesi-Açıköğretim-Açıköğretim olur.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 6:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Dizi listesinde kaç elemanın saklanabileceğini
+B) Ögenin dizi listesindeki ilk bulunduğu konumu
+C) Ögenin son bulunduğu dizin değerini
+D) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 7:
+45, 50, 33, 16, 52 sayılarından oluşan bir dizi Seçerek Sıralama Algoritmasına göre küçükten büyüğe doğru sıralanıyor. Buna göre algoritmanın çalışma aşamaları aşağıdakilerin hangisinde doğru verilmiştir?
+A) 1. Adım: 16 50 33 45 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+B) 1. Adım: 45 50 33 16 52 / 2. Adım: 33 45 50 16 52 / 3. Adım: 16 33 45 50 52
+C) 1. Adım: 45 16 33 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+D) 1. Adım: 45 50 16 33 52 / 2. Adım: 16 33 50 45 52 / 3. Adım: 16 33 45 50 52
+E) 1. Adım: 45 33 16 50 52 / 2. Adım: 33 16 45 50 52 / 3. Adım: 16 33 45 50 52
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Seçerek sıralamada en küçük eleman başa takas edilir: 16 50 33 45 52 -> 16 33 50 45 52 -> 16 33 45 50 52.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 8:
+"------- yöntemi, ögeyi yığından çıkarmak zorunda kalmadan yığının tepesindeki ögenin değerine bakmayı sağlar. Bu yöntem, yığının en üstündeki ögeyi çıkarmadan değerini öğrenmek için kullanılabilir."
+Yukarıdaki paragrafta boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Pop
+B) Clear
+C) Push
+D) Peek
+E) Pull
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Yığının en üstündeki elemanı çıkarmadan değerini öğrenmek için Peek metodu kullanılır.
+- Sonuç: Doğru cevap Peek'tir (D).
+
+Soru 9:
+Hızlı sıralama algoritmasının bir dizi n öğeyi sıralamak için en kötü durum zaman karmaşıklığı aşağıdakilerden hangisidir?
+A) O(n^3)
+B) O(n^2)
+C) O(nlogn)
+D) O(n)
+E) O(logn)
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Dengesiz bölünme durumunda Hızlı sıralama O(n^2) zaman karmaşıklığına ulaşır.
+- Sonuç: Doğru cevap O(n^2)'dir (B).
+
+Soru 10:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+B) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralaması adımları: 26 45 22 15 7 -> 22 26 45 15 7 -> 15 22 26 45 7.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 11:
+int, string veya kullanıcı tanımlı bir sınıf gibi aynı türden birçok değişkeni saklamak için kullanılabilen bir veri yapısıdır. Eleman sayısı ilk değer atama işleminden sonra değiştirilemez.
+Yukarıda açıklaması verilen veri yapısı aşağıdakilerden hangisidir?
+A) Küme
+B) Hashtable
+C) Ağaç
+D) Dizi
+E) Sözlük
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Aynı veri tipinden öğeleri bellekte ardışık tutan ve eleman sayısı sabit kalan veri yapısı Dizi'dir.
+- Sonuç: Doğru cevap Dizi'dir (D).
+
+Soru 12:
+“Belirli bir işlev için büyüme tavanı olarak tanımlanabilir. Bir algoritmanın çalışma zamanının büyüme hızı için bize asimptotik bir üst sınır sağlamaktadır. Yazılım geliştiriciler genellikle bu durum için çözüm üretmektedir.”
+Yukarıda açıklanan algoritmalar için zaman karmaşıklığı durumu aşağıdakilerden hangisidir?
+A) Faktöriyel durum
+B) En kötü durum
+C) Sabit durum
+D) Ortalama durum
+E) En iyi durum
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Büyüme tavanı ve asimptotik üst sınır En kötü durum (Worst-case) karmaşıklığını tanımlar.
+- Sonuç: Doğru cevap En kötü durum'dur (B).
+
+Soru 13:
+26, 45, 22, 15, 7 sayılarından oluşan bir dizinin Ekleme sıralama algoritmasında sıralanması isteniyor. Algoritmanın çalışma aşamaları aşağıdakilerden hangisidir?
+A) 1.Adım: 15 22 26 45 7 / 2.Adım: 22 26 45 15 7 / 3. Adım: 7 15 22 26 45
+B) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3.Adım: 22 26 45 15 7
+C) 1.Adım: 26 45 22 15 7 / 2.Adım: 22 26 45 15 7 / 3.Adım: 15 22 26 45 7
+D) 1.Adım: 15 22 26 45 7 / 2.Adım: 26 45 22 15 7 / 3. Adım: 7 15 22 26 45
+E) 1.Adım: 26 45 22 15 7 / 2.Adım: 15 22 26 45 7 / 3.Adım: 22 26 45 15 7
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Ekleme sıralaması adımları: 26 45 22 15 7 -> 22 26 45 15 7 -> 15 22 26 45 7.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 14:
+Aşağıdakilerden hangisi küme veri yapısının (Set) temel matematiksel modelleri ve işlemlerinden biri değildir?
+A) Simetrik fark
+B) Birleştirme
+C) Sıralama
+D) Çıkarma
+E) Kesişme
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Küme veri yapısı sırasızdır; Birleştirme, Kesişme, Çıkarma ve Simetrik fark temel küme işlemleridir ancak Sıralama bunlardan biri değildir.
+- Sonuç: Doğru cevap Sıralama'dır (C).
+
+Soru 15:
+Bilgisayar endüstrisinin başlangıcından bu yana depolanan veriler üzerinde en çok uygulanan iki temel işlem aşağıdakilerden hangisidir?
+A) Sıkıştırma ve şifreleme işlemleri
+B) Güncelleme ve yedekleme işlemleri
+C) Sıralama ve arama işlemleri
+D) Veri madenciliği ve modelleme işlemleri
+E) Doğrulama ve iletim işlemleri
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Depolanan veriler üzerinde en sık uygulanan iki temel işlem Sıralama ve arama işlemleridir.
+- Sonuç: Doğru cevap C şıkkındadır.
+
+Soru 16:
+C# dilinde "arrayList.Count" yapısı aşağıdakilerden hangisini döndürmek için kullanılır?
+A) Ögenin dizi listesindeki ilk bulunduğu konumu
+B) Ögenin son bulunduğu dizin değerini
+C) Belirtilen dizinden başlayarak kaldırılacak öge sayısını
+D) Dizi listesinde kaç elemanın saklanabileceğini
+E) Dizi listesinde depolanan elemanların sayısını
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? arrayList.Count listede depolanan elemanların sayısını döndürür.
+- Sonuç: Doğru cevap E şıkkındadır.
+
+Soru 17:
+Bu algoritma, iki adet döngü içerir. İlk döngü dizi elemanları üzerinde teker teker gezerken ikinci döngü sıradaki elemanı, önceki adımlarda düzenlenmiş olan elemanlar arasında olması gereken yere yerleştirir.
+Yukarıda açıklaması verilen sıralama algoritması aşağıdakilerden hangisidir?
+A) Seçerek sıralama
+B) Ekleme sıralama
+C) Baloncuk sıralama
+D) Hızlı sıralama
+E) Rastgele sıralama
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Sıradaki elemanı solundaki düzenlenmiş elemanlar arasına yerleştiren algoritma Ekleme sıralama'dır.
+- Sonuç: Doğru cevap Ekleme sıralama'dır (B).
+
+Soru 18:
+Bir ögenin, yığın içerisinde bulunup bulunmadığını kontrol etmek amacıyla kullanılan yöntem aşağıdakilerden hangisidir?
+A) Push
+B) Peek
+C) Contains
+D) Pop
+E) ToArray
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Öğenin yığında bulunup bulunmadığını Contains metodu kontrol eder.
+- Sonuç: Doğru cevap Contains'tır (C).
+
+Soru 19:
+Aşağıda sözlük veri yapısı ile ilgili bir kod bloğu verilmiştir.
+
+var sehirler = new Dictionary<string, string> ()
+{
+    {"Türkiye", "Ankara, İstanbul, Eskişehir"},
+    {"İngiltere", "London, Manchester, Birmingham"},
+    {"Hindistan", "Mumbai, New Delhi, Pune"},
+    {"Amerika", "Chicago, New York, Washington"},
+    {"Çin", "Pekin, Vuhan, Şanghay"}
+};
+
+foreach(var kvp in sehirler )
+    Console.WriteLine("Anahtar: {0}, Değer: {1}", kvp.Key, kvp.Value);
+
+Buna göre aşağıdaki anahtar değer eşleşmelerinden hangisi yanlıştır?
+A) Anahtar: Amerika, Değer: Chicago, New York, Washington
+B) Anahtar: İngiltere, Değer: London, Manchester, Birmingham
+C) Anahtar: Çin, Değer: Pekin, Vuhan, Şanghay
+D) Anahtar: Türkiye, Değer: Ankara, İstanbul, Eskişehir
+E) Anahtar: Hindistan, Değer: New Delhi, Pune
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Kodda "Hindistan" anahtarına karşılık gelen değer "Mumbai, New Delhi, Pune" şeklindedir; E şıkkında "Mumbai" eksiktir.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 20:
+[Akış Diyagramı: Başla -> x, y -> x > y? (Hayır: Sonuç=(x)^2 + (y*0,7) | Evet: Sonuç=(x*0,7) + (y)^2) -> Sonuç -> Bitir]
+Yukarıdaki akış diyagramında "x=5" ve y="20" olduğunda ekran çıktısı kaç olur?
+A) 39
+B) 36
+C) 28
+D) 24
+E) 19
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? 5 > 20 koşulu Hayır koluna gider ve 5^2 + (20 * 0,7) = 25 + 14 = 39 hesaplanır.
+- Sonuç: Doğru cevap 39'dur (A).

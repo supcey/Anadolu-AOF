@@ -18,6 +18,9 @@ function normalizeSectionName(raw) {
   if (/KENDİMİZİ\s+SINAYALIM/i.test(cleaned)) {
     return 'Kendimizi Sınayalım';
   }
+  if (/ALIŞTIRMA\s+SORULARI/i.test(cleaned)) {
+    return 'Alıştırma Soruları';
+  }
   const denemeMatch = cleaned.match(/DENEME(?:\s+SINAV(?:I|LARI)?)?(?:\s+SORULARI)?\s*(\d+)/i);
   if (denemeMatch) {
     return `Deneme ${denemeMatch[1]}`;
@@ -101,11 +104,58 @@ function detectWebCodeKind(line) {
 }
 
 /**
- * Splits a question stem into prose (questionText) and optional codeBlock.
- * Supports fenced ```lang ... ``` blocks as well as unfenced Python, HTML, and CSS blocks.
+ * Detects C# code lines (for Veri Yapıları and similar C# courses).
+ */
+function isCSharpCodeLine(line) {
+  const trimmed = line.trim();
+  if (!trimmed) return false;
+  if (/^(?:I|II|III|IV|V)\.\s+/.test(trimmed)) return null;
+
+  if (/^(using\s+[A-Za-z0-9_.]+;|public\s+class\b|class\s+\w+|public\s+static\b|private\s+|protected\s+|try\s*$|catch\s*\(|foreach\s*\(|for\s*\(|Console\.Write|var\s+\w+\s*=|new\s+[A-Za-z0-9_<>,\s\[\]]+\(|Queue\s+\w+\s*=|Stack\s+\w+\s*=|int\s*\[|string\s*\[|String\s*\[)/.test(trimmed)) {
+    return true;
+  }
+  if (/^[\{\}];?$/.test(trimmed)) return true;
+  if (/^[a-zA-Z_]\w*\.[A-Za-z_]\w*\s*\(.*\)\s*;$/.test(trimmed)) return true;
+  return false;
+}
+
+/**
+ * Extracts a structured diagram descriptor from a bracketed diagram line if present.
+ */
+function parseDiagramLine(line) {
+  const trimmed = line.trim();
+  const match = trimmed.match(/^\[(Akış\s+Diyagramı|Venn\s+Şeması|Diyagram|Şema)\s*:\s*(.+)\]$/i);
+  if (!match) return null;
+
+  const kind = match[1].toLocaleLowerCase('tr-TR');
+  const desc = match[2].trim();
+
+  if (kind.includes('akış') && /x\s*>\s*y/i.test(desc)) {
+    return { type: 'flowchart-xy', title: 'Akış Diyagramı', raw: desc };
+  }
+  if (kind.includes('venn') && /yalnızca\s+B/i.test(desc)) {
+    return { type: 'venn-b-minus-a', title: 'Venn Şeması', raw: desc };
+  }
+  return { type: 'generic', title: match[1], raw: desc };
+}
+
+/**
+ * Splits a question stem into prose (questionText), optional codeBlock, and optional diagram.
+ * Supports fenced ```lang ... ``` blocks as well as unfenced Python, HTML, CSS, and C# blocks.
  */
 function splitStemAndCode(stemLines) {
-  const joined = stemLines.join('\n').trim();
+  let diagram = null;
+  const filteredStemLines = [];
+  for (const rawLine of stemLines) {
+    const parsedDiag = parseDiagramLine(rawLine);
+    if (parsedDiag && !diagram) {
+      diagram = parsedDiag;
+    } else {
+      filteredStemLines.push(rawLine);
+    }
+  }
+
+  const joined = filteredStemLines.join('\n').trim();
 
   // Case 1: Explicit fenced code block ```python ... ``` or ``` ... ```
   const fenceRegex = /```([a-zA-Z0-9_-]*)\r?\n([\s\S]*?)```/;
@@ -119,16 +169,24 @@ function splitStemAndCode(stemLines) {
       .map((l) => l.trim())
       .filter(Boolean)
       .join('\n');
-    return { questionText, codeBlock, codeLanguage };
+    return { questionText, codeBlock, codeLanguage, diagram };
   }
 
-  // Case 2: Unfenced HTML / CSS / Python code lines mixed with question prose
+  // Detect if this stem contains a C# block
+  const hasCSharpSignal = filteredStemLines.some((l) => isCSharpCodeLine(l));
+
+  // Case 2: Unfenced C# / HTML / CSS / Python code lines mixed with question prose
   const codeLines = [];
   const textLines = [];
   const detectedLangs = new Set();
 
-  for (const rawLine of stemLines) {
+  for (const rawLine of filteredStemLines) {
     if (!rawLine.trim()) continue;
+    if (hasCSharpSignal && (isCSharpCodeLine(rawLine) || /^\s{2,}|\t/.test(rawLine))) {
+      codeLines.push(rawLine.replace(/\s+$/, ''));
+      detectedLangs.add('csharp');
+      continue;
+    }
     const webKind = detectWebCodeKind(rawLine);
     if (webKind) {
       codeLines.push(rawLine.replace(/\s+$/, ''));
@@ -147,15 +205,18 @@ function splitStemAndCode(stemLines) {
       ...codeLines.filter((l) => l.trim()).map((l) => l.match(/^\s*/)[0].length)
     );
     const normalizedCode = codeLines.map((l) => l.slice(minIndent)).join('\n');
-    const codeLanguage = detectedLangs.has('css')
-      ? 'css'
-      : detectedLangs.has('html')
-        ? 'html'
-        : 'python';
+    const codeLanguage = detectedLangs.has('csharp')
+      ? 'csharp'
+      : detectedLangs.has('css')
+        ? 'css'
+        : detectedLangs.has('html')
+          ? 'html'
+          : 'python';
     return {
       questionText: textLines.join('\n'),
       codeBlock: normalizedCode,
       codeLanguage,
+      diagram,
     };
   }
 
@@ -163,13 +224,14 @@ function splitStemAndCode(stemLines) {
     questionText: textLines.join('\n'),
     codeBlock: null,
     codeLanguage: null,
+    diagram,
   };
 }
 
 /**
  * Builds a canonical deduplication key from questionText + codeBlock.
  */
-function buildDedupKey(course, questionText, codeBlock) {
+function buildDedupKey(course, questionText, codeBlock, diagram) {
   const norm = (str) =>
     (str || '')
       .replace(/[“”]/g, '"')
@@ -179,7 +241,7 @@ function buildDedupKey(course, questionText, codeBlock) {
       .trim()
       .toLocaleLowerCase('tr-TR');
 
-  return `${norm(course)}||${norm(questionText)}||${norm(codeBlock)}`;
+  return `${norm(course)}||${norm(questionText)}||${norm(codeBlock)}||${norm(diagram?.raw)}`;
 }
 
 /**
@@ -226,8 +288,9 @@ function parseTxtFile(filePath) {
       i++;
       const options = {};
       let correctAnswer = '';
-      let explanation = '';
+      let explanationLines = [];
       let inOptions = false;
+      let inExplanation = false;
       let lastOptionKey = null;
 
       while (i < lines.length) {
@@ -245,25 +308,28 @@ function parseTxtFile(filePath) {
           break;
         }
 
-        const optMatch = t.match(/^([A-E])\)\s*(.*)$/);
+        const optMatch = t.match(/^([A-E])(?:\)\s*|\.\s+)(.*)$/);
         const ansMatch = t.match(/^Doğru\s+Cevap\s*:\s*([A-E])/i);
-        const expMatch = t.match(/^(?:Kısa\s+Anlatım|Açıklama)\s*:\s*(.*)$/i);
+        const expMatch = t.match(/^(?:Kısa\s+Anlatım|Detaylı\s+Anlatım(?:\s+ve\s+Diğer\s+Şıklar)?|Açıklama)\s*:\s*(.*)$/i);
 
         if (ansMatch) {
           correctAnswer = ansMatch[1].toUpperCase();
           inOptions = false;
+          inExplanation = false;
           lastOptionKey = null;
         } else if (expMatch) {
-          explanation = expMatch[1].trim();
+          inExplanation = true;
           inOptions = false;
           lastOptionKey = null;
+          if (expMatch[1].trim()) {
+            explanationLines.push(expMatch[1].trim());
+          }
+        } else if (inExplanation) {
+          if (t) explanationLines.push(t);
         } else if (optMatch) {
           inOptions = true;
           lastOptionKey = optMatch[1].toUpperCase();
           options[lastOptionKey] = optMatch[2].trim();
-        } else if (explanation) {
-          // Multi-line explanation continuation
-          if (t) explanation += ' ' + t;
         } else if (inOptions && lastOptionKey && t) {
           // Multi-line option continuation (preserve leading indentation for HTML/CSS blocks)
           options[lastOptionKey] += '\n' + line.replace(/\s+$/, '');
@@ -274,7 +340,8 @@ function parseTxtFile(filePath) {
         i++;
       }
 
-      const { questionText, codeBlock, codeLanguage } = splitStemAndCode(stemLines);
+      const explanation = explanationLines.join('\n');
+      const { questionText, codeBlock, codeLanguage, diagram } = splitStemAndCode(stemLines);
       rawQuestions.push({
         course: currentCourse,
         section: currentSection,
@@ -282,6 +349,7 @@ function parseTxtFile(filePath) {
         questionText,
         codeBlock,
         codeLanguage,
+        diagram,
         options,
         correctAnswer,
         explanation,
@@ -318,7 +386,19 @@ function findInputFiles() {
     }
   }
   walk(ROOT_DIR);
-  found.sort((a, b) => a.localeCompare(b, 'tr-TR'));
+  // Preserve stable course ordering so existing localStorage question IDs never shift
+  const priority = ['programlama_2', 'web_aray', 'veri_yap', 'mobil_uygulama', 'unix_sistem'];
+  const getRank = (p) => {
+    const base = path.basename(p).toLocaleLowerCase('tr-TR');
+    const idx = priority.findIndex((prefix) => base.startsWith(prefix));
+    return idx === -1 ? 999 : idx;
+  };
+  found.sort((a, b) => {
+    const ra = getRank(a);
+    const rb = getRank(b);
+    if (ra !== rb) return ra - rb;
+    return a.localeCompare(b, 'tr-TR');
+  });
   return found;
 }
 
@@ -341,7 +421,7 @@ function main() {
   const duplicateLog = [];
 
   for (const q of allRaw) {
-    const key = buildDedupKey(q.course, q.questionText, q.codeBlock);
+    const key = buildDedupKey(q.course, q.questionText, q.codeBlock, q.diagram);
     if (!uniqueMap.has(key)) {
       uniqueMap.set(key, {
         ...q,
@@ -377,6 +457,7 @@ function main() {
     questionText: q.questionText,
     codeBlock: q.codeBlock,
     codeLanguage: q.codeLanguage,
+    diagram: q.diagram || null,
     options: q.options,
     correctAnswer: q.correctAnswer,
     explanation: q.explanation,

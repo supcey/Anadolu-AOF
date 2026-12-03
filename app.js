@@ -182,11 +182,179 @@
       .join('\n');
   }
 
+  const CS_KEYWORDS = new Set([
+    'using', 'class', 'public', 'private', 'protected', 'static', 'void',
+    'new', 'var', 'int', 'string', 'String', 'bool', 'double', 'float',
+    'for', 'foreach', 'in', 'while', 'if', 'else', 'try', 'catch', 'finally',
+    'return', 'break', 'continue', 'namespace', 'null', 'true', 'false',
+  ]);
+
+  const CS_TYPES = new Set([
+    'System', 'Collections', 'Console', 'Stack', 'Queue', 'Dictionary',
+    'InvalidOperationException', 'WriteLine', 'Write', 'Push', 'Pop',
+    'Peek', 'Enqueue', 'Dequeue', 'CopyTo', 'Count', 'Length', 'Key', 'Value',
+  ]);
+
+  function highlightCSharp(code) {
+    const tokenRegex = /(\/\/[^\n]*|"(?:\\.|[^"\\\n])*"|\b\d+(?:\.\d+)?\b|\b[A-Za-z_çğıöşüÇĞİÖŞÜ][A-Za-z0-9_çğıöşüÇĞİÖŞÜ]*\b)/g;
+    let result = '';
+    let lastIndex = 0;
+    let match;
+
+    while ((match = tokenRegex.exec(code)) !== null) {
+      if (match.index > lastIndex) {
+        result += escapeHtml(code.slice(lastIndex, match.index));
+      }
+      const token = match[0];
+      const safe = escapeHtml(token);
+
+      if (token.startsWith('//')) {
+        result += `<span class="tok-cmt">${safe}</span>`;
+      } else if (token.startsWith('"')) {
+        result += `<span class="tok-str">${safe}</span>`;
+      } else if (/^\d/.test(token)) {
+        result += `<span class="tok-num">${safe}</span>`;
+      } else if (CS_KEYWORDS.has(token)) {
+        result += `<span class="tok-kw">${safe}</span>`;
+      } else if (CS_TYPES.has(token)) {
+        result += `<span class="tok-bi">${safe}</span>`;
+      } else {
+        result += safe;
+      }
+
+      lastIndex = tokenRegex.lastIndex;
+    }
+
+    if (lastIndex < code.length) {
+      result += escapeHtml(code.slice(lastIndex));
+    }
+    return result;
+  }
+
   function highlightCode(code, language) {
     const lang = (language || 'python').toLowerCase();
     if (lang === 'html') return highlightHtml(code);
     if (lang === 'css') return highlightCss(code);
+    if (lang === 'csharp' || lang === 'cs') return highlightCSharp(code);
     return highlightPython(code);
+  }
+
+  /* ------------------------------------------------------------------------
+     Classic Exam Paper SVG Diagrams (Flowcharts & Venn Diagrams)
+     ------------------------------------------------------------------------ */
+  function buildDiagramEl(diagram, questionId) {
+    if (!diagram) return null;
+
+    const figure = document.createElement('figure');
+    figure.className = 'diagram-figure';
+
+    if (diagram.type === 'flowchart-xy') {
+      const markerId = `arrow-${questionId}`;
+      figure.innerHTML = `
+        <svg viewBox="0 0 560 448" role="img" aria-label="Akış Diyagramı: Başla, x ve y girdisi, x büyüktür y koşulu, Hayır ve Evet dalları, Sonuç çıktısı, Bitir" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="${markerId}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111" />
+            </marker>
+          </defs>
+
+          <!-- Başla (Oval / Terminal) -->
+          <rect x="215" y="12" width="130" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="280" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Başla</text>
+
+          <!-- Arrow: Başla -> Input -->
+          <line x1="280" y1="50" x2="280" y2="72" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+
+          <!-- Input Parallelogram: x, y -->
+          <polygon points="222,74 352,74 338,112 208,112" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="280" y="98" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#111111">x, y</text>
+
+          <!-- Arrow: Input -> Decision -->
+          <line x1="280" y1="112" x2="280" y2="136" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+
+          <!-- Decision Diamond: x > y ? -->
+          <polygon points="280,138 354,178 280,218 206,178" fill="#FAFAFA" stroke="#111111" stroke-width="1.6" />
+          <text x="280" y="183" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#111111">x &gt; y ?</text>
+
+          <!-- Left Branch (Hayır) -->
+          <polyline points="206,178 120,178 120,244" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <text x="163" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111111">Hayır</text>
+
+          <!-- Left Process Box -->
+          <rect x="20" y="246" width="200" height="46" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="120" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#111111">Sonuç = (x)² + (y × 0,7)</text>
+
+          <!-- Right Branch (Evet) -->
+          <polyline points="354,178 440,178 440,244" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <text x="397" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111111">Evet</text>
+
+          <!-- Right Process Box -->
+          <rect x="340" y="246" width="200" height="46" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="440" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#111111">Sonuç = (x × 0,7) + (y)²</text>
+
+          <!-- Merge Lines to Output -->
+          <polyline points="120,292 120,322 280,322" fill="none" stroke="#111111" stroke-width="1.5" />
+          <polyline points="440,292 440,322 280,322" fill="none" stroke="#111111" stroke-width="1.5" />
+          <line x1="280" y1="322" x2="280" y2="342" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+
+          <!-- Output Parallelogram: Sonuç -->
+          <polygon points="222,344 352,344 338,382 208,382" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="280" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Sonuç</text>
+
+          <!-- Arrow: Output -> Bitir -->
+          <line x1="280" y1="382" x2="280" y2="402" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+
+          <!-- Bitir (Oval / Terminal) -->
+          <rect x="215" y="404" width="130" height="36" rx="18" ry="18" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+          <text x="280" y="427" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Bitir</text>
+        </svg>
+        <figcaption class="diagram-figure__caption">Akış Diyagramı</figcaption>
+      `;
+      return figure;
+    }
+
+    if (diagram.type === 'venn-b-minus-a') {
+      figure.classList.add('diagram-figure--venn');
+      const maskId = `venn-mask-${questionId}`;
+      const hatchId = `venn-hatch-${questionId}`;
+      figure.innerHTML = `
+        <svg viewBox="0 0 380 216" role="img" aria-label="Venn Şeması: A ve B kümelerinden yalnızca B'ye ait sağ bölge taralı" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="${hatchId}" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="8" height="8" fill="#4B5563" />
+              <line x1="0" y1="0" x2="0" y2="8" stroke="#1F2937" stroke-width="2" />
+            </pattern>
+            <mask id="${maskId}">
+              <rect x="0" y="0" width="380" height="216" fill="#FFFFFF" />
+              <circle cx="145" cy="116" r="68" fill="#000000" />
+            </mask>
+          </defs>
+
+          <!-- Outer Universal Box -->
+          <rect x="14" y="14" width="352" height="188" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.2" />
+
+          <!-- Shaded B \ A region -->
+          <circle cx="235" cy="116" r="68" fill="url(#${hatchId})" mask="url(#${maskId})" />
+
+          <!-- Crisp Circle Outlines -->
+          <circle cx="145" cy="116" r="68" fill="none" stroke="#111111" stroke-width="1.8" />
+          <circle cx="235" cy="116" r="68" fill="none" stroke="#111111" stroke-width="1.8" />
+
+          <!-- Set Labels -->
+          <text x="92" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#111111">A</text>
+          <text x="288" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#111111">B</text>
+        </svg>
+        <figcaption class="diagram-figure__caption">Venn Şeması</figcaption>
+      `;
+      return figure;
+    }
+
+    // Fallback for any future generic diagram description
+    const p = document.createElement('p');
+    p.className = 'diagram-figure__caption';
+    p.textContent = `[${diagram.title || 'Diyagram'}: ${diagram.raw}]`;
+    figure.appendChild(p);
+    return figure;
   }
 
   /* ------------------------------------------------------------------------
@@ -453,6 +621,11 @@
     textEl.className = 'question-card__text';
     textEl.textContent = question.questionText;
 
+    if (question.diagram) {
+      const diagEl = buildDiagramEl(question.diagram, question.id);
+      if (diagEl) article.appendChild(diagEl);
+    }
+
     if (question.codeBlock && codeFirst) {
       article.appendChild(buildCodeEl());
       article.appendChild(textEl);
@@ -522,7 +695,10 @@
       expBox.id = expId;
       expBox.className = 'explanation-box';
       expBox.hidden = true;
-      expBox.innerHTML = `<span class="explanation-box__label">Kısa Anlatım:</span>${escapeHtml(question.explanation)}`;
+      const isMultiLineExp = question.explanation.includes('\n');
+      expBox.innerHTML = isMultiLineExp
+        ? `<span class="explanation-box__label">Detaylı Anlatım:</span>\n${escapeHtml(question.explanation)}`
+        : `<span class="explanation-box__label">Kısa Anlatım:</span>${escapeHtml(question.explanation)}`;
 
       toggleBtn.addEventListener('click', () => {
         const isOpen = !expBox.hidden;

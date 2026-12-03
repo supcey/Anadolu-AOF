@@ -1,0 +1,2551 @@
+================================================================================
+AÖF BİLGİSAYAR PROGRAMCILIĞI - MOBİL UYGULAMA GELİŞTİRME VİZE SORU BANKASI
+(Alıştırma Soruları 29 Soru + Deneme Sınavları 1 - 8 | Toplam 189 Soru)
+================================================================================
+
+--------------------------------------------------------------------------------
+BÖLÜM 0: ALIŞTIRMA SORULARI (29 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+I. Çoğu insanın "uygulama" kelimesini duyduğunda aklına gelen ilk uygulama türüdür.
+II. Genellikle belirli bir işletim sistemi (iOS, Android, Windows vb.) üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türüdür.
+III. Hedef kitleye erişim sağlamak için farklı işletim sistemleri için ayrı uygulamalar tasarlamak gerekmektedir.
+Yukarıda özellikleri verilen mobil uygulama türü aşağıdakilerden hangisidir?
+A) Yerel uygulama
+B) Web tabanlı uygulama
+C) Hibrit uygulama
+D) Çapraz platform uygulama
+E) İleri web uygulaması
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Bir işletim sisteminin (iOS için Swift, Android için Kotlin/Java vb.) kendi SDK ve araçlarıyla o platforma özel geliştirilen uygulamalara yerel uygulama (native app) denir. Her platform için ayrı tasarlanmaları gerekir.
+- Sonuç: Doğru cevap Yerel uygulama'dır (A).
+
+Soru 2:
+Web tabanlı uygulamalarla ilgili verilen bilgilerden hangisi yanlıştır?
+A) Cihaza ve işletim sistemine özel basit kod yapısı sayesinde hızlı ve sezgisel bir performans göstermektedirler.
+B) Yerel uygulamalara benzer özellikler taşımasına rağmen, mobil cihazdaki web tarayıcıları aracılığıyla erişilen uygulamalardır.
+C) Herhangi bir uygulama mağazasında satılamazlar.
+D) Uygulamayı kullanmak için herhangi bir depolama alanı veya yükleme işlemi gerekmemektedir.
+E) Yerel uygulamalardan farklı olarak cihazın donanımına erişememekte ve HTML5, CSS, Javascript gibi popüler programlama dilleriyle daha kolay geliştirilmektedir.
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Cihaza ve işletim sistemine özel kod yapısı yerel uygulamalara aittir; web tabanlı uygulamalar tarayıcı üzerinde HTML5, CSS ve JavaScript gibi web dilleriyle çalışır.
+- Sonuç: Yanlış olan ifade A şıkkındadır.
+
+Soru 3:
+. ............... mobil uygulamalar birden fazla platform veya işletim sisteminde sorunsuz bir şekilde çalışacak şekilde çoklu uyarlanabilir yazılım özelliklerine sahiptir. Kullanılan kodlar yeniden kullanılabilmektedir. "Bir kez yaz, her yerde çalıştır (write-once-run-everywhere)" ilkesiyle çalışmaktadır.
+Yukarıda verilen boşluğa getirilmesi gereken mobil uygulama türü hangisidir?
+A) Yerel uygulama
+B) Çapraz platform
+C) Web tabanlı
+D) Hibrit
+E) Progressive web
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Tek bir kod tabanıyla birden fazla işletim sisteminde (Android, iOS vb.) çalışabilen ve kodun yeniden kullanılmasını sağlayan yaklaşım Çapraz platform (cross-platform) uygulamasıdır.
+- Sonuç: Doğru cevap Çapraz platform'dur (B).
+
+Soru 4:
+I. Xamarin platformunda yerel mobil uygulama geliştirmek için kullanılabilir.
+II. Microsoft firması için uygulama ürünleri oluşturmak için kullanılan C programlama ailesinin bir ürünüdür.
+III. İlk olarak 1995 yılında geliştirilen bu dil, James Gosling tarafından Sun Microsystems adına tasarlanmıştır.
+C# ile ilgili verilen bilgilerden hangisi doğrudur?
+A) I ve II
+B) Yalnız I
+C) Yalnız II
+D) Yalnız III
+E) I, II ve III
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? C# Xamarin platformunda mobil geliştirme için kullanılır (I doğru) ve Microsoft'un C ailesine dayanan ürünüdür (II doğru). 1995 yılında James Gosling tarafından Sun Microsystems adına geliştirilen dil ise Java'dır (III yanlış).
+- Sonuç: Doğru ifadeler I ve II'dir (A).
+
+Soru 5:
+Aşağıdakilerden hangisi mobil uygulama geliştirirken kullanılabilecek programlama dillerinden biri değildir?
+A) Java
+B) Swift
+C) Kotlin
+D) Apache Cordova
+E) Scala
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Java, Swift, Kotlin ve Scala birer programlama dilidir; Apache Cordova ise HTML, CSS ve JavaScript ile mobil uygulama geliştirmeye yarayan bir platform/çatıdır (framework).
+- Sonuç: Doğru cevap Apache Cordova'dır (D).
+
+Soru 6:
+I. Özellikle gömülü uygulamalar için geliştirilmiş hafif bir çoklu paradigma dilidir.
+II. Kodlama yapısı C dili ailesine benzemektedir
+III. Dilin göze çarpan özellikleri arasında hızlı olması da yer almaktadır.
+IV. Nesne yönelimli, işlevsel programlamayı ve veriye dayalı programlamayı desteklemektedir.
+Yukarıdakilerden hangileri Lua programlama dili için doğrudur?
+A) I ve II
+B) II ve III
+C) I ve III
+D) I, III ve IV
+E) II, III ve IV
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Lua hafif, gömülü sistemlerde sık kullanılan, hızlı ve çoklu paradigma (nesne yönelimli, işlevsel, veriye dayalı) destekleyen bir dildir (I, III ve IV doğru).
+- Sonuç: Doğru kombinasyon I, III ve IV'tür (D).
+
+Soru 7:
+I. Çapraz platformlu bir dildir.
+II. Özellikle Java’da yaşanan problemlerin ve eleştirilerin giderilmesi için tasarlanmıştır.
+III. JavaScript kaynak koduyla derlenebilir.
+IV. Düşük seviyeli bellek işleme özelliğine sahiptir.
+Yukarıdakilerden hangileri Kotlin programlama dili için doğrudur?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) I ve IV
+E) II, III
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Kotlin çoklu platform destekli bir dildir (I doğru) ve özellikle Java'daki sorunların/eksikliklerin giderilmesi amacıyla JetBrains tarafından tasarlanmıştır (II doğru).
+- Sonuç: Doğru ifadeler I ve II'dir (A).
+
+Soru 8:
+Aşağıdakilerden hangisi mobil uygulama geliştirirken kullanılabilecek platformlardan biri değildir?
+A) Flutter
+B) React Native
+C) Qt
+D) Codename One
+E) Rust
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Flutter, React Native, Qt ve Codename One geliştirme platformlarıdır; Rust ise bir sistem programlama dilidir.
+- Sonuç: Doğru cevap Rust'tır (E).
+
+Soru 9:
+I. Mobil uygulamaların Java veya Kotlin kullanılarak yazılmasına olanak tanımaktadır.
+II. Google tarafından piyasaya sürülmüştür.
+III. Çapraz platform çerçevesidir.
+IV. 2D oyunlar için kullanılabilen en kolay geliştirme aracıdır.
+Yukarıdakilerden hangileri Codename One platformu için doğrudur?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) I ve IV
+E) II, III
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Codename One, Java veya Kotlin kullanarak çapraz platform mobil uygulamalar geliştirmeye imkan tanıyan bir çerçevedir (I ve III doğru).
+- Sonuç: Doğru ifadeler I ve III'tür (B).
+
+Soru 10:
+. ............... bir yazılım geliştirme projesi için gereken tüm araçları tek bir platformda birleştiren bir yazılım uygulamasıdır.
+Yukarıda verilen boşluğa getirilmesi gereken mobil uygulama türü hangisidir?
+A) Eclipse
+B) IDE
+C) SDK
+D) Qt
+E) Lua
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Kod yazma, derleme, hata ayıklama ve proje yönetim araçlarını tek bir arayüzde birleştiren yazılımlara IDE (Tümleşik Geliştirme Ortamı) denir.
+- Sonuç: Doğru cevap IDE'dir (B).
+
+Soru 11:
+JetBrains tarafından ilk olarak 2011 yılında ortaya çıkarılan Java kodlarının da dönüştürülebildiği programlama dili aşağıdakilerden hangisidir?
+A) Kotlin
+B) Swift
+C) Scala
+D) Rust
+E) Lua
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? JetBrains tarafından 2011 yılında duyurulan ve Java kodlarıyla tam uyumlu/dönüştürülebilir yapıda çalışan programlama dili Kotlin'dir.
+- Sonuç: Doğru cevap Kotlin'dir (A).
+
+Soru 12:
+I. HarmonyOS ve Android mobil işletim sistemleri için geliştirilmiş bir uygulama mağazasıdır.
+II. Türkçe dahil 80 dilde desteklenmektedir.
+III. İlk olarak 2008 yılında kullanılmaya başlanmıştır.
+IV. Yalnızca Huawei cihazlarında kullanılmaktadır.
+Yukarıdakilerden hangileri Huawei AppGallery platformu için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) I ve IV
+E) III ve IV
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Huawei AppGallery 2008 yılında kullanılmaya başlanmamıştır (III yanlış) ve yalnızca Huawei cihazlarıyla sınırlı değildir (IV yanlış).
+- Sonuç: Yanlış olan ifadeler III ve IV'tür (E).
+
+Soru 13:
+Facebook (Meta) tarafından desteklenen, Oculus’ta bulunan sanal gerçeklik uygulamalarının bir kısmının da tasarlandığı ve Android ve iOS için yerel uygulamalar geliştirilebilen açık kaynaklı uygulama çerçevesi aşağıdakilerden hangisidir?
+A) React Native
+B) Codename One
+C) Sencha Ext JS
+D) Apache Cordova
+E) Qt
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Meta (Facebook) tarafından desteklenen, Android, iOS ve Oculus VR arayüzlerinde kullanılan açık kaynaklı çerçeve React Native'dir.
+- Sonuç: Doğru cevap React Native'dir (A).
+
+Soru 14:
+Alışveriş, moda, egzersiz ve diyet gibi uygulamaları kapsayan mobil uygulama kullanım alanı aşağıdakilerden hangisidir?
+A) m-Ticaret uygulamaları
+B) Yaşam tarzı uygulamaları
+C) Seyahat ve harita uygulamaları
+D) Yardımcı uygulamalar
+E) Artırılmış gerçeklik uygulamaları
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Günlük yaşam pratikleri, moda, egzersiz, diyet ve kişisel alışveriş alışkanlıklarını kapsayan kategori Yaşam tarzı uygulamalarıdır.
+- Sonuç: Doğru cevap Yaşam tarzı uygulamaları'dır (B).
+
+Soru 15:
+Google Play Store ile ilgili aşağıda verilenlerden hangisi yanlıştır?
+A) Chrome OS uygulamaları da sunulmaktadır.
+B) HarmonyOS adlı mobil işletim sistemi için özel geliştirilmiştir.
+C) 2012 yılında faaliyetlerine başlamıştır.
+D) En yüksek uygulama sayısına sahiptir.
+E) Eski adıyla Android Market olarak da adlandırılmaktadır.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Google Play Store Android (ve Chrome OS) içindir; HarmonyOS ise Huawei'nin işletim sistemidir.
+- Sonuç: Yanlış olan ifade B şıkkındadır.
+
+Soru 16:
+Kullanılabilirlik çalışmalarının önemli olduğunu düşünen bir girişimci, geliştirme aşamasında olan ve henüz markete yüklenmemiş bir ürün ile ilgili kullanılabilirlik testi yaptırmak istemektedir.
+Girişimci muhtemelen,
+A) geliştirme sürecini basitleştirmek istemektedir.
+B) daha modern bir arayüz talep etmektedir.
+C) ileride karşılaşabileceği olası problem sayısını azaltmak istemektedir.
+D) ürün hakkında varolan olumsuz algıyı unutturmak istemektedir.
+E) ideal arayüz oluşturacağını düşünüyordur.
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Yayın öncesi yapılan kullanılabilirlik testleri, kullanıcıların yaşayacağı sorunları erken aşamada tespit ederek ileride karşılaşılacak problem sayısını ve revizyon maliyetini azaltmayı amaçlar.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 17:
+Kullanılabilirliğin ana bileşenleri dikkate alındığında aşağıdakilerden hangisi başroldedir?
+A) Araç
+B) Arayüz
+C) Bağlam
+D) Görev
+E) Kullanıcı
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Kullanılabilirlik değerlendirmesinin merkezinde ve odağında insan yani Kullanıcı yer alır.
+- Sonuç: Doğru cevap Kullanıcı'dır (E).
+
+Soru 18:
+I. Performansın hızı
+II. Zaman içinde hatırlama
+III. Öğrenme zamanı
+IV. Kullanıcıların hata oranı
+Yukarıdakilerden hangileri Shneiderman tarafından etkililiği tanımlamak için kullanılmıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Shneiderman'ın ölçütlerinde performansın hızı (I) ve öğrenme zamanı (III) temel göstergeler olarak öne çıkar.
+- Sonuç: Doğru ifadeler I ve III'tür (B).
+
+Soru 19:
+1. Etkililik
+2. Memnuniyet
+3. Verimlilik
+
+K. kullanıcıların uygulamayı kullanarak yapması beklenen işleri ne ölçüde başarabildiği
+L. belirlenen işi yapmak için kullanılan zaman, çaba ve maliyet gibi unsurlar
+M. kullanıcının bir uygulamayı kullanırken oluşan duyguları
+
+Yukarıda verilen kullanılabilirliğin temel unsurları ve tanımları ile ilgili doğru eşleştirme aşağıdakilerden hangisidir?
+A) 1-K, 2-L, 3-M
+B) 1-K, 2-M, 3-L
+C) 1-M 2-K, 3-L
+D) 1-M, 2-L, 3-K
+E) 1-L, 2-K, 3-M
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Etkililik görevi başarma ölçüsüdür (1-K), Memnuniyet kullanıcının duygularıdır (2-M), Verimlilik ise harcanan zaman, çaba ve maliyettir (3-L).
+- Sonuç: Doğru eşleştirme B şıkkındadır.
+
+Soru 20:
+(i) Maliyeti düşürmek
+(ii) Zamandan tasarruf etmek
+(iii) Tarafsız sonuçlar elde etmek
+
+Bir kullanılabilirlik testi için gerçek kullanıcılar yerine, uygulamayı geliştiren firma personelinden yararlanmayı tercih eden bir araştırmacı için yukarıda verilen amaçlardan hangisi veya hangilerine ulaşmayı hedeflemektedir?
+A) Yalnız I
+B) Yalnız II
+C) Yalnız III
+D) I ve II
+E) I ve III
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Şirket içi personelle test yapmak maliyeti düşürür (i) ve zamandan tasarruf sağlar (ii), ancak personelin ürünü tanıması nedeniyle tarafsız sonuç elde etmeyi zorlaştırır (iii yanlış).
+- Sonuç: Doğru cevap I ve II'dir (D).
+
+Soru 21:
+Bir tasarımın kullanılabilirliği hakkında en gerçekçi sonuçlara ulaşmak isteyen bir araştırmacı aşağıdaki yöntemlerden hangisini tercih etmelidir?
+A) Kullanıcı testi
+B) Uzman görüşü
+C) Model temelli test
+D) Tasarım rehberleri
+E) Odak grup çalışması
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Tasarımın gerçek hayattaki performansını en gerçekçi biçimde ölçen yöntem hedef kullanıcılarla yapılan Kullanıcı testidir.
+- Sonuç: Doğru cevap Kullanıcı testi'dir (A).
+
+Soru 22:
+Mobil siteler ile karşılaştırıldığında, aşağıdaki özelliklerden hangisi mobil uygulamalar için söylenemez?
+A) Anında güncellenir
+B) Yükleme gerektirir
+C) Kişiselleştirilebilir
+D) Cihaz özelliklerini kullanır
+E) Offline kullanılabilir
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Mobil web siteleri sunucuda güncellendiği anda tarayıcıda yenilenirken, mağaza tabanlı mobil uygulamalar sürüm paketi ve kullanıcı güncellemesi gerektirdiğinden anında güncellenme özelliği mobil sitelere aittir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 23:
+1. Mobil Site
+2. Mobil Uygulama
+
+K. Yükleme gerektirir
+L. Anında güncelleme
+M. Navigasyon ile gezinme
+N. Cihaz özelliklerine tam ulaşım
+
+Yukarıdaki kutuda verilen özellikler dikkate alındığında aşağıdaki eşleştirmelerden hangisi doğrudur?
+A) 1-K,M 2-L,N
+B) 1-K,L 2-M,N
+C) 1-M,N 2-K,L
+D) 1-L,M 2-K,N
+E) 1-K,N 2-L,M
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Mobil site anında güncellenir ve navigasyonla gezilir (1-L,M); mobil uygulama ise yükleme gerektirir ve cihaz özelliklerine tam erişim sağlar (2-K,N).
+- Sonuç: Doğru eşleştirme D şıkkındadır.
+
+Soru 24:
+Dokunmatik ekranlarda verimli kullanılamayan kenar bölgeleri kullanmayı ve bazı içeriği saklayarak gerektiğinde kullanıcı tarafından etkinleştirilebilmesini hedefleyen bir tasarımcı aşağıdaki menü türlerinden hangisini tercih etmelidir?
+A) Hamburger menü
+B) Dairesel menü
+C) Yüzen düğme
+D) Dikey menü
+E) Yatay menü
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Ekran alanını korumak için gezinme öğelerini gizleyip kullanıcı dokunduğunda kenardan açılan menü kalıbı Hamburger menüdür.
+- Sonuç: Doğru cevap Hamburger menü'dür (A).
+
+Soru 25:
+Aşağıdakilerden hangisi Steven Hoober tarafından mobil arayüzler için dokunmatik ekran tasarımı için önerilen yaklaşımlardan biridir?
+A) Anahtar bilgi sağ üst köşede olmalıdır.
+B) Kaydırma hareketinden kaçınılmalıdır.
+C) Çıkış için “emin misiniz” gibi bir soru her zaman olmalıdır.
+D) Mobil bildirimler zaman aşımına uğramamalıdır.
+E) Dairesel menüler tercih edilmelidir.
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Steven Hoober'ın mobil dokunmatik ekran tasarım önerileri kapsamında verilen ilgili madde D şıkkında yer almaktadır.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 26:
+Dünya Çapında Ağ Konsorsiyumu web erişilebilirlik girişiminin yayınladığı rehber hangi isimle tanınmaktadır?
+A) WWW
+B) W3C
+C) WAI
+D) WCAG
+E) KAMIS
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan web içeriği erişilebilirlik yönergeleri rehberi WCAG olarak tanınır.
+- Sonuç: Doğru cevap WCAG'dir (D).
+
+Soru 27:
+Kullanıcılara geri alma ve yeniden yapma seçeneklerinin sunulması, Kullanılabilirlik Sezgiseli ilkelerinden hangisinin kapsamında yer alır?
+A) Hataları önleme
+B) Kullanıcı kontrolü ve özgürlük
+C) Yardım ve dokümantasyon
+D) Sistem durumunun görünürlüğü
+E) Estetik ve sade tasarım
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Kullanıcının hatalı işlemden kolayca çıkabilmesi ile geri alma (undo) ve yeniden yapma (redo) seçeneklerine sahip olması Kullanıcı kontrolü ve özgürlük ilkesidir.
+- Sonuç: Doğru cevap B şıkkındadır.
+
+Soru 28:
+Nielsen Norman Group tarafından 2006 yılında göz izleme tekniğini kullanarak yapılan orijinal çalışmada kullanıcıların web sayfalarını genellikle hangi harf şeklinde okudukları gözlenmiştir?
+A) E
+B) F
+C) V
+D) O
+E) S
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Göz izleme araştırmalarında kullanıcıların metin yoğun sayfaları üstte iki yatay tarama ve solda dikey tarama biçiminde F harfi deseninde okudukları saptanmıştır.
+- Sonuç: Doğru cevap F'dir (B).
+
+Soru 29:
+Görüntülendiği platformu tanıyarak kendisini o ekranın özelliklerine göre ayarlayabilen web tasarımına ne ad verilir?
+A) Minimalist tasarım
+B) Klasik tasarım
+C) Akıllı tasarım
+D) Responsive tasarım
+E) Basit tasarım
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Ekran genişliğine ve cihaz özelliklerine otomatik uyum sağlayan tasarıma Responsive (duyarlı) tasarım denir.
+- Sonuç: Doğru cevap Responsive tasarım'dır (D).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 1: DENEME SORULARI 1 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Xamarin
+B) Opera Mobil Store
+C) BlackBerry World
+D) Amazon Appstore
+E) Microsoft Store
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Opera Mobile Store, BlackBerry World, Amazon Appstore ve Microsoft Store dijital uygulama mağazalarıdır; Xamarin ise C# ile çapraz platform mobil uygulamalar geliştirmeye yarayan yazılım geliştirme platformudur.
+- Sonuç: Doğru cevap Xamarin'dir (A).
+
+Soru 2:
+------- Widget'ı, children olarak aldığı Widget'ları dikey olarak sıralamak için kullanılır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Column
+B) key
+C) Row
+D) direction
+E) clipBehavior
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Flutter'da Column (sütun) widget'ı children listesine verilen alt widget'ları dikey eksende alt alta sıralar (Row yatay eksende sıralar).
+- Sonuç: Doğru cevap Column'dur (A).
+
+Soru 3:
+I. Windows için 32-bit Microsoft Windows işletim sistemi
+II. MacOS için en az 4 GB RAM
+III. Minimum 8 GB boş disk (IDE + Android SDK + Android Emülatör)
+IV. Linux için en az 8 GB RAM
+Yukarıdakilerden hangileri Android Studio için kurulum gereksinimleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Android Studio kurulum gereksinimlerinde en az 8 GB RAM ve IDE + SDK + emülatör dosyaları için minimum 8 GB boş disk alanı şart koşulur.
+- Sonuç: Doğru cevap III ve IV'tür (E).
+
+Soru 4:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Android Studio
+B) IDE
+C) Java
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihaz ekranındaki anlık görünümünü ve çalışmasını bilgisayarda sanal olarak test etmeyi sağlayan araç Emülatör'dür.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 5:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Microsoft Access ise ilişkisel veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+Soru 6:
+I. İnternet bağlantısı gerektirmeden çalışabilen uygulamalar mevcuttur.
+II. Mobil web sitelerine oranla daha zengin bir kullanıcı deneyimi sunar.
+III. Maliyeti mobil web sitelere oranla daha uygundur.
+IV. Mobil Web sitelerine oranla cihaz fonksiyonlarına erişimi sınırlıdır.
+Yukarıdakilerden hangileri mobil uygulamalar ile ilgili olarak doğrudur?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Mobil uygulamalar çevrimdışı (offline) çalışabilir (I) ve yerel bileşenlerle mobil web sitelerine kıyasla daha zengin deneyim sunar (II). Maliyetleri daha yüksek, cihaz donanımına erişimleri ise daha geniştir.
+- Sonuç: Doğru ifadeler I ve II'dir (A).
+
+Soru 7:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Kullanılabilirlik
+B) Verimlilik
+C) Erişilebilirlik
+D) Sezgisellik
+E) Ergonomi
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşiminin tasarımını, görselliğini ve fonksiyonel anlaşılabilirliğini inceleyen genel alan Kullanılabilirlik kavramıdır.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (A).
+
+Soru 8:
+Kullanıcılar sık sık sistem fonksiyonlarının seçiminde hata yaparlar ve bu istenmeyen durumdan çok, detaya girmeden çıkmak için açıkça belirtilmiş bir acil çıkışa ihtiyaç duyarlar. Geri alma (undo) ve yeniden yapma (redo) seçenekleri bu amaçla sunulmalıdır.
+Yukarıdaki açıklama Nielsen'in 10 kullanılabilirlik sezgisel içerisindeki hangi ilke kapsamında yer alır?
+A) Hataları önleme
+B) Tutarlılık ve standartlar
+C) Kullanıcı kontrolü ve özgürlük
+D) Sistem ile gerçek dünyanın eşleşmesi
+E) Estetik ve sade tasarım
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? İstenmeyen durumdan çıkış ("acil çıkış") ve Undo/Redo seçenekleri Kullanıcı kontrolü ve özgürlük ilkesine aittir.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 9:
+Flutter'da butona basıldığında konsol çıktısı alabilmek için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) onPressed()
+B) voidDialog()
+C) child()
+D) print()
+E) icon()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Flutter'da butona basılma olayını tetikleyip konsol çıktısı üretmek dahil yapılacak eylemi tanımlayan geri çağırma fonksiyonu/parametresi onPressed()'dir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 10:
+Aşağıdakilerden hangisi Android Studio'da bulunan menüler aracılığıyla yapılabilen işlemler ile ilgili yanlıştır?
+A) Üzerinde çalışılan projeye ayarlar eklenebilir.
+B) Yazı puntosu değiştirilebilir.
+C) Kodun yer değiştirmesi (aşağı satıra, yukarı satıra) sağlanabilir.
+D) APK analiz edilebilir.
+E) Dipnotlardan anlam çıkarılabilir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Ders materyalindeki menü işlemleri sınıflandırmasına göre editör yazı puntosu değişikliği ana menü eylemleri arasında sayılmadığı için yanlış seçenek B'dir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 11:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) WCAG
+C) CERN
+D) W3C
+E) ISO
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (B).
+
+Soru 12:
+Aşağıdakilerden hangisi kullanılabilirlik çalışmaları sürecinde izlenmesi gereken adımlar içinde yer almaz?
+A) Hedef kitlenin siteden beklentilerinin analizi
+B) Test öncesi ve sonrası kullanılacak enstrümanlar neler olacak sorusunun yönlendirilmesi
+C) Uygulamadan beklenen hedeflerin belirlenmesi
+D) Kullanıcı profillerinin çıkarılması
+E) Uygulama geliştirilirken hangi programlama dilinin kullanılacağına karar verilmesi
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Kullanılabilirlik çalışmaları kullanıcı ve deneyim odaklıdır; programlama dili seçimi teknik mimari kararıdır.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 13:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Veritabanını yönetmek
+B) Etkileşimi artırmak
+C) Daha fazla gelir elde etmek
+D) Platform bağımsız bir yapıya sahip olmak
+E) Cihazın pil ömrünü uzatmak
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin (widget'ların) temel amacı kullanıcı ile uygulama arasındaki etkileşimi artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (B).
+
+Soru 14:
+Aşağıdakilerden hangisi mobil uygulama geliştirilirken kullanılan platformlardan biri değildir?
+A) Flutter
+B) Solar 2D
+C) Qt
+D) Xamarin
+E) Lua
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Flutter, Solar 2D, Qt ve Xamarin platformdur; Lua ise bir programlama dilidir.
+- Sonuç: Doğru cevap Lua'dır (E).
+
+Soru 15:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Microsoft Store
+B) Xamarin
+C) Amazon Appstore
+D) Opera Mobil Store
+E) BlackBerry World
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Xamarin uygulama mağazası değil, çapraz platform uygulama geliştirme aracıdır.
+- Sonuç: Doğru cevap Xamarin'dir (B).
+
+Soru 16:
+Aşağıdakilerden hangisi Android Studio’da bulunan menülerde yapılabilecek özellikler arasında yer almaz?
+A) Ayarlar açılabilir ve Android Studio'nun ayarları değiştirilebilir.
+B) Kod yazarken kod tamamlama sağlanabilir.
+C) APK analiz edilebilir.
+D) Bir işlem yapıldığı zaman geri alınması mümkün değildir.
+E) Projeye nihai hali verildiğinde dışa aktarılabilir
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Android Studio'da Edit > Undo komutuyla yapılan işlemler geri alınabilir.
+- Sonuç: Yanlış olan ifade D şıkkındadır.
+
+Soru 17:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Verimlilik
+B) Sezgisellik
+C) Kullanılabilirlik
+D) Erişilebilirlik
+E) Ergonomi
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşimini ve fonksiyonel anlaşılabilirliği inceleyen alan Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (C).
+
+Soru 18:
+-------, bağlantısına tıklandığında Android Studio'ya eklenebilecek eklentiler bulunmaktadır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Customize
+B) Plugins
+C) Editor
+D) Projects
+E) Learn Android Studio
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Android Studio'ya eklenti kurmak için Plugins bölümü kullanılır.
+- Sonuç: Doğru cevap Plugins'tir (B).
+
+Soru 19:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Appbar
+B) Spacer
+C) Drawer
+D) Routes
+E) Home
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Yerleşimde esnek boşluk oluşturarak ikonları ve bileşenleri hizalamak/ortalamak amacıyla seçenekler arasından Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (B).
+
+Soru 20:
+Genellikle belirli bir işletim sistemi üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türü aşağıdakilerden hangisidir?
+A) İleri web uygulamaları
+B) Web tabanlı uygulamalar
+C) Çapraz platform uygulamalar
+D) Yerel uygulamalar
+E) Hibrit uygulamalar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Tek bir işletim sisteminin kendi dili ve SDK'sı ile o platforma özel yazılan uygulamalara Yerel uygulamalar denir.
+- Sonuç: Doğru cevap Yerel uygulamalar'dır (D).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 2: DENEME SORULARI 2 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Veritabanını yönetmek
+B) Etkileşimi artırmak
+C) Daha fazla gelir elde etmek
+D) Platform bağımsız bir yapıya sahip olmak
+E) Cihazın pil ömrünü uzatmak
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenleri kullanıcı ile uygulama arasındaki etkileşimi artırmak için tasarlanır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (B).
+
+Soru 2:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) CERN
+B) W3C
+C) ISO
+D) WCAG
+E) WAI
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (D).
+
+Soru 3:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Android Studio
+B) IDE
+C) Java
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihaz ekranındaki anlık görünümünü sanal olarak test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 4:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Ergonomi
+B) Sezgisellik
+C) Erişilebilirlik
+D) Verimlilik
+E) Kullanılabilirlik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşimini ve fonksiyonel anlaşılabilirliği inceleyen kavram Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (E).
+
+Soru 5:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) main.py
+B) main.js
+C) index.css
+D) index.php
+E) main.dart
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Flutter uygulamaları Dart diliyle yazılır ve ana uygulama kodu main.dart dosyasında yer alır.
+- Sonuç: Doğru dosya main.dart'tır (E).
+
+Soru 6:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter ücretli/kapalı lisanslı değil açık kaynaklıdır (II yanlış) ve birden fazla kod tabanı yerine tek bir kod tabanından çalışır (III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 7:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) index.php
+B) main.dart
+C) main.js
+D) main.py
+E) index.css
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter projeleri main.dart dosyası içerisinde geliştirilir.
+- Sonuç: Doğru dosya main.dart'tır (B).
+
+Soru 8:
+I. Windows için 32-bit Microsoft Windows işletim sistemi
+II. MacOS için en az 4 GB RAM
+III. Minimum 8 GB boş disk (IDE + Android SDK + Android Emülatör)
+IV. Linux için en az 8 GB RAM
+Yukarıdakilerden hangileri Android Studio için kurulum gereksinimleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Android Studio için en az 8 GB RAM ve minimum 8 GB boş disk alanı gereklidir.
+- Sonuç: Doğru cevap III ve IV'tür (E).
+
+Soru 9:
+C programlama dilinin bir türevi olan -------, nesne yönelimli genel amaçlı bir programlama dili olarak, Apple firmasının iOS ve MacOS işletim sistemleri için uygulama geliştirmek için oldukça uygundur. Swift geliştirilmeden önce Apple tarafından iOS uygulamalarının geliştirilmesinde temel programlama dili olarak kullanılmıştır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Ruby
+B) Kotlin
+C) Python
+D) Objective C
+E) C++
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Apple'ın Swift'ten önce iOS ve macOS geliştirmede temel dil olarak kullandığı C türevi nesne yönelimli dil Objective C'dir.
+- Sonuç: Doğru cevap Objective C'dir (D).
+
+Soru 10:
+Flutter’da aydınlık(açık) tema modu için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) ThemeData.light()
+B) ThemeCenter.light()
+C) ThemeData.dark()
+D) ThemeScrollView.dark()
+E) ThemeAlert.light()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Aydınlık (açık) tema modu için ThemeData.light(), karanlık tema modu için ThemeData.dark() kullanılır.
+- Sonuç: Doğru cevap ThemeData.light()'dir (A).
+
+Soru 11:
+Aşağıdakilerden hangisi Nielsen’in menü tasarımı için önerdiği rehber listeye göre doğrudur?
+A) Uzun sayfalar için yapışkan menüler kullanılabilmelidir.
+B) Büyük ekranlarda küçük menüler kullanılmalıdır.
+C) İçerik önizlemesine izin verilmemelidir.
+D) Arkaplan ile kontrast oluşturan bağlantı renklerini kullanmaktan kaçınılmalıdır.
+E) Menü bağlantıları etkileşimli görünmemelidir.
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Uzun sayfalarda kullanıcının gezinme seçeneklerine sürekli erişebilmesi için yapışkan (sticky) menüler kullanılabilir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 12:
+Kullanıcılar sık sık sistem fonksiyonlarının seçiminde hata yaparlar ve bu istenmeyen durumdan çok, detaya girmeden çıkmak için açıkça belirtilmiş bir acil çıkışa ihtiyaç duyarlar. Geri alma (undo) ve yeniden yapma (redo) seçenekleri bu amaçla sunulmalıdır.
+Yukarıdaki açıklama Nielsen'in 10 kullanılabilirlik sezgisel içerisindeki hangi ilke kapsamında yer alır?
+A) Hataları önleme
+B) Tutarlılık ve standartlar
+C) Kullanıcı kontrolü ve özgürlük
+D) Sistem ile gerçek dünyanın eşleşmesi
+E) Estetik ve sade tasarım
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Acil çıkış ve Undo/Redo seçenekleri Kullanıcı kontrolü ve özgürlük ilkesi kapsamındadır.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 13:
+I. Vektör imajlar sağlar.
+II. Ram kullanımı diğer IDE'lere kıyasla yüksektir
+III. Tüm Android platformları emülatörle destekler.
+IV. Kısıtlanmış bir destek sunar.
+Yukarıdakilerden hangisi/hangileri Android Studio'nun avantajları arasında yer alır?
+A) Yalnız IV
+B) I ve II
+C) I ve III
+D) II ve III
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Android Studio vektörel imaj desteği sağlar (I) ve tüm Android platformlarını emülatörle destekler (III). Yüksek RAM kullanımı ise dezavantajıdır.
+- Sonuç: Doğru cevap I ve III'tür (C).
+
+Soru 14:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Java
+B) Android Studio
+C) Flutter
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihazlardaki anlık görünümünü sanal olarak test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 15:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Access bir veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+Soru 16:
+-------, bağlantısına tıklandığında Android Studio’ya eklenebilecek eklentiler bulunmaktadır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Customize
+B) Plugins
+C) Editor
+D) Projects
+E) Learn Android Studio
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Android Studio eklentilerine Plugins bölümünden erişilir.
+- Sonuç: Doğru cevap Plugins'tir (B).
+
+Soru 17:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Appbar
+B) Spacer
+C) Drawer
+D) Routes
+E) Home
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Yerleşim içinde esnek boşluk oluşturarak ikonları ortalamak/hizalamak için Spacer kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (B).
+
+Soru 18:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Microsoft Store
+B) Xamarin
+C) Amazon Appstore
+D) Opera Mobil Store
+E) BlackBerry World
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Xamarin bir uygulama mağazası değil, çapraz platform uygulama geliştirme aracıdır.
+- Sonuç: Doğru cevap Xamarin'dir (B).
+
+Soru 19:
+I. Bir alt öğenin kullanılabilir dikey alanını dolduracak şekilde genişlemesi için spacer widget'ı kullanılır.
+II. Row widget'ı, children olarak aldığı Widget'ları yatayda sıralar.
+III. Color parametresi içerisine children tipinde bir değer alır.
+IV. Column widget'ının en önemli özelliklerinden ikisi main axis ve cross axis alignment'tır.
+Yukarıdakilerden hangileri Flutter'da yer alan layout ile ilgili doğrudur?
+A) I ve III
+B) II ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Row widget'ı alt widget'ları yatayda sıralar (II doğru) ve Column widget'ında mainAxisAlignment ile crossAxisAlignment temel hizalama özellikleridir (IV doğru).
+- Sonuç: Doğru cevap II ve IV'tür (C).
+
+Soru 20:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) WCAG
+C) CERN
+D) W3C
+E) ISO
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (B).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 3: DENEME SORULARI 3 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Appbar
+B) Spacer
+C) Drawer
+D) Routes
+E) Home
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Yerleşimde boşluk dengeleyerek ikonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (B).
+
+Soru 2:
+Flutter ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Yapılan değişikliklerin uygulamaya yansıması uzun sürmektedir.
+B) Render motoru olarak mobile-first 2d render motorunu kullanmaktadır.
+C) Uygulama geliştirme süresi uzun sürmektedir.
+D) Linux işletim sisteminde kullanmaya uygun değildir.
+E) IOS işletim sistemli cihazlar için widget desteği yoktur.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter kendi mobile-first 2D render motorunu (Skia/Impeller) kullanır; Hot Reload ile değişiklikleri anında yansıtır ve çoklu platform desteği sunar.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 3:
+Flutter'da SimpleDialog'un şeklini değiştirmek için kullanılması gereken özellik aşağıdakilerden hangisidir?
+A) content
+B) hashCode
+C) shape
+D) alignment
+E) actions
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? SimpleDialog gibi diyalog kutularının geometrik çerçeve biçimini değiştirmek için shape özelliği kullanılır.
+- Sonuç: Doğru cevap shape'tir (C).
+
+Soru 4:
+Flutter’da aydınlık(açık) tema modu için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) ThemeData.light()
+B) ThemeCenter.light()
+C) ThemeData.dark()
+D) ThemeScrollView.dark()
+E) ThemeAlert.light()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Açık tema modu için ThemeData.light() kullanılır.
+- Sonuç: Doğru cevap ThemeData.light()'dir (A).
+
+Soru 5:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapılı bir SDK'dır (I) ve Hot Reload özelliğine sahiptir (II), ancak yalnızca Android'e değil çoklu platformlara çıktı verir (III yanlış).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+Soru 6:
+Üzerinde çalışılan projeye hata ayıklama aracı olarak tanımlanan debuggerların eklenmesi, Android Studio'da araç çubuğunda da yer alan hangi menü aracılığıyla yapılmaktadır?
+A) Run App with Coverage
+B) Project Structure
+C) Sync Project with Gradle Files
+D) Debug App
+E) Attach Debugger to Android Process
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Çalışan bir Android sürecine hata ayıklayıcı (debugger) bağlamak için araç çubuğundaki Attach Debugger to Android Process seçeneği kullanılır.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 7:
+Aşağıdakilerden hangisi mobil uygulama geliştirmek için kullanılan platformlardan biri değildir?
+A) Apache Cordova
+B) React Native
+C) Xamarin
+D) Lua
+E) Solar 2D
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Apache Cordova, React Native, Xamarin ve Solar 2D geliştirme platformudur; Lua ise bir programlama dilidir.
+- Sonuç: Doğru cevap Lua'dır (D).
+
+Soru 8:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) main.py
+B) main.js
+C) index.css
+D) index.php
+E) main.dart
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Flutter projeleri Dart diliyle yazılır ve ana proje kodu main.dart dosyası içinde gerçekleşir.
+- Sonuç: Doğru dosya main.dart'tır (E).
+
+Soru 9:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Android Studio
+B) IDE
+C) Java
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihazlardaki görünümünü sanal olarak test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 10:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır (II yanlış) ve tek bir kod tabanından çalışır (III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 11:
+-------, kullanıcıların uygulamayı kullanarak yapması beklenen işleri ne ölçüde başarabildiğini ifade eder.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Ürün
+B) Etkililik
+C) Verimlilik
+D) Hedefler
+E) Memnuniyet
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Kullanıcının hedeflenen görevi ne ölçüde başarabildiğini ölçen kavram Etkililik kavramıdır.
+- Sonuç: Doğru cevap Etkililik'tir (B).
+
+Soru 12:
+Flutter'da butona basıldığında konsol çıktısı alabilmek için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) onPressed()
+B) voidDialog()
+C) child()
+D) print()
+E) icon()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Butona basılma olayını yakalayıp konsol çıktısı dahil işlem yaptırmak için onPressed() kullanılır.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 13:
+I. İnternet bağlantısı gerektirmeden çalışabilen uygulamalar mevcuttur.
+II. Mobil web sitelerine oranla daha zengin bir kullanıcı deneyimi sunar.
+III. Maliyeti mobil web sitelere oranla daha uygundur.
+IV. Mobil Web sitelerine oranla cihaz fonksiyonlarına erişimi sınırlıdır.
+Yukarıdakilerden hangileri mobil uygulamalar ile ilgili olarak doğrudur?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Mobil uygulamalar internet olmadan çalışabilir (I) ve mobil web sitelerine oranla daha zengin kullanıcı deneyimi sunar (II).
+- Sonuç: Doğru cevap I ve II'dir (A).
+
+Soru 14:
+------- Widget'ı, children olarak aldığı Widget'ları dikey olarak sıralamak için kullanılır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Column
+B) key
+C) Row
+D) direction
+E) clipBehavior
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Alt widget'ları dikey eksende sıralayan widget Column'dur.
+- Sonuç: Doğru cevap Column'dur (A).
+
+Soru 15:
+Aşağıdakilerden hangisi mobil uygulama geliştirilirken kullanılan platformlardan biri değildir?
+A) Flutter
+B) Solar 2D
+C) Qt
+D) Xamarin
+E) Lua
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Lua bir platform değil, programlama dilidir.
+- Sonuç: Doğru cevap Lua'dır (E).
+
+Soru 16:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Routes
+C) Home
+D) Spacer
+E) Appbar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları ve bileşenleri hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 17:
+Genellikle belirli bir işletim sistemi üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türü aşağıdakilerden hangisidir?
+A) İleri web uygulamaları
+B) Web tabanlı uygulamalar
+C) Çapraz platform uygulamalar
+D) Yerel uygulamalar
+E) Hibrit uygulamalar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Tek bir işletim sistemine özel geliştirilen uygulamalara Yerel uygulamalar denir.
+- Sonuç: Doğru cevap Yerel uygulamalar'dır (D).
+
+Soru 18:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Veritabanını yönetmek
+B) Etkileşimi artırmak
+C) Daha fazla gelir elde etmek
+D) Platform bağımsız bir yapıya sahip olmak
+E) Cihazın pil ömrünü uzatmak
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin temel amacı kullanıcı etkileşimini artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (B).
+
+Soru 19:
+Aşağıdakilerden hangisi kullanılabilirlik çalışmaları sürecinde izlenmesi gereken adımlar içinde yer almaz?
+A) Hedef kitlenin siteden beklentilerinin analizi
+B) Test öncesi ve sonrası kullanılacak enstrümanlar neler olacak sorusunun yönlendirilmesi
+C) Uygulamadan beklenen hedeflerin belirlenmesi
+D) Kullanıcı profillerinin çıkarılması
+E) Uygulama geliştirilirken hangi programlama dilinin kullanılacağına karar verilmesi
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Programlama dili seçimi kullanılabilirlik çalışması adımı değildir.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 20:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapıya sahip SDK'dır (I) ve Hot Reload özelliğine sahiptir (II).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 4: DENEME SORULARI 4 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Aşağıdakilerden hangisi Android Studio'da bulunan menüler aracılığıyla yapılabilen işlemler ile ilgili yanlıştır?
+A) Üzerinde çalışılan projeye ayarlar eklenebilir.
+B) Yazı puntosu değiştirilebilir.
+C) Kodun yer değiştirmesi (aşağı satıra, yukarı satıra) sağlanabilir.
+D) APK analiz edilebilir.
+E) Dipnotlardan anlam çıkarılabilir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Ders materyalindeki menü işlemleri sınıflandırmasına göre yanlış seçenek B şıkkıdır.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 2:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Home
+C) Routes
+D) Spacer
+E) Appbar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 3:
+- Çoğu insanın "uygulama" kelimesini duyduğunda aklına gelen ilk uygulama türüdür.
+- Genellikle belirli bir işletim sistemi (iOS, Android, Windows vb.) üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türüdür.
+- Hedef kitleye erişim sağlamak için farklı işletim sistemleri için ayrı uygulamalar tasarlamak gerekmektedir.
+Yukarıda özellikleri verilen mobil uygulama türü aşağıdakilerden hangisidir?
+A) Web tabanlı uygulama
+B) Hibrit uygulama
+C) Çapraz platform uygulama
+D) Yerel uygulama
+E) İleri web uygulaması
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Belirli bir işletim sistemine özel geliştirilen uygulama türü Yerel uygulamadır.
+- Sonuç: Doğru cevap Yerel uygulama'dır (D).
+
+Soru 4:
+I. Vektör imajlar sağlar.
+II. Ram kullanımı diğer IDE'lere kıyasla yüksektir
+III. Tüm Android platformları emülatörle destekler.
+IV. Kısıtlanmış bir destek sunar.
+Yukarıdakilerden hangisi/hangileri Android Studio’nun avantajları arasında yer alır?
+A) Yalnız IV
+B) I ve II
+C) I ve III
+D) II ve III
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Vektör imaj desteği (I) ve tüm Android platformlarını emülatörle desteklemesi (III) Android Studio'nun avantajlarıdır.
+- Sonuç: Doğru cevap I ve III'tür (C).
+
+Soru 5:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapıya sahip bir SDK'dır (I) ve Hot Reload özelliğine sahiptir (II).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+Soru 6:
+C programlama dilinin bir türevi olan -------, nesne yönelimli genel amaçlı bir programlama dili olarak, Apple firmasının iOS ve MacOS işletim sistemleri için uygulama geliştirmek için oldukça uygundur. Swift geliştirilmeden önce Apple tarafından iOS uygulamalarının geliştirilmesinde temel programlama dili olarak kullanılmıştır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Ruby
+B) Kotlin
+C) Python
+D) Objective C
+E) C++
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Swift öncesinde Apple'ın temel programlama dili Objective C'dir.
+- Sonuç: Doğru cevap Objective C'dir (D).
+
+Soru 7:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek bir kod tabanından çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 8:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Routes
+C) Home
+D) Spacer
+E) Appbar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 9:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Java
+B) Android Studio
+C) Flutter
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın anlık görünümünü sanal cihaz üzerinde test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 10:
+I. İnternet bağlantısı gerektirmeden çalışabilen uygulamalar mevcuttur.
+II. Mobil web sitelerine oranla daha zengin bir kullanıcı deneyimi sunar.
+III. Maliyeti mobil web sitelere oranla daha uygundur.
+IV. Mobil Web sitelerine oranla cihaz fonksiyonlarına erişimi sınırlıdır.
+Yukarıdakilerden hangileri mobil uygulamalar ile ilgili olarak doğrudur?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Mobil uygulamalar internet bağlantısı olmadan çalışabilir (I) ve daha zengin kullanıcı deneyimi sunar (II).
+- Sonuç: Doğru cevap I ve II'dir (A).
+
+Soru 11:
+Kullanıcılar sık sık sistem fonksiyonlarının seçiminde hata yaparlar ve bu istenmeyen durumdan çok, detaya girmeden çıkmak için açıkça belirtilmiş bir acil çıkışa ihtiyaç duyarlar. Geri alma (undo) ve yeniden yapma (redo) seçenekleri bu amaçla sunulmalıdır.
+Yukarıdaki açıklama Nielsen'in 10 kullanılabilirlik sezgisel içerisindeki hangi ilke kapsamında yer alır?
+A) Hataları önleme
+B) Tutarlılık ve standartlar
+C) Kullanıcı kontrolü ve özgürlük
+D) Sistem ile gerçek dünyanın eşleşmesi
+E) Estetik ve sade tasarım
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Acil çıkış ve Undo/Redo seçenekleri Kullanıcı kontrolü ve özgürlük ilkesi kapsamındadır.
+- Sonuç: Doğru seçenek C'dir.
+
+Soru 12:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Etkileşimi artırmak
+B) Cihazın pil ömrünü uzatmak
+C) Platform bağımsız bir yapıya sahip olmak
+D) Veritabanını yönetmek
+E) Daha fazla gelir elde etmek
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin temel amacı etkileşimi artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (A).
+
+Soru 13:
+Aşağıdakilerden hangisi Nielsen’in menü tasarımı için önerdiği rehber listeye göre doğrudur?
+A) Büyük ekranlarda küçük menüler kullanılmalıdır.
+B) Uzun sayfalar için yapışkan menüler kullanılabilmelidir.
+C) Menü bağlantıları etkileşimli görünmemelidir.
+D) Arkaplan ile kontrast oluşturan bağlantı renklerini kullanmaktan kaçınılmalıdır.
+E) İçerik önizlemesine izin verilmemelidir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Uzun sayfalarda gezinme kolaylığı için yapışkan (sticky) menüler kullanılabilmelidir.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 14:
+Aşağıdakilerden hangisi Widgetları yatayda sıralamak için kullanılır?
+A) Row
+B) cacheExtent
+C) Column
+D) Spacer
+E) Physics
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Flutter'da Row widget'ı alt widget'ları yatay eksende sıralar.
+- Sonuç: Doğru cevap Row'dur (A).
+
+Soru 15:
+Flutter'da SimpleDialog'un şeklini değiştirmek için kullanılması gereken özellik aşağıdakilerden hangisidir?
+A) actions
+B) hashCode
+C) content
+D) alignment
+E) shape
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? SimpleDialog'un dış geometrik şeklini değiştirmek için shape özelliği kullanılır.
+- Sonuç: Doğru cevap shape'tir (E).
+
+Soru 16:
+------- Widget'ı, children olarak aldığı Widget'ları dikey olarak sıralamak için kullanılır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Column
+B) key
+C) Row
+D) direction
+E) clipBehavior
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Alt widget'ları dikey eksende sıralayan widget Column'dur.
+- Sonuç: Doğru cevap Column'dur (A).
+
+Soru 17:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek kod tabanıyla çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 18:
+Üzerinde çalışılan projeye hata ayıklama aracı olarak tanımlanan debuggerların eklenmesi, Android Studio'da araç çubuğunda da yer alan hangi menü aracılığıyla yapılmaktadır?
+A) Run App with Coverage
+B) Project Structure
+C) Sync Project with Gradle Files
+D) Debug App
+E) Attach Debugger to Android Process
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Çalışan Android sürecine hata ayıklayıcı bağlamak için Attach Debugger to Android Process kullanılır.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 19:
+Flutter ile ilgili aşağıdaki ifadelerden hangisi doğrudur?
+A) Yapılan değişikliklerin uygulamaya yansıması uzun sürmektedir.
+B) Render motoru olarak mobile-first 2d render motorunu kullanmaktadır.
+C) Uygulama geliştirme süresi uzun sürmektedir.
+D) Linux işletim sisteminde kullanmaya uygun değildir.
+E) IOS işletim sistemli cihazlar için widget desteği yoktur.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter kendi mobile-first 2D render motorunu kullanır.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 20:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Access bir veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 5: DENEME SORULARI 5 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+I. Özellikle iOS uygulama geliştirmeyle ilgilenen geliştiriciler için kullanılabilecek açık kaynak kodlu bir dildir.
+II. Objective-C adlı programlama diliyle beraber çalıştırılması ve entegre edilmesi mümkündür.
+III. Hem Python hem de Objective-C'ye oranla daha yavaştır.
+IV. Linux üzerinde uygulamalar çalıştırılması olanaklı değildir.
+Yukardakilerden hangileri Swift programlama dili için doğrudur?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Swift açık kaynak kodlu bir dildir (I doğru) ve Objective-C ile birlikte çalıştırılıp entegre edilebilir (II doğru).
+- Sonuç: Doğru cevap I ve II'dir (A).
+
+Soru 2:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek bir kod tabanıyla çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 3:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Xamarin
+B) Opera Mobil Store
+C) BlackBerry World
+D) Amazon Appstore
+E) Microsoft Store
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Xamarin uygulama mağazası değil, çapraz platform uygulama geliştirme aracıdır.
+- Sonuç: Doğru cevap Xamarin'dir (A).
+
+Soru 4:
+I. Bir alt öğenin kullanılabilir dikey alanını dolduracak şekilde genişlemesi için spacer widget'ı kullanılır.
+II. Row widget'ı, children olarak aldığı Widget'ları yatayda sıralar.
+III. Color parametresi içerisine children tipinde bir değer alır.
+IV. Column widget'ının en önemli özelliklerinden ikisi main axis ve cross axis alignment'tır.
+Yukarıdakilerden hangileri Flutter'da yer alan layout ile ilgili doğrudur?
+A) I ve III
+B) II ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Row alt widget'ları yatayda sıralar (II doğru) ve Column yerleşiminde mainAxisAlignment ile crossAxisAlignment temel özelliklerdir (IV doğru).
+- Sonuç: Doğru cevap II ve IV'tür (C).
+
+Soru 5:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek bir kod tabanından çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 6:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter için yanlış ifadeler II ve III'tür.
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 7:
+Aşağıdakilerden hangisi Nielsen'in 10 Kullanılabilirlik Sezgiseli'nde yer alan ilkelerden biridir?
+A) Estetik ve sade tasarım
+B) Yüksek renk kontrastı
+C) Çoklu kullanıcı girişi
+D) Dikey tasarım zorunluluğu
+E) Arka plan animasyonu
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Estetik ve sade tasarım (Aesthetic and minimalist design) Nielsen'in 10 kullanılabilirlik ilkesinden biridir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 8:
+I. Title
+II. Action
+III. Content
+IV. Child
+Yukardakilerden hangileri uyarı diyaloglarının alabildiği özellikler arasında yer alır?
+A) I ve II
+B) I ve III
+C) III ve IV
+D) I, II ve III
+E) II, III ve IV
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Uyarı diyaloglarında (AlertDialog) title, actions ve content temel özelliklerdir (I, II ve III).
+- Sonuç: Doğru cevap I, II ve III'tür (D).
+
+Soru 9:
+Üzerinde çalışılan projeye hata ayıklama aracı olarak tanımlanan debuggerların eklenmesi, Android Studio'da araç çubuğunda da yer alan hangi menü aracılığıyla yapılmaktadır?
+A) Run App with Coverage
+B) Project Structure
+C) Sync Project with Gradle Files
+D) Debug App
+E) Attach Debugger to Android Process
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Çalışan Android sürecine hata ayıklayıcı bağlamak için Attach Debugger to Android Process kullanılır.
+- Sonuç: Doğru seçenek E'dir.
+
+Soru 10:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) main.py
+B) main.js
+C) index.css
+D) index.php
+E) main.dart
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Flutter uygulamaları Dart diliyle yazılır ve ana proje kodu main.dart dosyası içinde yer alır.
+- Sonuç: Doğru dosya main.dart'tır (E).
+
+Soru 11:
+Aşağıdakilerden hangisi Android Studio'da bulunan menüler aracılığıyla yapılabilen işlemler ile ilgili yanlıştır?
+A) Üzerinde çalışılan projeye ayarlar eklenebilir.
+B) Yazı puntosu değiştirilebilir.
+C) Kodun yer değiştirmesi (aşağı satıra, yukarı satıra) sağlanabilir.
+D) APK analiz edilebilir.
+E) Dipnotlardan anlam çıkarılabilir.
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Ders materyalindeki menü işlemleri sınıflandırmasına göre yanlış seçenek B şıkkıdır.
+- Sonuç: Doğru seçenek B'dir.
+
+Soru 12:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) W3C
+C) WCAG
+D) ISO
+E) CERN
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (C).
+
+Soru 13:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Java
+B) Android Studio
+C) Flutter
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihazlardaki anlık görünümünü test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 14:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Routes
+C) Home
+D) Spacer
+E) Appbar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 15:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) IDE
+B) Emülatör
+C) NDK
+D) Java
+E) Android Studio
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihazlardaki görünümünü sanal olarak test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (B).
+
+Soru 16:
+-------, bağlantısına tıklandığında Android Studio’ya eklenebilecek eklentiler bulunmaktadır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Customize
+B) Plugins
+C) Editor
+D) Projects
+E) Learn Android Studio
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Android Studio eklentilerine Plugins bölümünden erişilir.
+- Sonuç: Doğru cevap Plugins'tir (B).
+
+Soru 17:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Verimlilik
+B) Sezgisellik
+C) Kullanılabilirlik
+D) Erişilebilirlik
+E) Ergonomi
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşiminin tasarımını ve anlaşılabilirliğini inceleyen alan Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (C).
+
+Soru 18:
+Aşağıdakilerden hangisi mobil uygulama geliştirirken kullanılan platformlardan biri değildir?
+A) Apache Cordova
+B) React Native
+C) Xamarin
+D) Lua
+E) Solar 2D
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Lua bir platform değil, programlama dilidir.
+- Sonuç: Doğru cevap Lua'dır (D).
+
+Soru 19:
+Flutter’da aydınlık(açık) tema modu için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) ThemeData.light()
+B) ThemeCenter.light()
+C) ThemeData.dark()
+D) ThemeScrollView.dark()
+E) ThemeAlert.light()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Aydınlık (açık) tema modu için ThemeData.light() kullanılır.
+- Sonuç: Doğru cevap ThemeData.light()'dir (A).
+
+Soru 20:
+Flutter'da ekrana sığmayacak kadar çok veri olduğunda kaydırabilir(scroll) şekilde kullanılabilen widget türü aşağıdakilerden hangisidir?
+A) cacheExtent
+B) Child
+C) focusNode
+D) shrinkWrap
+E) ListView builder
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uzun ve dinamik veri listelerini kaydırılabilir biçimde oluşturmak için ListView.builder (ListView builder) widget'ı kullanılır.
+- Sonuç: Doğru seçenek E'dir.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 6: DENEME SORULARI 6 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Home
+C) Routes
+D) Spacer
+E) Appbar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 2:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Xamarin
+B) Opera Mobil Store
+C) BlackBerry World
+D) Amazon Appstore
+E) Microsoft Store
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Xamarin uygulama mağazası değil, çapraz platform uygulama geliştirme platformudur.
+- Sonuç: Doğru cevap Xamarin'dir (A).
+
+Soru 3:
+C programlama dilinin bir türevi olan -------, nesne yönelimli genel amaçlı bir programlama dili olarak, Apple firmasının iOS ve MacOS işletim sistemleri için uygulama geliştirmek için oldukça uygundur. Swift geliştirilmeden önce Apple tarafından iOS uygulamalarının geliştirilmesinde temel programlama dili olarak kullanılmıştır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Ruby
+B) Kotlin
+C) Python
+D) Objective C
+E) C++
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Swift öncesinde Apple'ın temel programlama dili Objective C'dir.
+- Sonuç: Doğru cevap Objective C'dir (D).
+
+Soru 4:
+I. Bir alt öğenin kullanılabilir dikey alanını dolduracak şekilde genişlemesi için spacer widget'ı kullanılır.
+II. Row widget'ı, children olarak aldığı Widget'ları yatayda sıralar.
+III. Color parametresi içerisine children tipinde bir değer alır.
+IV. Column widget'ının en önemli özelliklerinden ikisi main axis ve cross axis alignment'tır.
+Yukarıdakilerden hangileri Flutter'da yer alan layout ile ilgili doğrudur?
+A) I ve III
+B) II ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Row alt widget'ları yatayda sıralar (II doğru) ve Column yerleşiminde mainAxisAlignment ile crossAxisAlignment temel özelliklerdir (IV doğru).
+- Sonuç: Doğru cevap II ve IV'tür (C).
+
+Soru 5:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) index.php
+B) main.dart
+C) main.js
+D) main.py
+E) index.css
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter uygulamaları Dart diliyle yazılır ve ana proje kodu main.dart dosyası içinde yer alır.
+- Sonuç: Doğru dosya main.dart'tır (B).
+
+Soru 6:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) CERN
+B) W3C
+C) ISO
+D) WCAG
+E) WAI
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (D).
+
+Soru 7:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Access bir veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+Soru 8:
+Aşağıdakilerden hangisi Android Studio’da bulunan menülerde yapılabilecek özellikler arasında yer almaz?
+A) Ayarlar açılabilir ve Android Studio'nun ayarları değiştirilebilir.
+B) Kod yazarken kod tamamlama sağlanabilir.
+C) APK analiz edilebilir.
+D) Bir işlem yapıldığı zaman geri alınması mümkün değildir.
+E) Projeye nihai hali verildiğinde dışa aktarılabilir
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Android Studio'da Edit > Undo komutuyla yapılan işlemler geri alınabilir.
+- Sonuç: Doğru seçenek D'dir.
+
+Soru 9:
+I. Vektör imajlar sağlar.
+II. Ram kullanımı diğer IDE'lere kıyasla yüksektir
+III. Tüm Android platformları emülatörle destekler.
+IV. Kısıtlanmış bir destek sunar.
+Yukarıdakilerden hangisi/hangileri Android Studio’nun avantajları arasında yer alır?
+A) Yalnız IV
+B) I ve II
+C) I ve III
+D) II ve III
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Vektör imaj desteği (I) ve tüm Android platformlarını emülatörle desteklemesi (III) Android Studio'nun avantajlarıdır.
+- Sonuç: Doğru cevap I ve III'tür (C).
+
+Soru 10:
+I. Bir web tarayıcısı aracılığıyla kullanılamazlar.
+II. Akıllı saatlerde de mobil uygulamalar kullanılabilmektedir.
+III. Mobil uygulamalar sadece internet bağlantısı ile kullanılabilirler.
+IV. Mobil uygulamalar, taşınabilir aygıtta kullanılmak üzere geliştirilmiş uygulama türüdür.
+Yukarıdakilerden hangileri mobil uygulamalar için doğrudur?
+A) I ve II
+B) I ve III
+C) I ve IV
+D) II ve III
+E) II ve IV
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Akıllı saat gibi taşınabilir giyilebilir cihazlarda da mobil uygulamalar kullanılabilir (II) ve mobil uygulamalar taşınabilir aygıtlarda çalışmak üzere geliştirilen yazılım türüdür (IV).
+- Sonuç: Doğru cevap II ve IV'tür (E).
+
+Soru 11:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapıya sahip SDK'dır (I) ve Hot Reload özelliğine sahiptir (II).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+Soru 12:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Appbar
+B) Spacer
+C) Drawer
+D) Routes
+E) Home
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (B).
+
+Soru 13:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Kullanılabilirlik
+B) Verimlilik
+C) Erişilebilirlik
+D) Sezgisellik
+E) Ergonomi
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşimini ve fonksiyonel anlaşılabilirliği inceleyen kavram Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (A).
+
+Soru 14:
+- Çoğu insanın "uygulama" kelimesini duyduğunda aklına gelen ilk uygulama türüdür.
+- Genellikle belirli bir işletim sistemi (iOS, Android, Windows vb.) üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türüdür.
+- Hedef kitleye erişim sağlamak için farklı işletim sistemleri için ayrı uygulamalar tasarlamak gerekmektedir.
+Yukarıda özellikleri verilen mobil uygulama türü aşağıdakilerden hangisidir?
+A) Yerel uygulama
+B) Çapraz platform uygulama
+C) Hibrit uygulama
+D) Web tabanlı uygulama
+E) İleri web uygulaması
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Belirli bir işletim sistemine özel geliştirilen uygulama türü Yerel uygulamadır.
+- Sonuç: Doğru cevap Yerel uygulama'dır (A).
+
+Soru 15:
+Aşağıdakilerden hangisi Nielsen’in menü tasarımı için önerdiği rehber listeye göre doğrudur?
+A) Uzun sayfalar için yapışkan menüler kullanılabilmelidir.
+B) Büyük ekranlarda küçük menüler kullanılmalıdır.
+C) İçerik önizlemesine izin verilmemelidir.
+D) Arkaplan ile kontrast oluşturan bağlantı renklerini kullanmaktan kaçınılmalıdır.
+E) Menü bağlantıları etkileşimli görünmemelidir.
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Uzun sayfalarda yapışkan (sticky) menüler kullanılabilmelidir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 16:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Routes
+C) Appbar
+D) Spacer
+E) Home
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 17:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Platform bağımsız bir yapıya sahip olmak
+B) Daha fazla gelir elde etmek
+C) Cihazın pil ömrünü uzatmak
+D) Veritabanını yönetmek
+E) Etkileşimi artırmak
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin temel amacı etkileşimi artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (E).
+
+Soru 18:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Veritabanını yönetmek
+B) Etkileşimi artırmak
+C) Daha fazla gelir elde etmek
+D) Platform bağımsız bir yapıya sahip olmak
+E) Cihazın pil ömrünü uzatmak
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin temel amacı etkileşimi artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (B).
+
+Soru 19:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) WCAG
+C) CERN
+D) W3C
+E) ISO
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (B).
+
+Soru 20:
+-------'nin temel amacı, hazırlanan tasarımlarda tutarlılığı ve uyumluluğu sağlamaktır.
+Yukarıdaki boşluğu aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Kullanılabilirlik testleri
+B) Model temelli yaklaşım
+C) Sezgiseller
+D) Tasarım rehberleri
+E) Uzman değerlendirmeleri
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Tasarım rehberleri (Design Guidelines) hazırlanan arayüzlerde tutarlılığı ve platform uyumluluğunu sağlar.
+- Sonuç: Doğru cevap Tasarım rehberleri'dir (D).
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 7: DENEME SORULARI 7 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapıya sahip SDK'dır (I) ve Hot Reload özelliğine sahiptir (II).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+Soru 2:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Microsoft Store
+B) Xamarin
+C) Amazon Appstore
+D) Opera Mobil Store
+E) BlackBerry World
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Xamarin uygulama mağazası değil, çapraz platform uygulama geliştirme aracıdır.
+- Sonuç: Doğru cevap Xamarin'dir (B).
+
+Soru 3:
+Kullanılabilirlik kavramının ortaya çıkmasında öncü olan ve "insanın yaptığı iş ile insan arasında işleyen yasaların anlaşılmaya çalışılması" olarak tanımlanan kavram aşağıdakilerden hangisidir?
+A) Yapay zekâ
+B) Arayüz mühendisliği
+C) Bilişsel modelleme
+D) Ergonomi
+E) Bilgi sistemleri
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İnsan ile yaptığı iş arasındaki yasaları inceleyen ve kullanılabilirliğe öncülük eden disiplin Ergonomi'dir.
+- Sonuç: Doğru cevap Ergonomi'dir (D).
+
+Soru 4:
+Aşağıdakilerden hangisi Widgetları yatayda sıralamak için kullanılır?
+A) Row
+B) cacheExtent
+C) Column
+D) Spacer
+E) Physics
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Flutter'da Row widget'ı alt widget'ları yatay eksende sıralar.
+- Sonuç: Doğru cevap Row'dur (A).
+
+Soru 5:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) CERN
+B) W3C
+C) ISO
+D) WCAG
+E) WAI
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (D).
+
+Soru 6:
+I. Özellikle iOS uygulama geliştirmeyle ilgilenen geliştiriciler için kullanılabilecek açık kaynak kodlu bir dildir.
+II. Objective-C adlı programlama diliyle beraber çalıştırılması ve entegre edilmesi mümkündür.
+III. Hem Python hem de Objective-C'ye oranla daha yavaştır.
+IV. Linux üzerinde uygulamalar çalıştırılması olanaklı değildir.
+Yukardakilerden hangileri Swift programlama dili için doğrudur?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Swift açık kaynak kodlu bir dildir (I) ve Objective-C ile birlikte çalıştırılabilir (II).
+- Sonuç: Doğru cevap I ve II'dir (A).
+
+Soru 7:
+I. Araç
+II. Verimlilik
+III. Çevre
+IV. Etkililik
+Yukarıdakilerden hangisi/hangileri ISO 9241-11 standardına göre kullanım bağlamı arasında yer alır?
+A) Yalnız IV
+B) I ve II
+C) I ve III
+D) II ve III
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? ISO 9241-11'e göre kullanım bağlamı kullanıcılar, görevler, araçlar/ekipmanlar (I) ve fiziksel/sosyal çevreden (III) oluşur; etkililik ve verimlilik kullanılabilirlik ölçütleridir.
+- Sonuç: Doğru cevap I ve III'tür (C).
+
+Soru 8:
+Flutter'da ikonları ortalamak için kullanılan widget aşağıdakilerden hangisidir?
+A) Drawer
+B) Routes
+C) Appbar
+D) Spacer
+E) Home
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? İkonları hizalamak/ortalamak için Spacer widget'ı kullanılır.
+- Sonuç: Doğru cevap Spacer'dır (D).
+
+Soru 9:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WCAG
+B) W3C
+C) WAI
+D) CERN
+E) ISO
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (A).
+
+Soru 10:
+-------, telefon/akıllı telefon, tablet, akıllı saat veya akıllı gözlük gibi bir taşınabilir aygıtta çalışacak şekilde geliştirilen bir yazılım türüdür.
+Yukarıdaki tanımda boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) İşletim sistemi
+B) Scala
+C) Flutter
+D) Mobil uygulama
+E) Bellenim
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Akıllı telefon, tablet, akıllı saat veya akıllı gözlük gibi taşınabilir aygıtlarda çalışan yazılımlara Mobil uygulama denir.
+- Sonuç: Doğru cevap Mobil uygulama'dır (D).
+
+Soru 11:
+Flutter'da SimpleDialog'un şeklini değiştirmek için kullanılması gereken özellik aşağıdakilerden hangisidir?
+A) content
+B) hashCode
+C) shape
+D) alignment
+E) actions
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? SimpleDialog'un şeklini değiştirmek için shape özelliği kullanılır.
+- Sonuç: Doğru cevap shape'tir (C).
+
+Soru 12:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Access bir veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+Soru 13:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) W3C
+C) WCAG
+D) ISO
+E) CERN
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (C).
+
+Soru 14:
+- Çoğu insanın "uygulama" kelimesini duyduğunda aklına gelen ilk uygulama türüdür.
+- Genellikle belirli bir işletim sistemi (iOS, Android, Windows vb.) üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türüdür.
+- Hedef kitleye erişim sağlamak için farklı işletim sistemleri için ayrı uygulamalar tasarlamak gerekmektedir.
+Yukarıda özellikleri verilen mobil uygulama türü aşağıdakilerden hangisidir?
+A) Yerel uygulama
+B) Çapraz platform uygulama
+C) Hibrit uygulama
+D) Web tabanlı uygulama
+E) İleri web uygulaması
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Belirli bir işletim sistemine özel geliştirilen uygulama türü Yerel uygulamadır.
+- Sonuç: Doğru cevap Yerel uygulama'dır (A).
+
+Soru 15:
+Flutter’da ara yüz bileşenlerinin temel amacı aşağıdakilerden hangisidir?
+A) Etkileşimi artırmak
+B) Cihazın pil ömrünü uzatmak
+C) Platform bağımsız bir yapıya sahip olmak
+D) Veritabanını yönetmek
+E) Daha fazla gelir elde etmek
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Arayüz bileşenlerinin temel amacı etkileşimi artırmaktır.
+- Sonuç: Doğru cevap Etkileşimi artırmak'tır (A).
+
+Soru 16:
+Aşağıdakilerden hangisi bir mobil uygulama mağazası değildir?
+A) Xamarin
+B) Opera Mobil Store
+C) BlackBerry World
+D) Amazon Appstore
+E) Microsoft Store
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Xamarin uygulama mağazası değil, çapraz platform uygulama geliştirme platformudur.
+- Sonuç: Doğru cevap Xamarin'dir (A).
+
+Soru 17:
+Android Studio’da Flutter projesi oluşturulduktan sonra proje yazımı aşağıdaki dosyalardan hangisinin içerisinde gerçekleşir?
+A) index.php
+B) main.dart
+C) main.js
+D) main.py
+E) index.css
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter uygulamaları Dart diliyle yazılır ve ana proje kodu main.dart dosyasında yer alır.
+- Sonuç: Doğru dosya main.dart'tır (B).
+
+Soru 18:
+Flutter'da tema ayarlarını aydınlık(açık) moda geçirmek için kullanılması gereken fonksiyon aşağıdakilerden hangisidir?
+A) ThemeData.dark()
+B) ThemeData.title()
+C) ThemData.grey()
+D) ThemeData.light()
+E) ThemeData.color()
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Tema ayarlarını aydınlık (açık) moda geçirmek için ThemeData.light() kullanılır.
+- Sonuç: Doğru cevap ThemeData.light()'dir (D).
+
+Soru 19:
+I. Title
+II. Action
+III. Content
+IV. Child
+Yukardakilerden hangileri uyarı diyaloglarının alabildiği özellikler arasında yer alır?
+A) I ve II
+B) I ve III
+C) III ve IV
+D) I, II ve III
+E) II, III ve IV
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Uyarı diyaloglarında title, actions ve content temel özelliklerdir (I, II ve III).
+- Sonuç: Doğru cevap I, II ve III'tür (D).
+
+Soru 20:
+Responsive (mobil uyumlu) tasarımın amacı aşağıdakilerden hangisidir?
+A) İnternet hızını artırmak
+B) Farklı ekran boyutlarına göre uyum sağlamak
+C) Sadece masaüstü cihazlarda görünümü iyileştirmek
+D) Menülerde animasyon kullanmak
+E) Görselleri küçültmek
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Responsive tasarımın temel amacı telefon, tablet ve masaüstü gibi farklı ekran boyutlarına göre uyum sağlamaktır.
+- Sonuç: Doğru cevap B şıkkındadır.
+
+
+--------------------------------------------------------------------------------
+BÖLÜM 8: DENEME SORULARI 8 (20 SORU)
+--------------------------------------------------------------------------------
+
+Soru 1:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Ergonomi
+B) Sezgisellik
+C) Erişilebilirlik
+D) Verimlilik
+E) Kullanılabilirlik
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşimini ve fonksiyonel anlaşılabilirliği inceleyen kavram Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (E).
+
+Soru 2:
+Geliştirilen bir mobil uygulamada, anlık olarak uygulamanın mobil cihazlarda nasıl görüneceğinin kontrol edilebilmesi için aşağıdakilerden hangisi kullanılır?
+A) Android Studio
+B) IDE
+C) Java
+D) NDK
+E) Emülatör
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Uygulamanın mobil cihazlardaki görünümünü sanal olarak test etmek için Emülatör kullanılır.
+- Sonuç: Doğru cevap Emülatör'dür (E).
+
+Soru 3:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) CERN
+B) W3C
+C) ISO
+D) WCAG
+E) WAI
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (D).
+
+Soru 4:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Verimlilik
+B) Sezgisellik
+C) Kullanılabilirlik
+D) Erişilebilirlik
+E) Ergonomi
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşiminin tasarımını ve anlaşılabilirliğini inceleyen alan Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (C).
+
+Soru 5:
+Dünya Çapında Ağ Konsorsiyumu Web Erişilebilirlik Girişiminin yayınladığı rehber hangi isimle adlandırılır?
+A) WAI
+B) WCAG
+C) CERN
+D) W3C
+E) ISO
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? W3C / WAI tarafından yayımlanan erişilebilirlik rehberi WCAG'dir.
+- Sonuç: Doğru cevap WCAG'dir (B).
+
+Soru 6:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek bir kod tabanından çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 7:
+Aşağıdakilerden hangisi Flutter tarafından sağlanan butonlardan biri değildir?
+A) PressedButton
+B) TextButton
+C) ElevatedButton
+D) OutlinedButton
+E) IconButton
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Flutter'da TextButton, ElevatedButton, OutlinedButton ve IconButton widget'ları vardır; PressedButton diye bir buton widget'ı yoktur.
+- Sonuç: Doğru cevap PressedButton'dır (A).
+
+Soru 8:
+Genellikle belirli bir işletim sistemi üzerinde çalışacak şekilde özel olarak geliştirilen uygulama türü aşağıdakilerden hangisidir?
+A) İleri web uygulamaları
+B) Web tabanlı uygulamalar
+C) Çapraz platform uygulamalar
+D) Yerel uygulamalar
+E) Hibrit uygulamalar
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Belirli bir işletim sistemine özel geliştirilen uygulamalara Yerel uygulamalar denir.
+- Sonuç: Doğru cevap Yerel uygulamalar'dır (D).
+
+Soru 9:
+-------, telefon/akıllı telefon, tablet, akıllı saat veya akıllı gözlük gibi bir taşınabilir aygıtta çalışacak şekilde geliştirilen bir yazılım türüdür.
+Yukarıdaki tanımda boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) İşletim sistemi
+B) Scala
+C) Flutter
+D) Mobil uygulama
+E) Bellenim
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Taşınabilir aygıtlarda çalışan yazılımlara Mobil uygulama denir.
+- Sonuç: Doğru cevap Mobil uygulama'dır (D).
+
+Soru 10:
+I. Dart tarafından desteklenmektedir.
+II. Lisanslı bir platformdur.
+III. Birden fazla kod tabanı kullanmaktadır.
+IV. JavaScript'in yanı sıra ARM veya Intel makine kodunu derlemektedir.
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan platformlardan biri olan Flutter için yanlıştır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter açık kaynaklıdır ve tek bir kod tabanıyla çalışır (II ve III yanlış).
+- Sonuç: Doğru cevap II ve III'tür (C).
+
+Soru 11:
+-------, bağlantısına tıklandığında Android Studio’ya eklenebilecek eklentiler bulunmaktadır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Customize
+B) Plugins
+C) Editor
+D) Projects
+E) Learn Android Studio
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Android Studio eklentilerine Plugins bölümünden erişilir.
+- Sonuç: Doğru cevap Plugins'tir (B).
+
+Soru 12:
+------- Widget'ı, children olarak aldığı Widget'ları dikey olarak sıralamak için kullanılır.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Column
+B) key
+C) Row
+D) direction
+E) clipBehavior
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Alt widget'ları dikey eksende sıralayan widget Column'dur.
+- Sonuç: Doğru cevap Column'dur (A).
+
+Soru 13:
+Aşağıdakilerden hangisi Nielsen'in 10 Kullanılabilirlik Sezgiseli'nde yer alan ilkelerden biridir?
+A) Estetik ve sade tasarım
+B) Yüksek renk kontrastı
+C) Çoklu kullanıcı girişi
+D) Dikey tasarım zorunluluğu
+E) Arka plan animasyonu
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Estetik ve sade tasarım Nielsen'in 10 kullanılabilirlik ilkesinden biridir.
+- Sonuç: Doğru seçenek A'dır.
+
+Soru 14:
+Aşağıdakilerden hangisi ListView'ın kaç elemanlı olduğunu belirlemek için kullanılan parametredir?
+A) itemExtent
+B) itemCount
+C) controller
+D) key
+E) prototypeItem
+Doğru Cevap: B
+Detaylı Anlatım:
+- Neden böyle? Flutter'da ListView.builder gibi liste widget'larında toplam eleman sayısını belirleyen parametre itemCount parametresidir.
+- Sonuç: Doğru cevap itemCount'tur (B).
+
+Soru 15:
+-------, bir bilgisayar programı, mobil uygulama veya web arayüzü ile etkileşimin nasıl tasarlandığını, görselliğini ve fonksiyonel anlaşılabilirliğini inceler.
+Yukarıdaki cümlede boş bırakılan yeri aşağıdakilerden hangisi doğru şekilde tamamlar?
+A) Kullanılabilirlik
+B) Ergonomi
+C) Sezgisellik
+D) Erişilebilirlik
+E) Verimlilik
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Arayüz etkileşimini ve fonksiyonel anlaşılabilirliği inceleyen kavram Kullanılabilirlik'tir.
+- Sonuç: Doğru cevap Kullanılabilirlik'tir (A).
+
+Soru 16:
+C programlama dilinin bir türevi olan -------, nesne yönelimli genel amaçlı bir programlama dili olarak, Apple firmasının iOS ve MacOS işletim sistemleri için uygulama geliştirmek için oldukça uygundur. Swift geliştirilmeden önce Apple tarafından iOS uygulamalarının geliştirilmesinde temel programlama dili olarak kullanılmıştır.
+Yukarıdaki açıklamada boş bırakılan yeri aşağıdakilerden hangisi doğru bir şekilde tamamlar?
+A) Ruby
+B) Kotlin
+C) Python
+D) Objective C
+E) C++
+Doğru Cevap: D
+Detaylı Anlatım:
+- Neden böyle? Swift öncesinde Apple'ın temel programlama dili Objective C'dir.
+- Sonuç: Doğru cevap Objective C'dir (D).
+
+Soru 17:
+I. Java
+II. Scala
+III. Kotlin
+IV. Access
+Yukarıdakilerden hangileri mobil uygulama geliştirmek için kullanılan programlama dilleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve IV
+D) III ve IV
+E) I, II ve III
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Java, Scala ve Kotlin programlama dilleridir; Access bir veritabanı yönetim sistemidir.
+- Sonuç: Doğru cevap I, II ve III'tür (E).
+
+Soru 18:
+I. Esnek yapıya sahip SDK'dır.
+II. Hot Reload özelliğine sahiptir.
+III. Yalnızca Android işletim sistemli cihazlar için uygulama geliştirmeye olanak tanır.
+Yukarıdakilerden hangisi/hangileri Flutter’ın özelliklerindendir?
+A) Yalnız I
+B) Yalnız II
+C) I ve II
+D) I ve III
+E) II ve III
+Doğru Cevap: C
+Detaylı Anlatım:
+- Neden böyle? Flutter esnek yapıya sahip SDK'dır (I) ve Hot Reload özelliğine sahiptir (II).
+- Sonuç: Doğru cevap I ve II'dir (C).
+
+Soru 19:
+I. Windows için 32-bit Microsoft Windows işletim sistemi
+II. MacOS için en az 4 GB RAM
+III. Minimum 8 GB boş disk (IDE + Android SDK + Android Emülatör)
+IV. Linux için en az 8 GB RAM
+Yukarıdakilerden hangileri Android Studio için kurulum gereksinimleri arasında yer alır?
+A) I ve II
+B) I ve III
+C) II ve III
+D) II ve IV
+E) III ve IV
+Doğru Cevap: E
+Detaylı Anlatım:
+- Neden böyle? Android Studio kurulumu için en az 8 GB RAM ve minimum 8 GB boş disk alanı gereklidir.
+- Sonuç: Doğru cevap III ve IV'tür (E).
+
+Soru 20:
+Flutter’da aydınlık(açık) tema modu için aşağıdaki fonksiyonlardan hangisi kullanılır?
+A) ThemeData.light()
+B) ThemeCenter.light()
+C) ThemeData.dark()
+D) ThemeScrollView.dark()
+E) ThemeAlert.light()
+Doğru Cevap: A
+Detaylı Anlatım:
+- Neden böyle? Aydınlık (açık) tema modu için ThemeData.light() kullanılır.
+- Sonuç: Doğru cevap ThemeData.light()'dir (A).
