@@ -229,9 +229,11 @@ function splitStemAndCode(stemLines) {
 }
 
 /**
- * Builds a canonical deduplication key from questionText + codeBlock.
+ * Builds a canonical deduplication key from course + questionText + codeBlock + diagram + correctAnswerText.
+ * Including correctAnswerText ensures questions with identical stems but different answer variants
+ * (e.g. VirtualBox vs VMware vs KVM) are never merged incorrectly.
  */
-function buildDedupKey(course, questionText, codeBlock, diagram) {
+function buildDedupKey(course, questionText, codeBlock, diagram, correctAnswerText) {
   const norm = (str) =>
     (str || '')
       .replace(/[“”]/g, '"')
@@ -241,7 +243,7 @@ function buildDedupKey(course, questionText, codeBlock, diagram) {
       .trim()
       .toLocaleLowerCase('tr-TR');
 
-  return `${norm(course)}||${norm(questionText)}||${norm(codeBlock)}||${norm(diagram?.raw)}`;
+  return `${norm(course)}||${norm(questionText)}||${norm(codeBlock)}||${norm(diagram?.raw)}||${norm(correctAnswerText)}`;
 }
 
 /**
@@ -421,7 +423,8 @@ function main() {
   const duplicateLog = [];
 
   for (const q of allRaw) {
-    const key = buildDedupKey(q.course, q.questionText, q.codeBlock, q.diagram);
+    const correctAnswerText = q.options && q.correctAnswer ? q.options[q.correctAnswer] : '';
+    const key = buildDedupKey(q.course, q.questionText, q.codeBlock, q.diagram, correctAnswerText);
     if (!uniqueMap.has(key)) {
       uniqueMap.set(key, {
         ...q,
@@ -433,6 +436,11 @@ function main() {
       existing.occurrences += 1;
       if (!existing.sections.includes(q.section)) {
         existing.sections.push(q.section);
+      }
+      // Prefer version with more options (e.g. 5 options over 4)
+      if (Object.keys(q.options || {}).length > Object.keys(existing.options || {}).length) {
+        existing.options = q.options;
+        existing.correctAnswer = q.correctAnswer;
       }
       // Prefer longer/more informative explanation if existing was empty
       if (!existing.explanation && q.explanation) {

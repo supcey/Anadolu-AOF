@@ -2,6 +2,7 @@
   'use strict';
 
   const STORAGE_KEY = 'aof_vize_exam_state_v1';
+  const THEME_STORAGE_KEY = 'aof_vize_theme_v1';
 
   const state = {
     allQuestions: [],
@@ -30,6 +31,7 @@
     statWrong: document.getElementById('stat-wrong'),
     statRemaining: document.getElementById('stat-remaining'),
     statTotal: document.getElementById('stat-total'),
+    btnTheme: document.getElementById('btn-theme'),
     btnReset: document.getElementById('btn-reset'),
     courseTitle: document.getElementById('course-title'),
     examMeta: document.getElementById('exam-meta'),
@@ -254,59 +256,59 @@
         <svg viewBox="0 0 560 448" role="img" aria-label="Akış Diyagramı: Başla, x ve y girdisi, x büyüktür y koşulu, Hayır ve Evet dalları, Sonuç çıktısı, Bitir" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <marker id="${markerId}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111" />
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--text-primary)" />
             </marker>
           </defs>
 
           <!-- Başla (Oval / Terminal) -->
-          <rect x="215" y="12" width="130" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="280" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Başla</text>
+          <rect x="215" y="12" width="130" height="38" rx="19" ry="19" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="280" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="var(--text-primary)">Başla</text>
 
           <!-- Arrow: Başla -> Input -->
-          <line x1="280" y1="50" x2="280" y2="72" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <line x1="280" y1="50" x2="280" y2="72" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
 
           <!-- Input Parallelogram: x, y -->
-          <polygon points="222,74 352,74 338,112 208,112" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="280" y="98" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#111111">x, y</text>
+          <polygon points="222,74 352,74 338,112 208,112" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="280" y="98" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="var(--text-primary)">x, y</text>
 
           <!-- Arrow: Input -> Decision -->
-          <line x1="280" y1="112" x2="280" y2="136" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <line x1="280" y1="112" x2="280" y2="136" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
 
           <!-- Decision Diamond: x > y ? -->
-          <polygon points="280,138 354,178 280,218 206,178" fill="#FAFAFA" stroke="#111111" stroke-width="1.6" />
-          <text x="280" y="183" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#111111">x &gt; y ?</text>
+          <polygon points="280,138 354,178 280,218 206,178" fill="var(--bg-subtle)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="280" y="183" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="var(--text-primary)">x &gt; y ?</text>
 
           <!-- Left Branch (Hayır) -->
-          <polyline points="206,178 120,178 120,244" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
-          <text x="163" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111111">Hayır</text>
+          <polyline points="206,178 120,178 120,244" fill="none" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <text x="163" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="var(--text-primary)">Hayır</text>
 
           <!-- Left Process Box -->
-          <rect x="20" y="246" width="200" height="46" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="120" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#111111">Sonuç = (x)² + (y × 0,7)</text>
+          <rect x="20" y="246" width="200" height="46" rx="2" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="120" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="var(--text-primary)">Sonuç = (x)² + (y × 0,7)</text>
 
           <!-- Right Branch (Evet) -->
-          <polyline points="354,178 440,178 440,244" fill="none" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
-          <text x="397" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#111111">Evet</text>
+          <polyline points="354,178 440,178 440,244" fill="none" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <text x="397" y="170" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="var(--text-primary)">Evet</text>
 
           <!-- Right Process Box -->
-          <rect x="340" y="246" width="200" height="46" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="440" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#111111">Sonuç = (x × 0,7) + (y)²</text>
+          <rect x="340" y="246" width="200" height="46" rx="2" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="440" y="274" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="var(--text-primary)">Sonuç = (x × 0,7) + (y)²</text>
 
           <!-- Merge Lines to Output -->
-          <polyline points="120,292 120,322 280,322" fill="none" stroke="#111111" stroke-width="1.5" />
-          <polyline points="440,292 440,322 280,322" fill="none" stroke="#111111" stroke-width="1.5" />
-          <line x1="280" y1="322" x2="280" y2="342" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <polyline points="120,292 120,322 280,322" fill="none" stroke="var(--text-primary)" stroke-width="1.5" />
+          <polyline points="440,292 440,322 280,322" fill="none" stroke="var(--text-primary)" stroke-width="1.5" />
+          <line x1="280" y1="322" x2="280" y2="342" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
 
           <!-- Output Parallelogram: Sonuç -->
-          <polygon points="222,344 352,344 338,382 208,382" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="280" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Sonuç</text>
+          <polygon points="222,344 352,344 338,382 208,382" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="280" y="368" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="var(--text-primary)">Sonuç</text>
 
           <!-- Arrow: Output -> Bitir -->
-          <line x1="280" y1="382" x2="280" y2="402" stroke="#111111" stroke-width="1.5" marker-end="url(#${markerId})" />
+          <line x1="280" y1="382" x2="280" y2="402" stroke="var(--text-primary)" stroke-width="1.5" marker-end="url(#${markerId})" />
 
           <!-- Bitir (Oval / Terminal) -->
-          <rect x="215" y="404" width="130" height="36" rx="18" ry="18" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-          <text x="280" y="427" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#111111">Bitir</text>
+          <rect x="215" y="404" width="130" height="36" rx="18" ry="18" fill="var(--bg-paper)" stroke="var(--text-primary)" stroke-width="1.6" />
+          <text x="280" y="427" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="var(--text-primary)">Bitir</text>
         </svg>
         <figcaption class="diagram-figure__caption">Akış Diyagramı</figcaption>
       `;
@@ -331,18 +333,18 @@
           </defs>
 
           <!-- Outer Universal Box -->
-          <rect x="14" y="14" width="352" height="188" rx="3" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1.2" />
+          <rect x="14" y="14" width="352" height="188" rx="3" fill="var(--bg-paper)" stroke="var(--border-normal)" stroke-width="1.2" />
 
           <!-- Shaded B \ A region -->
           <circle cx="235" cy="116" r="68" fill="url(#${hatchId})" mask="url(#${maskId})" />
 
           <!-- Crisp Circle Outlines -->
-          <circle cx="145" cy="116" r="68" fill="none" stroke="#111111" stroke-width="1.8" />
-          <circle cx="235" cy="116" r="68" fill="none" stroke="#111111" stroke-width="1.8" />
+          <circle cx="145" cy="116" r="68" fill="none" stroke="var(--text-primary)" stroke-width="1.8" />
+          <circle cx="235" cy="116" r="68" fill="none" stroke="var(--text-primary)" stroke-width="1.8" />
 
           <!-- Set Labels -->
-          <text x="92" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#111111">A</text>
-          <text x="288" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#111111">B</text>
+          <text x="92" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="var(--text-primary)">A</text>
+          <text x="288" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="var(--text-primary)">B</text>
         </svg>
         <figcaption class="diagram-figure__caption">Venn Şeması</figcaption>
       `;
@@ -799,6 +801,43 @@
   }
 
   /* ------------------------------------------------------------------------
+     Theme Toggle (Off-White Light / Dark Mode)
+     ------------------------------------------------------------------------ */
+  function applyTheme(theme) {
+    const isDark = theme === 'dark';
+    if (isDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    if (dom.btnTheme) {
+      dom.btnTheme.textContent = isDark ? '☀ Açık Mod' : '☾ Koyu Mod';
+      dom.btnTheme.setAttribute('aria-pressed', String(isDark));
+    }
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, isDark ? 'dark' : 'light');
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function initTheme() {
+    let saved = 'light';
+    try {
+      if (localStorage.getItem(THEME_STORAGE_KEY) === 'dark') saved = 'dark';
+    } catch {
+      // Ignore storage errors
+    }
+    applyTheme(saved);
+    if (dom.btnTheme) {
+      dom.btnTheme.addEventListener('click', () => {
+        const currentDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        applyTheme(currentDark ? 'light' : 'dark');
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      Event Listeners
      ------------------------------------------------------------------------ */
   function bindEvents() {
@@ -875,6 +914,7 @@
   }
 
   async function init() {
+    initTheme();
     loadProgress();
     bindEvents();
 

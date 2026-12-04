@@ -4,6 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AÖF Bilgisayar Programcılığı — Vize Sınav Çalışma Kağıdı</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('aof_vize_theme_v1');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -28,6 +36,9 @@
       </div>
 
       <div class="sticky-bar__actions">
+        <button type="button" id="btn-theme" class="btn btn--ghost" title="Karanlık / Açık tema değiştir" aria-pressed="false">
+          ☾ Koyu Mod
+        </button>
         <button type="button" id="btn-reset" class="btn btn--ghost" title="Tüm işaretlenen cevapları sıfırla">
           Testi Sıfırla
         </button>

@@ -1,25 +1,25 @@
 /* ==========================================================================
    Klasik Yazılı Sınav Kağıdı Estetiği — AÖF Vize Çalışma Uygulaması
-   Renk Paleti: Beyaz/Kağıt (#FFFFFF / #FAFAFA) üzerine net siyah (#111111)
+   Renk Paleti: Kırık Beyaz / Sıcak Kağıt (#F8F6F1 / #EDEAE3) üzerine siyah (#111111)
    Geri Bildirim: Doğru (#16A34A), Yanlış (#DC2626)
    ========================================================================== */
 
 :root {
-  --bg-page: #FAFAFA;
-  --bg-paper: #FFFFFF;
-  --bg-subtle: #F6F6F6;
-  --bg-code: #F8F8F8;
+  --bg-page: #EDEAE3;
+  --bg-paper: #F8F6F1;
+  --bg-subtle: #F0ECE3;
+  --bg-code: #F2EFE7;
 
-  --text-primary: #111111;
-  --text-secondary: #444444;
-  --text-muted: #666666;
+  --text-primary: #141413;
+  --text-secondary: #43413C;
+  --text-muted: #68645C;
 
-  --border-strong: #111111;
-  --border-normal: #D4D4D4;
-  --border-light: #E8E8E8;
+  --border-strong: #141413;
+  --border-normal: #D6D1C6;
+  --border-light: #E5E0D6;
 
   --correct: #16A34A;
-  --correct-bg: #F0FDF4;
+  --correct-bg: #ECFDF3;
   --correct-border: #16A34A;
   --correct-text: #14532D;
 
@@ -34,6 +34,60 @@
 
   --radius-sm: 3px;
   --radius-md: 5px;
+  --sticky-bg: rgba(248, 246, 241, 0.96);
+  --active-text: #F8F6F1;
+}
+
+[data-theme="dark"] {
+  --bg-page: #131312;
+  --bg-paper: #1C1C1A;
+  --bg-subtle: #262522;
+  --bg-code: #22211E;
+
+  --text-primary: #EAE6DF;
+  --text-secondary: #C2BDB3;
+  --text-muted: #948F86;
+
+  --border-strong: #EAE6DF;
+  --border-normal: #3A3833;
+  --border-light: #2D2C28;
+
+  --correct: #22C55E;
+  --correct-bg: rgba(34, 197, 94, 0.14);
+  --correct-border: #22C55E;
+  --correct-text: #BBF7D0;
+
+  --wrong: #EF4444;
+  --wrong-bg: rgba(239, 68, 68, 0.15);
+  --wrong-border: #EF4444;
+  --wrong-text: #FECACA;
+
+  --sticky-bg: rgba(28, 28, 26, 0.96);
+  --active-text: #141413;
+}
+
+[data-theme="dark"] .tok-kw {
+  color: #7AA2F7;
+}
+
+[data-theme="dark"] .tok-bi {
+  color: #C084FC;
+}
+
+[data-theme="dark"] .tok-str {
+  color: #86EFAC;
+}
+
+[data-theme="dark"] .tok-num {
+  color: #93C5FD;
+}
+
+[data-theme="dark"] .tok-cmt {
+  color: #8B8880;
+}
+
+[data-theme="dark"] .tok-op {
+  color: #D6D1C6;
 }
 
 *,
@@ -77,11 +131,17 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.96);
+  background: var(--sticky-bg);
   backdrop-filter: blur(4px);
   border-bottom: 1px solid var(--border-normal);
   margin: 0 -12px 20px;
   padding: 10px 16px;
+}
+
+.sticky-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 .sticky-bar__inner {
@@ -222,7 +282,7 @@ body {
 
 .course-tab.is-active {
   background: var(--text-primary);
-  color: #FFFFFF;
+  color: var(--active-text);
   border-color: var(--text-primary);
   font-weight: 600;
 }
@@ -347,7 +407,7 @@ body {
 
 .mode-btn.is-active {
   background: var(--text-primary);
-  color: #FFFFFF;
+  color: var(--active-text);
   border-color: var(--text-primary);
 }
 
@@ -367,9 +427,9 @@ body {
 }
 
 .mode-btn.is-active .badge-count {
-  background: #FFFFFF;
+  background: var(--active-text);
   color: var(--text-primary);
-  border-color: #FFFFFF;
+  border-color: var(--active-text);
 }
 
 .search-wrap {
@@ -403,7 +463,7 @@ body {
 
 .filter-btn.is-active {
   background: var(--text-primary);
-  color: #FFFFFF;
+  color: var(--active-text);
   border-color: var(--text-primary);
   font-weight: 600;
 }

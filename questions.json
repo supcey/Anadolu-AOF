@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T02:54:30.870Z",
+    "generatedAt": "2026-12-03T15:01:52.104Z",
     "totalRawQuestions": 876,
-    "uniqueQuestions": 357,
-    "duplicatesRemoved": 519,
+    "uniqueQuestions": 359,
+    "duplicatesRemoved": 517,
     "courses": [
       "Programlama 2",
       "Web Arayüz Programlama",
@@ -89,8 +89,8 @@
       },
       "Unix Sistem Yönetimi": {
         "totalRawQuestions": 221,
-        "uniqueQuestions": 96,
-        "duplicatesRemoved": 125,
+        "uniqueQuestions": 98,
+        "duplicatesRemoved": 123,
         "sections": [
           "Alıştırma Soruları",
           "Deneme 1",
@@ -6186,12 +6186,13 @@
       "codeLanguage": null,
       "diagram": null,
       "options": {
-        "A": "Fedora",
-        "B": "OpenSuse",
-        "C": "Centos",
-        "D": "Ubuntu"
+        "A": "Rocky",
+        "B": "Fedora",
+        "C": "OpenSuse",
+        "D": "Arch",
+        "E": "Ubuntu"
       },
-      "correctAnswer": "D",
+      "correctAnswer": "E",
       "explanation": "Linux dünyasında dağıtımlar genellikle Debian tabanlı (.deb paket sistemi, apt) ve Red Hat / RPM tabanlı (.rpm paket sistemi, dnf/yum) gibi ailelere ayrılır.\n- D. Ubuntu: Debian tabanından türetilmiş, kurulumu ve kullanımı kolay olduğu için hem masaüstünde hem sunucularda en yaygın bilinen dağıtımlardan biridir.\n- A. Fedora: Red Hat ekosistemiyle yakından ilişkili, yeni teknolojileri erken sunan RPM tabanlı bir Linux dağıtımıdır.\n- B. OpenSuse: Kurumsal ve masaüstü kullanımına yönelik, .rpm paket formatını kullanan köklü bir Linux dağıtımıdır.\n- C. Centos: Red Hat Enterprise Linux (RHEL) kaynak kodlarına dayanan, sunucu dünyasında sıkça kullanılan RPM tabanlı bir dağıtım ailesidir."
     },
     {
@@ -6536,12 +6537,9 @@
       "course": "Unix Sistem Yönetimi",
       "section": "Alıştırma Soruları",
       "sections": [
-        "Alıştırma Soruları",
-        "Deneme 1",
-        "Deneme 2",
-        "Deneme 8"
+        "Alıştırma Soruları"
       ],
-      "occurrences": 5,
+      "occurrences": 1,
       "questionText": "Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?",
       "codeBlock": null,
       "codeLanguage": null,
@@ -7695,6 +7693,30 @@
       "section": "Deneme 1",
       "sections": [
         "Deneme 1",
+        "Deneme 2",
+        "Deneme 8"
+      ],
+      "occurrences": 3,
+      "questionText": "Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "diagram": null,
+      "options": {
+        "A": "MacOS",
+        "B": "Ubuntu",
+        "C": "NPM",
+        "D": "VLC",
+        "E": "Vmware"
+      },
+      "correctAnswer": "E",
+      "explanation": "- E. Vmware: Sanal makineler oluşturup üzerinde farklı işletim sistemleri çalıştırmaya yarayan popüler sanallaştırma yazılım ailesidir.\n- A. MacOS ve B. Ubuntu: Birer işletim sistemidir.\n- C. NPM: (Node Package Manager) JavaScript/Node.js paket yöneticisidir.\n- D. VLC: Medya oynatıcıdır."
+    },
+    {
+      "id": "q-329",
+      "course": "Unix Sistem Yönetimi",
+      "section": "Deneme 1",
+      "sections": [
+        "Deneme 1",
         "Deneme 8"
       ],
       "occurrences": 2,
@@ -7713,7 +7735,7 @@
       "explanation": "- A. reboot: Çalışan Linux sistemini yeniden başlatmak için kullanılan temel komuttur.\n- B. shutdown: Sistemi kapatmak (veya uygun parametrelerle yeniden başlatmak/zamanlamak) için kullanılır.\n- C. loop: Döngü aygıtı kavramıdır.\n- D. restart: Servis yönetiminde (systemctl restart servis_adi) sık görülür; tek başına makineyi yeniden başlatan standart komut reboot'tur.\n- E. snapd: Snap paket arka plan servisidir (daemon)."
     },
     {
-      "id": "q-329",
+      "id": "q-330",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 1",
       "sections": [
@@ -7737,7 +7759,7 @@
       "explanation": "- A. rpm: SUSE/RPM ekosistemindeki paket formatı ve aracıdır (üst düzey komut satırı yöneticisi zypper'dır).\n- B. apt ve C. dpkg: Debian tabanlı sistemlere aittir.\n- D. pacman: Arch Linux paket yöneticisidir.\n- E. emerge: Gentoo paket yöneticisidir."
     },
     {
-      "id": "q-330",
+      "id": "q-331",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 1",
       "sections": [
@@ -7760,7 +7782,7 @@
       "explanation": "- C. id_ed25519.pub: ssh-keygen ile ed25519 anahtar çifti üretildiğinde genel anahtarın (public key) kaydedildiği dosyadır (özel anahtar id_ed25519 dosyasında tutulur). Diğer uzantılar bu soru özelinde SSH genel anahtar dosyası adı değildir."
     },
     {
-      "id": "q-331",
+      "id": "q-332",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 1",
       "sections": [
@@ -7786,7 +7808,7 @@
       "explanation": "- C. dpkg: Debian tabanlı sistemlerde (Pardus dahil) .deb paketlerini yöneten temel paket aracıdır.\n- A. dnf: Red Hat / Fedora / Rocky paket yöneticisidir.\n- B. zypper ve E. yast2: OpenSUSE / SUSE araçlarıdır.\n- D. pacman: Arch Linux paket yöneticisidir."
     },
     {
-      "id": "q-332",
+      "id": "q-333",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 2",
       "sections": [
@@ -7810,7 +7832,7 @@
       "explanation": "- D. Anakart: (Motherboard) Sanal makinenin Ana Bellek (RAM) miktarının, önyükleme sırasının ve yonga seti türünün ayarlandığı sekmedir.\n- C. İşlemci: (Processor) Sanal CPU çekirdek sayısının belirlendiği sekmedir.\n- B. Hızlandırma: (Acceleration) Donanımsal sanallaştırma (VT-x/AMD-V) ayarlarının bulunduğu sekmedir.\n- A ve E: Bellek sekmesi adları değildir."
     },
     {
-      "id": "q-333",
+      "id": "q-334",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 2",
       "sections": [
@@ -7837,7 +7859,29 @@
       "explanation": "- D. Shell: Girilen komutları yorumlayan ve çekirdek (kernel) aracılığıyla donanıma/sisteme ileten komut satırı kabuğudur.\n- A. dpkg: Debian .deb paket aracıdır.\n- C. dnf: RPM tabanlı sistemlerin paket yöneticisidir.\n- B. KDE ve E. Gnome: Grafik masaüstü ortamlarıdır."
     },
     {
-      "id": "q-334",
+      "id": "q-335",
+      "course": "Unix Sistem Yönetimi",
+      "section": "Deneme 2",
+      "sections": [
+        "Deneme 2"
+      ],
+      "occurrences": 1,
+      "questionText": "Aşağıdakilerden hangisi kullanılan bilgisayarda sanallaştırma yolu ile başka işletim sistemini çalıştırmak için kullanılan yazılımlardandır?",
+      "codeBlock": null,
+      "codeLanguage": null,
+      "diagram": null,
+      "options": {
+        "A": "TCP",
+        "B": "Ubuntu",
+        "C": "VLC",
+        "D": "Shell",
+        "E": "KVM"
+      },
+      "correctAnswer": "E",
+      "explanation": "- E. KVM: Linux çekirdeğini sanallaştırma altyapısına dönüştüren sanallaştırma teknolojisidir.\n- A. TCP: Taşıma katmanı ağ protokolüdür.\n- B. Ubuntu: Linux işletim sistemidir.\n- C. VLC: Medya oynatıcıdır.\n- D. Shell: Komut kabuğudur."
+    },
+    {
+      "id": "q-336",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 2",
       "sections": [
@@ -7861,7 +7905,7 @@
       "explanation": "- D. MobaXterm: SSH, SFTP, RDP ve uzak terminal oturumlarını destekleyen yaygın bir uzak bağlantı/istemci yazılımıdır.\n- A. Microk8s: Hafif Kubernetes dağıtımıdır.\n- B. Postgresql: İlişkisel veritabanı yönetim sistemidir.\n- C. Prometheus: Sistem izleme (monitoring) sistemidir.\n- E. Docker: Konteynerleştirme platformudur."
     },
     {
-      "id": "q-335",
+      "id": "q-337",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 2",
       "sections": [
@@ -7884,7 +7928,7 @@
       "explanation": "- B. B: Standart bir C sınıfı ağda toplam 256 IP adresi (pratikte 254 kullanılabilir host IP'si) bulunur; 352 adet IP ihtiyacı tek bir C sınıfı bloğu aştığı için daha büyük adres bloğu sunan B sınıfı ağ yapısı kullanılmalıdır (D multicast, E deneysel bloktur)."
     },
     {
-      "id": "q-336",
+      "id": "q-338",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 3",
       "sections": [
@@ -7908,7 +7952,7 @@
       "explanation": "- D. pvresize /dev/sda3: /dev/sda3 üzerindeki fiziksel hacmin (PV) boyutunu yeniden boyutlandırır.\n- A. vgresize: Standart bir LVM komutu değildir.\n- B. lvresize ...: Mantıksal hacmi (LV) yeniden boyutlandırır.\n- C. resize2fs /dev/sda3: Dosya sistemini boyutlandırır.\n- E. lsblk /dev/sda3: Blok aygıtı ve bölümlerini yalnızca listeler."
     },
     {
-      "id": "q-337",
+      "id": "q-339",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 3",
       "sections": [
@@ -7932,7 +7976,7 @@
       "explanation": "- E. Köprü Modu: (Bridged) Sanal makineyi fiziksel ağa ana makineyle aynı ağ katmanında bağımsız bir istemci gibi köprüler; böylece ana makine ile aynı IP bloğundan kendi ayrı IP adresini alır.\n- B. NAT: Sanal makine kendi iç IP'sini kullanır ve dış ağa çıkarken ana makinenin IP adresi üzerinden adres çevirimi yapılır.\n- C. Host: Sanal makine ile ana makine arasında özel bir sanal ağ kurar.\n- A. lo ve D. Loopback: Yerel geri dönüş (127.0.0.1) arayüzü ve kavramıdır."
     },
     {
-      "id": "q-338",
+      "id": "q-340",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 3",
       "sections": [
@@ -7956,7 +8000,7 @@
       "explanation": "- E. SSH anahtarı: Genel/özel anahtar çifti (public/private key) doğrulaması ile parola girmeden güvenli SSH oturumu açılmasını sağlar.\n- A. TCP: Taşıma katmanı protokolü, B. Putty: SSH istemci yazılımı, C. FTP: Dosya aktarım protokolü, D. DHCP: Otomatik IP dağıtım protokolüdür."
     },
     {
-      "id": "q-339",
+      "id": "q-341",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 3",
       "sections": [
@@ -7981,7 +8025,7 @@
       "explanation": "- B. swap: Fiziksel RAM dolduğunda bellek sayfalarının geçici olarak tutulduğu sabit diskteki takas alanıdır.\n- A. root: Yönetici ev dizini, C. lsblk: Blok listeleme komutu, D. home: Kullanıcı dizini, E. boot: Çekirdek/önyükleyici dizinidir."
     },
     {
-      "id": "q-340",
+      "id": "q-342",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 3",
       "sections": [
@@ -8004,7 +8048,7 @@
       "explanation": "- C. İşlemci: (Processor) Sanal makineye atanacak sanal CPU çekirdek sayısının ayarlandığı sekmedir (Anakart sekmesinde RAM ayarlanır)."
     },
     {
-      "id": "q-341",
+      "id": "q-343",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 4",
       "sections": [
@@ -8026,7 +8070,7 @@
       "explanation": "- A. lo: (Loopback) 127.0.0.1 (localhost) adresine karşılık gelen yerel geri dönüş arayüzüdür (enp0s8 ve enp0s3 Ethernet arayüz adlarıdır)."
     },
     {
-      "id": "q-342",
+      "id": "q-344",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 4",
       "sections": [
@@ -8051,7 +8095,7 @@
       "explanation": "- B. OpenSuse: SUSE/OpenSUSE sistemlerde paket ve sistem ayarlarını yöneten araçlardan biri YaST2 (yast2)'dir."
     },
     {
-      "id": "q-343",
+      "id": "q-345",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 4",
       "sections": [
@@ -8075,7 +8119,7 @@
       "explanation": "- C. ubuntu-vg: Genişletilecek bölüm grubunun (Volume Group) adıdır (vgextend komut, /dev/sda4 eklenecek fiziksel aygıt yoludur)."
     },
     {
-      "id": "q-344",
+      "id": "q-346",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 4",
       "sections": [
@@ -8097,7 +8141,7 @@
       "explanation": "- E. apt list --installed > uygulamalar.txt: Debian/Ubuntu tabanlı sunucuda yüklü paketleri listeler ve çıktıyı uygulamalar.txt dosyasına kaydeder."
     },
     {
-      "id": "q-345",
+      "id": "q-347",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 5",
       "sections": [
@@ -8120,7 +8164,7 @@
       "explanation": "- C. Kali Linux: Offensive Security tarafından geliştirilen, sızma testi (penetration testing), adli bilişim ve güvenlik analizine yönelik araçlarla gelen Debian tabanlı Linux dağıtımıdır.\n- A. XFCE: Hafif bir masaüstü ortamıdır (Desktop Environment).\n- B. Arch Linux: Bağımsız kök yapısına sahip, pacman kullanan genel amaçlı bir dağıtımdır.\n- D. Debian: Kali'nin taban aldığı köklü Linux dağıtımıdır.\n- E. Alma Linux: RHEL uyumlu, sunucu odaklı bir dağıtımdır."
     },
     {
-      "id": "q-346",
+      "id": "q-348",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 5",
       "sections": [
@@ -8142,7 +8186,7 @@
       "explanation": "- A. apt list --installed > paketler.txt: Debian tabanlı sunucuda kurulu paketleri listeler ve çıktıyı > yönlendirmesiyle paketler.txt dosyasına kaydeder."
     },
     {
-      "id": "q-347",
+      "id": "q-349",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 5",
       "sections": [
@@ -8165,7 +8209,7 @@
       "explanation": "- A. localhost: Makinenin kendisine geri dönen loopback adresini (127.0.0.1) temsil eden standart isimdir."
     },
     {
-      "id": "q-348",
+      "id": "q-350",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8187,7 +8231,7 @@
       "explanation": "- B. id_ed25519.pub: ssh-keygen ile ed25519 anahtar çifti üretildiğinde genel anahtarın (public key) kaydedildiği standart dosyadır (özel anahtar uzantısız id_ed25519 dosyasında tutulur)."
     },
     {
-      "id": "q-349",
+      "id": "q-351",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8209,7 +8253,7 @@
       "explanation": "- A. dnf: Rocky Linux (RHEL uyumlu RPM tabanlı dağıtım) varsayılan paket yöneticisidir.\n- B. pacman: Arch Linux, C. yast2: OpenSUSE/SUSE, D. dpkg ve E. apt: Debian tabanlı sistemlere aittir."
     },
     {
-      "id": "q-350",
+      "id": "q-352",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8231,7 +8275,7 @@
       "explanation": "- E. ssh Imsadmin@10.0.34.251: SSH bağlantısında kullanıcı adı ve hedef sunucu/IP adresi arasına @ işareti konur (ssh kullanici_adi@hedef_ip). Diğer işaretler (>, #, -, =) bu amaçla kullanılmaz."
     },
     {
-      "id": "q-351",
+      "id": "q-353",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8254,7 +8298,7 @@
       "explanation": "- C. pbcopy: Standart girdiden (stdin) gelen veriyi/dosya içeriğini sistem panosuna (clipboard) kopyalamak için kullanılır.\n- D. pbpaste: Panodaki içeriği yapıştırmak / standart çıktıya basmak için kullanılır.\n- A. nano: Terminal metin editörüdür.\n- B. copy ve E. paste: Standart Linux terminal komutları değildir."
     },
     {
-      "id": "q-352",
+      "id": "q-354",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8276,7 +8320,7 @@
       "explanation": "- B. vgdisplay: Mevcut LVM bölüm gruplarının (Volume Group) adını, boyutunu ve ayrıntılarını görüntüler."
     },
     {
-      "id": "q-353",
+      "id": "q-355",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 6",
       "sections": [
@@ -8298,7 +8342,7 @@
       "explanation": "- D. İşlemci: (Processor) Sanal makineye atanacak sanal CPU çekirdek sayısının ayarlandığı sekmedir."
     },
     {
-      "id": "q-354",
+      "id": "q-356",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 7",
       "sections": [
@@ -8321,7 +8365,7 @@
       "explanation": "- C. 255.255.0.0: İlk iki okteti ağ, son iki okteti cihaz adresi olan B sınıfı (/16) varsayılan alt ağ maskesidir (255.0.0.0 A sınıfı, 255.255.255.0 C sınıfı varsayılan maskesidir)."
     },
     {
-      "id": "q-355",
+      "id": "q-357",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 7",
       "sections": [
@@ -8343,7 +8387,7 @@
       "explanation": "- E. 192-223: C sınıfı IP adreslerinin ilk oktet aralığıdır (1-126 A sınıfı, 128-191 B sınıfı aralığıdır)."
     },
     {
-      "id": "q-356",
+      "id": "q-358",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 8",
       "sections": [
@@ -8365,7 +8409,7 @@
       "explanation": "- B. OpenSuse: YaST2 (yast2) paket ve yapılandırma aracını kullanan Linux dağıtımıdır."
     },
     {
-      "id": "q-357",
+      "id": "q-359",
       "course": "Unix Sistem Yönetimi",
       "section": "Deneme 8",
       "sections": [
